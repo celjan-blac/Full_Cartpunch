@@ -22,12 +22,30 @@ function generateOtpCode() {
     return String(value).padStart(6, '0');
 }
 
-// True when this account no longer needs a code: Firebase already verified the
-// address (older admins) or the code was entered before.
+// These admins never need a code. Everyone else enters a new code after every sign-in.
+const OTP_EXEMPT_EMAILS = [
+    'kokelramos17@gmail.com',
+    'imperio.jhongerika@gmail.com',
+    'jeson1941@gmail.com',
+    'jaysonkenzie59@gmail.com',
+    'catamco.celjan18@gmail.com',
+    'cartpunch.security@gmail.com'
+];
+
+function isOtpExempt(user) {
+    return !!user && OTP_EXEMPT_EMAILS.includes(String(user.email || '').toLowerCase());
+}
+
+// True when this sign-in no longer needs a code: the account is exempt, or the code
+// was entered AFTER the current sign-in. A code from an earlier sign-in does not count,
+// so signing out and back in asks for a new code.
 async function isEmailCodeVerified(db, user) {
-    if (user.emailVerified) return true;
+    if (isOtpExempt(user)) return true;
+    const signedInAt = Date.parse(user.metadata && user.metadata.lastSignInTime);
+    if (!Number.isFinite(signedInAt)) return false;
     const snapshot = await db.ref(`admin_otp/${user.uid}/verifiedAt`).once('value');
-    return Number.isFinite(snapshot.val());
+    const verifiedAt = snapshot.val();
+    return Number.isFinite(verifiedAt) && verifiedAt >= signedInAt;
 }
 
 async function sendEmailCode(db, user) {
@@ -71,6 +89,7 @@ async function checkEmailCode(db, user, code) {
         const left = OTP_MAX_ATTEMPTS - attempts;
         return { ok: false, message: left > 0 ? `Incorrect code. ${left} attempt${left === 1 ? '' : 's'} left.` : 'Too many wrong attempts. Click "Resend code" to get a new one.' };
     }
-    await ref.set({ verifiedAt: Date.now() });
+    // Server time, so it compares correctly with the sign-in time even if this PC's clock is off.
+    await ref.set({ verifiedAt: firebase.database.ServerValue.TIMESTAMP });
     return { ok: true };
 }

@@ -39,6 +39,7 @@
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
     <script src="scripts/session-timeout.js"></script>
+    <script src="scripts/otp.js"></script>
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
@@ -661,9 +662,7 @@
                     const profileSnapshot = await db.ref(`admins/${user.uid}`).once('value');
                     profile = profileSnapshot.val() || {};
                 } else {
-                    const codeVerified = user.emailVerified ||
-                        Number.isFinite((await db.ref(`admin_otp/${user.uid}/verifiedAt`).once('value')).val());
-                    if (!codeVerified) {
+                    if (!(await isEmailCodeVerified(db, user))) {
                         window.location.replace('VerifyCode.html');
                         return;
                     }
