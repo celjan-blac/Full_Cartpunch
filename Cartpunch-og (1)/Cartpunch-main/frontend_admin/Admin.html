@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="en" class="auth-pending">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Nothing of the admin page is shown until the sign-in and admin checks pass. -->
+    <style>html.auth-pending body { visibility: hidden; }</style>
+    <title>CartPunch System Dashboard</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            500: '#ef6c00', // Matches the exact orange from the mockup
+                            600: '#e65100',
+                        },
+                        surface: '#f8fafc',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-arrows::-webkit-inner-spin-button, .hide-arrows::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+        .hide-arrows { -moz-appearance: textfield; }
+    </style>
+
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+    <script src="scripts/session-timeout.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="flex h-screen overflow-hidden text-slate-800">
+
+    <!-- Sidebar -->
+    <aside class="w-64 bg-brand-500 text-white flex flex-col justify-between shrink-0 shadow-lg z-20">
+        <div>
+            <div class="flex items-center space-x-3 px-6 py-8">
+                <i data-lucide="scan-line" class="w-8 h-8"></i>
+                <h1 class="text-2xl font-bold tracking-tight">CartPunch</h1>
+            </div>
+
+            <!-- Signed-in user -->
+            <div class="mx-3 mb-6 px-3 py-3 rounded-lg bg-white/10 flex items-center space-x-3" title="Currently signed in">
+                <div id="current-user-initials"
+                    class="w-10 h-10 shrink-0 rounded-full bg-white text-brand-600 font-extrabold flex items-center justify-center text-sm">
+                    ··
+                </div>
+                <div class="min-w-0">
+                    <p class="text-[10px] font-bold uppercase tracking-wider text-white/70">Signed in as</p>
+                    <p id="current-user-name" class="text-sm font-bold truncate">Loading...</p>
+                    <p id="current-user-role" class="text-xs text-white/80 truncate"></p>
+                </div>
+            </div>
+
+            <nav class="space-y-1 px-3">
+                <button id="nav-dashboard" onclick="switchTab('dashboard')" class="w-full flex items-center space-x-3 px-4 py-3 rounded-md font-medium text-sm transition-all bg-white text-brand-500">
+                    <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+                    <span>Dashboard</span>
+                </button>
+                <button id="nav-inventory" onclick="switchTab('inventory')" class="w-full flex items-center space-x-3 px-4 py-3 rounded-md font-medium text-sm transition-all text-white/90 hover:bg-white/10 hover:text-white">
+                    <i data-lucide="package" class="w-5 h-5"></i>
+                    <span>Product Management</span>
+                </button>
+                <button id="nav-carts" onclick="switchTab('carts')" class="w-full flex items-center space-x-3 px-4 py-3 rounded-md font-medium text-sm transition-all text-white/90 hover:bg-white/10 hover:text-white">
+                    <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                    <span>Cart Management</span>
+                </button>
+                <button id="nav-monitoring" onclick="switchTab('monitoring')" class="w-full flex items-center space-x-3 px-4 py-3 rounded-md font-medium text-sm transition-all text-white/90 hover:bg-white/10 hover:text-white">
+                    <i data-lucide="activity" class="w-5 h-5"></i>
+                    <span>Monitoring</span>
+                </button>
+            </nav>
+        </div>
+
+        <div class="p-6">
+            <button onclick="logoutAdmin()" class="flex items-center space-x-2 text-white/90 hover:text-white transition-colors focus:outline-none">
+                <i data-lucide="log-out" class="w-5 h-5"></i>
+                <span class="font-medium text-sm">Logout</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col min-w-0 overflow-y-auto">
+        
+        <!-- Header area for dynamic titles (Optional if mimicking exact mockup design where title is inside the view) -->
+
+        <!-- Container -->
+        <div class="p-10 space-y-8 flex-1 w-full max-w-7xl mx-auto">
+            
+            <!-- Dashboard View -->
+            <div id="view-dashboard" class="space-y-8 animate-fade-in">
+                <!-- Top Header Section inside view -->
+                <div class="flex justify-between items-start mb-6">
+                    <div>
+                        <h2 class="text-3xl font-bold text-slate-800 mb-6">System Dashboard</h2>
+                        <div class="border-l-4 border-brand-500 pl-4 py-1">
+                            <h3 class="text-lg font-bold text-slate-800">Welcome to CartPunch Admin</h3>
+                            <p class="text-sm text-slate-500">Monitor your smart shopping cart prototype modules and manage inventory in real-time.</p>
+                        </div>
+                    </div>
+                    <button onclick="simulateFirebaseSync(this)" class="flex items-center space-x-2 bg-emerald-100/50 hover:bg-emerald-100 text-emerald-600 px-4 py-2 rounded-full font-semibold text-sm border border-emerald-200 shadow-sm transition-colors focus:outline-none">
+                        <i data-lucide="refresh-cw" id="sync-icon" class="w-4 h-4"></i>
+                        <span id="sync-status">Firebase Synchronized</span>
+                    </button>
+                </div>
+
+                <!-- System Monitoring & Maintenance -->
+                <div>
+                    <h4 class="text-sm font-bold text-slate-700 mb-4">System Monitoring & Maintenance</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-blue-500 shrink-0">
+                                <i data-lucide="wifi" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Wi-Fi Connection</p>
+                                <div class="flex items-center space-x-1.5 mt-1">
+                                    <div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+                                    <p class="text-xs font-semibold text-emerald-600">Connected</p>
+                                </div>
+                                <p class="text-[10px] text-slate-400 mt-0.5">Ping: 24ms (Stable)</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-amber-50 flex items-center justify-center text-amber-500 shrink-0">
+                                <i data-lucide="database" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Firebase Sync</p>
+                                <div class="flex items-center space-x-1.5 mt-1">
+                                    <div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+                                    <p class="text-xs font-semibold text-emerald-600">Real-time Active</p>
+                                </div>
+                                <p class="text-[10px] text-slate-400 mt-0.5" id="last-sync-time">Last sync: Just now</p>
+                            </div>
+                        </div>
+
+                        <div onclick="openScannerModal()" class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-4 cursor-pointer hover:border-brand-500 hover:shadow-md transition-all active:scale-95" title="Click to view all carts hardware status">
+                            <div class="w-12 h-12 rounded-full bg-purple-50 flex items-center justify-center text-purple-500 shrink-0">
+                                <i data-lucide="scan" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Scanner Status</p>
+                                <div class="flex items-center space-x-1.5 mt-1">
+                                    <div id="dash-scanner-dot" class="w-2 h-2 rounded-full bg-slate-300"></div>
+                                    <p id="dash-scanner-text" class="text-xs font-semibold text-slate-500">Waiting for carts</p>
+                                </div>
+                                <p id="dash-scanner-sub" class="text-[10px] text-slate-400 mt-0.5">No cart has reported yet</p>
+                            </div>
+                        </div>
+
+                        <div onclick="openScannerModal()" class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-4 cursor-pointer hover:border-brand-500 hover:shadow-md transition-all active:scale-95" title="Click to view all carts hardware status">
+                            <div class="w-12 h-12 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-500 shrink-0">
+                                <i data-lucide="monitor" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-slate-800">Display Module</p>
+                                <div class="flex items-center space-x-1.5 mt-1">
+                                    <div id="dash-display-dot" class="w-2 h-2 rounded-full bg-slate-300"></div>
+                                    <p id="dash-display-text" class="text-xs font-semibold text-slate-500">Waiting for carts</p>
+                                </div>
+                                <p id="dash-display-sub" class="text-[10px] text-slate-400 mt-0.5">No cart has reported yet</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cart Management Summary -->
+                <div class="relative pt-3">
+                    <div class="absolute top-0 left-4 bg-surface px-2 text-sm font-bold text-slate-700 flex items-center space-x-2 z-10">
+                        <i data-lucide="shopping-cart" class="w-4 h-4 text-brand-500"></i>
+                        <span>Cart Management Summary</span>
+                    </div>
+                    <div class="border border-brand-500/50 rounded-xl p-6 bg-white/50 flex flex-wrap lg:flex-nowrap items-center gap-4">
+                        <button onclick="switchTab('carts'); filterCarts('Online')" class="text-left bg-white p-4 rounded-xl border border-slate-100 shadow-sm flex items-center space-x-4 flex-1 hover:border-brand-500 hover:shadow-md transition-all focus:outline-none active:scale-95">
+                            <div class="w-12 h-12 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-500">
+                                <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="cart-count-online text-2xl font-bold text-emerald-600 leading-none">0</p>
+                                <p class="text-xs font-bold text-slate-700 mt-1">Online Carts</p>
+                                <p class="text-[10px] text-slate-400">Active & Connected</p>
+                            </div>
+                        </button>
+
+                        <button onclick="switchTab('carts'); filterCarts('Offline')" class="text-left bg-white p-4 rounded-xl border border-slate-100 shadow-sm flex items-center space-x-4 flex-1 hover:border-brand-500 hover:shadow-md transition-all focus:outline-none active:scale-95">
+                            <div class="w-12 h-12 rounded-full bg-red-50 flex items-center justify-center text-red-400">
+                                <i data-lucide="wifi-off" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="cart-count-offline text-2xl font-bold text-red-400 leading-none">0</p>
+                                <p class="text-xs font-bold text-slate-700 mt-1">Offline Carts</p>
+                                <p class="text-[10px] text-slate-400">Not Connected</p>
+                            </div>
+                        </button>
+
+                        <button onclick="switchTab('carts'); filterCarts('Low Battery')" class="text-left bg-white p-4 rounded-xl border border-slate-100 shadow-sm flex items-center space-x-4 flex-1 hover:border-brand-500 hover:shadow-md transition-all focus:outline-none active:scale-95">
+                            <div class="w-12 h-12 rounded-full bg-amber-50 flex items-center justify-center text-amber-500">
+                                <i data-lucide="battery-low" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="cart-count-lowbattery text-2xl font-bold text-amber-500 leading-none">0</p>
+                                <p class="text-xs font-bold text-slate-700 mt-1">Low Battery</p>
+                                <p class="text-[10px] text-slate-400">Needs Charging</p>
+                            </div>
+                        </button>
+
+                        <button onclick="switchTab('carts'); filterCarts('Error')" class="text-left bg-white p-4 rounded-xl border border-slate-100 shadow-sm flex items-center space-x-4 flex-1 hover:border-brand-500 hover:shadow-md transition-all focus:outline-none active:scale-95">
+                            <div class="w-12 h-12 rounded-full bg-rose-50 flex items-center justify-center text-rose-500">
+                                <i data-lucide="alert-triangle" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="cart-count-error text-2xl font-bold text-rose-500 leading-none">0</p>
+                                <p class="text-xs font-bold text-slate-700 mt-1">Error Carts</p>
+                                <p class="text-[10px] text-slate-400">Needs Attention</p>
+                            </div>
+                        </button>
+
+                        <button onclick="switchTab('carts')" class="shrink-0 px-6 py-3 border border-brand-500 text-brand-600 font-bold text-sm rounded-lg hover:bg-brand-50 transition-colors flex items-center space-x-2 bg-white">
+                            <span>View Cart Management</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Bottom Row: Activities & Sync -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Recent Activities -->
+                    <div class="lg:col-span-2 bg-white rounded-xl border border-slate-200 shadow-sm p-6">
+                        <div class="flex items-center space-x-2 mb-6 text-slate-700 font-bold">
+                            <i data-lucide="activity" class="w-5 h-5"></i>
+                            <span>Recent Database Activities</span>
+                        </div>
+                        <div class="space-y-6 relative before:absolute before:inset-0 before:ml-[5px] before:-translate-x-px before:h-full before:w-0.5 before:bg-slate-100" id="activity-log">
+                            <!-- Populated dynamically via JS -->
+                            <div class="relative flex items-start space-x-4">
+                                <div class="w-3 h-3 rounded-full bg-brand-500 mt-1 relative z-10 shrink-0"></div>
+                                <div>
+                                    <p class="text-xs text-slate-400 font-medium">Just now</p>
+                                    <p class="text-sm font-medium text-slate-700 mt-0.5">Admin dashboard accessed</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Total Products Synced -->
+                    <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-8 flex flex-col items-center justify-center text-center">
+                        <div class="w-16 h-16 rounded-full bg-brand-50 flex items-center justify-center text-brand-500 mb-4">
+                            <i data-lucide="database" class="w-8 h-8"></i>
+                        </div>
+                        <h3 id="stat-total-products" class="text-4xl font-extrabold text-slate-800">0</h3>
+                        <p class="text-xs text-slate-500 font-medium mt-1 mb-8">Total Products Synced</p>
+                        
+                        <button onclick="forceSync()" class="w-full py-3 bg-brand-500 hover:bg-brand-600 text-white font-bold rounded-lg shadow-md shadow-brand-500/20 transition-all">
+                            Force Sync Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Management View -->
+            <div id="view-inventory" class="hidden space-y-6 animate-fade-in">
+                <div class="flex justify-between items-center mb-2">
+                    <h2 class="text-3xl font-bold text-slate-800">Product Management</h2>
+                    <div class="flex items-center gap-3">
+                    <a href="UploadDatabase.html" class="flex items-center space-x-2 bg-white hover:bg-slate-50 text-slate-700 font-bold px-5 py-2.5 rounded-lg border border-slate-200 shadow-sm transition-all text-sm">
+                        <i data-lucide="upload" class="w-4 h-4"></i>
+                        <span>Upload Database</span>
+                    </a>
+                    <button onclick="openAddModal()" class="flex items-center space-x-2 bg-brand-500 hover:bg-brand-600 text-white font-bold px-5 py-2.5 rounded-lg shadow-md shadow-brand-500/20 transition-all text-sm">
+                        <i data-lucide="plus" class="w-4 h-4"></i>
+                        <span>Add New Item</span>
+                    </button>
+                    </div>
+                </div>
+
+                <!-- Search & Filters -->
+                <div class="flex items-center justify-between gap-4 flex-wrap">
+                    <div class="relative flex-1 max-w-md min-w-[250px]">
+                        <i data-lucide="search" class="w-5 h-5 absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                        <input id="search-input" oninput="filterProducts()" type="text" placeholder="Search by Barcode or Name..." class="w-full pl-12 pr-4 py-3 bg-white border border-slate-200 rounded-lg text-slate-800 placeholder-slate-400 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 shadow-sm">
+                    </div>
+                    <div class="flex items-center space-x-3 overflow-x-auto pb-1 hide-scrollbar">
+                        <select id="sort-by" onchange="filterProducts()" oninput="filterProducts()" class="px-4 py-3 bg-white border border-slate-200 rounded-lg text-sm text-slate-600 focus:outline-none focus:border-brand-500 font-semibold shadow-sm cursor-pointer hover:bg-slate-50 transition-colors">
+                            <option value="default">Default Sort</option>
+                            <option value="name-asc">Name (A-Z)</option>
+                            <option value="name-desc">Name (Z-A)</option>
+                            <option value="price-asc">Price (Lowest)</option>
+                            <option value="price-desc">Price (Highest)</option>
+                        </select>
+                    </div>
+                    <div class="text-sm text-slate-500 font-semibold ml-auto whitespace-nowrap" id="product-count-label">
+                        Found 0 items
+                    </div>
+                </div>
+
+                <!-- Products Table -->
+                <div class="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+                    <table class="w-full text-left text-sm text-slate-600">
+                        <thead class="bg-slate-50 text-xs font-bold text-slate-500 uppercase tracking-wider border-b border-slate-200">
+                            <tr>
+                                <th class="p-4 pl-6">Barcode ID</th>
+                                <th class="p-4">Product Name</th>
+                                <th class="p-4">Price (₱)</th>
+                                <th class="p-4 text-right pr-6">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="products-table-body" class="divide-y divide-slate-100">
+                            <tr>
+                                <td colspan="4" class="p-8 text-center text-slate-400 font-medium">Loading products from
+                                    Firebase...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div id="pagination-controls" class="hidden bg-slate-50 border-t border-slate-200 p-4 flex justify-between items-center text-xs text-slate-500">
+                        <span id="pagination-info" class="font-bold">Page 1 of 1</span>
+                        <div class="flex items-center space-x-2">
+                            <button id="prev-btn" onclick="prevPage()" class="px-4 py-1.5 bg-white border border-slate-200 rounded text-slate-600 hover:bg-slate-100 disabled:opacity-50 disabled:cursor-not-allowed font-medium transition-colors">Prev</button>
+                            <div class="flex items-center space-x-1 mx-2">
+                                <span class="text-slate-600 font-bold">Page</span>
+                                <input type="number" id="page-input" value="1" min="1" max="99" oninput="if(this.value.length > 2) this.value = this.value.slice(0, 2);" onchange="goToPage(this.value)" class="w-12 px-1 py-1 text-center border border-slate-300 rounded-md text-slate-700 font-bold focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 text-xs hide-arrows bg-white shadow-inner">
+                                <span id="total-pages-indicator" class="text-slate-600 font-bold"></span>
+                            </div>
+                            <button id="next-btn" onclick="nextPage()" class="px-4 py-1.5 bg-brand-500 text-white rounded hover:bg-brand-600 disabled:opacity-50 disabled:cursor-not-allowed font-medium transition-colors shadow-sm">Next</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart Management View -->
+            <div id="view-carts" class="hidden space-y-6 animate-fade-in">
+                <div class="flex justify-between items-start mb-6">
+                    <div>
+                        <h2 class="text-3xl font-bold text-slate-800 mb-6">Cart Management</h2>
+                        <div class="border-l-4 border-rose-500 pl-4 py-1">
+                            <h3 class="text-lg font-bold text-slate-800">Smart Cart Monitoring</h3>
+                            <p class="text-sm text-slate-500">Monitor the status, battery level, and health of all smart carts in real-time.</p>
+                        </div>
+                    </div>
+                    <button onclick="simulateFirebaseSync(this)" class="flex items-center space-x-2 bg-emerald-100/50 hover:bg-emerald-100 text-emerald-600 px-4 py-2 rounded-full font-semibold text-sm border border-emerald-200 shadow-sm transition-all focus:outline-none active:scale-95">
+                        <i data-lucide="refresh-cw" class="w-4 h-4" id="sync-icon"></i>
+                        <span>Firebase Synchronized</span>
+                    </button>
+                </div>
+
+                <!-- Stats summary (same as dashboard but for carts tab) -->
+                <div class="flex gap-4 mb-6">
+                    <button onclick="filterCarts('Online')" class="text-left bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-4 flex-1 hover:border-brand-500 hover:shadow-md transition-all focus:outline-none active:scale-95">
+                        <div class="w-12 h-12 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-500">
+                            <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="cart-count-online text-2xl font-bold text-emerald-600 leading-none">0</p>
+                            <p class="text-xs font-bold text-slate-700 mt-1">Online Carts</p>
+                            <p class="text-[10px] text-slate-400">Active & Connected</p>
+                        </div>
+                    </button>
+
+                    <button onclick="filterCarts('Offline')" class="text-left bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-4 flex-1 hover:border-brand-500 hover:shadow-md transition-all focus:outline-none active:scale-95">
+                        <div class="w-12 h-12 rounded-full bg-red-50 flex items-center justify-center text-red-400">
+                            <i data-lucide="wifi-off" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="cart-count-offline text-2xl font-bold text-red-400 leading-none">0</p>
+                            <p class="text-xs font-bold text-slate-700 mt-1">Offline Carts</p>
+                            <p class="text-[10px] text-slate-400">Not Connected</p>
+                        </div>
+                    </button>
+
+                    <button onclick="filterCarts('Low Battery')" class="text-left bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-4 flex-1 hover:border-brand-500 hover:shadow-md transition-all focus:outline-none active:scale-95">
+                        <div class="w-12 h-12 rounded-full bg-amber-50 flex items-center justify-center text-amber-500">
+                            <i data-lucide="battery-low" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="cart-count-lowbattery text-2xl font-bold text-amber-500 leading-none">0</p>
+                            <p class="text-xs font-bold text-slate-700 mt-1">Low Battery</p>
+                            <p class="text-[10px] text-slate-400">Needs Charging</p>
+                        </div>
+                    </button>
+
+                    <button onclick="filterCarts('Error')" class="text-left bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-4 flex-1 hover:border-brand-500 hover:shadow-md transition-all focus:outline-none active:scale-95">
+                        <div class="w-12 h-12 rounded-full bg-rose-50 flex items-center justify-center text-rose-500">
+                            <i data-lucide="alert-triangle" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="cart-count-error text-2xl font-bold text-rose-500 leading-none">0</p>
+                            <p class="text-xs font-bold text-slate-700 mt-1">Error Carts</p>
+                            <p class="text-[10px] text-slate-400">Needs Attention</p>
+                        </div>
+                    </button>
+                </div>
+
+                <!-- Carts Table -->
+                <div class="bg-white rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+                    <div class="flex items-center justify-between p-4 border-b border-slate-200">
+                        <h4 class="font-bold text-slate-800">All Smart Carts</h4>
+                        <div class="flex space-x-4">
+                            <div class="relative">
+                                <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                                <input type="text" id="cart-search-input" oninput="filterCarts('search')" placeholder="Search cart..." class="pl-9 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-brand-500">
+                            </div>
+                            <select id="cart-status-select" onchange="filterCarts('select')" class="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm text-slate-600 focus:outline-none focus:border-brand-500">
+                                <option value="All">All Status</option>
+                                <option value="Online">Online</option>
+                                <option value="Offline">Offline</option>
+                                <option value="Low Battery">Low Battery</option>
+                                <option value="Error">Error</option>
+                            </select>
+                        </div>
+                    </div>
+                    <table class="w-full text-left text-sm text-slate-600">
+                        <thead class="bg-slate-50 text-xs font-bold text-slate-500 uppercase tracking-wider border-b border-slate-200">
+                            <tr>
+                                <th class="p-4 pl-6">Cart Name</th>
+                                <th class="p-4">Status</th>
+                                <th class="p-4">Battery Level</th>
+                                <th class="p-4">Last Seen</th>
+                                <th class="p-4">Message</th>
+                                <th class="p-4 text-right pr-6">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="cart-table-body" class="divide-y divide-slate-100">
+                            <tr><td colspan="6" class="p-8 text-center text-slate-400">Waiting for carts to report...</td></tr>
+                        </tbody>
+                    </table>
+                    <div class="bg-slate-50 border-t border-slate-200 p-4 flex justify-between items-center text-xs text-slate-500">
+                        <span id="cart-showing-text">No carts yet</span>
+                        <button id="auto-refresh-btn" onclick="toggleAutoRefresh()" class="flex items-center space-x-2 text-emerald-600 hover:text-emerald-700 transition-colors focus:outline-none">
+                            <i data-lucide="refresh-cw" class="w-3 h-3 animate-spin"></i>
+                            <span class="font-semibold">Auto refresh: ON</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Monitoring View -->
+            <div id="view-monitoring" class="hidden space-y-6 animate-fade-in">
+                <div class="flex flex-wrap justify-between items-start gap-4">
+                    <div>
+                        <h2 class="text-3xl font-bold text-slate-800">Monitoring</h2>
+                        <p class="text-sm text-slate-500 mt-2">Live admin sign-ins, sign-outs and product management activity.</p>
+                    </div>
+                    <div id="monitoring-connection" class="flex items-center space-x-2 bg-emerald-50 text-emerald-700 px-4 py-2 rounded-full text-sm font-semibold border border-emerald-100">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                        <span>Realtime connected</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Total Events</p>
+                        <p id="monitoring-total-count" class="text-2xl font-extrabold text-slate-800 mt-2">0</p>
+                    </div>
+                    <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Admin Logins</p>
+                        <p id="monitoring-login-count" class="text-2xl font-extrabold text-emerald-600 mt-2">0</p>
+                    </div>
+                    <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Product Changes</p>
+                        <p id="monitoring-product-count" class="text-2xl font-extrabold text-brand-500 mt-2">0</p>
+                    </div>
+                </div>
+
+                <section class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="p-5 border-b border-slate-100 flex flex-wrap justify-between items-center gap-3">
+                        <div>
+                            <h3 class="font-bold text-slate-800">Activity Log</h3>
+                            <p class="text-xs text-slate-500 mt-1">All admin logins, logouts and product changes, newest first. One record per line.</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <select id="monitoring-filter" onchange="renderMonitoringList()"
+                                class="px-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-700 focus:outline-none focus:border-brand-500">
+                                <option value="all">All activity</option>
+                                <option value="login">Logins</option>
+                                <option value="logout">Logouts</option>
+                                <option value="product_created">Added</option>
+                                <option value="product_updated">Edited</option>
+                                <option value="product_deleted">Removed</option>
+                                <option value="product_upload">Uploads</option>
+                                <option value="product_upload_undone">Undone uploads</option>
+                            </select>
+                            <input id="monitoring-search" type="search" oninput="renderMonitoringList()" placeholder="Search admin or product..."
+                                class="w-56 px-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-brand-500">
+                        </div>
+                    </div>
+                    <div class="max-h-[calc(100vh-340px)] min-h-48 overflow-auto">
+                        <table class="w-full text-sm">
+                            <thead class="sticky top-0 bg-slate-50 text-left text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-200">
+                                <tr>
+                                    <th class="px-5 py-3 whitespace-nowrap">Date &amp; Time</th>
+                                    <th class="px-5 py-3">Action</th>
+                                    <th class="px-5 py-3">Admin</th>
+                                    <th class="px-5 py-3">Details</th>
+                                </tr>
+                            </thead>
+                            <tbody id="monitoring-list" class="divide-y divide-slate-100">
+                                <tr><td colspan="4" class="text-sm text-slate-400 text-center py-8">Loading monitoring events...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Add/Edit Product Modal -->
+    <div id="product-modal"
+        class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white w-full max-w-md rounded-2xl p-6 space-y-5 shadow-2xl">
+            <div class="flex justify-between items-center border-b border-slate-100 pb-4">
+                <h3 id="modal-title" class="text-xl font-bold text-slate-800">Add New Product</h3>
+                <button type="button" onclick="closeProductModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x"
+                        class="w-5 h-5"></i></button>
+            </div>
+            <div id="product-modal-error"
+                class="hidden bg-rose-50 text-rose-600 text-xs font-semibold p-3 rounded-lg border border-rose-100 flex items-center space-x-2">
+                <i data-lucide="alert-circle" class="w-4 h-4 shrink-0"></i>
+                <span id="product-modal-error-text"></span>
+            </div>
+            <form id="product-form" onsubmit="saveProduct(event)" class="space-y-4 text-slate-700">
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Barcode Number</label>
+                    <input id="input-barcode" type="text" required placeholder="e.g. 4806026205773" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg text-slate-800 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 font-mono">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Product Name</label>
+                    <input id="input-name" type="text" required placeholder="e.g. Century Tuna Flakes 155g" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg text-slate-800 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Price (₱)</label>
+                    <input id="input-price" type="number" step="0.01" min="0" required placeholder="56.60"
+                        class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg text-slate-800 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 font-mono">
+                </div>
+                <div class="pt-4 flex space-x-3">
+                    <button type="button" onclick="closeProductModal()"
+                        class="flex-1 py-3 bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold rounded-lg text-sm transition-all">Cancel</button>
+                    <button type="submit" id="save-product-btn"
+                        class="flex-1 py-3 bg-brand-500 hover:bg-brand-600 text-white font-bold rounded-lg text-sm shadow-md shadow-brand-500/20 transition-all">Save
+                        Product</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Sync Toast -->
+    <div id="sync-toast"
+        class="hidden fixed bottom-6 right-6 z-[110] px-4 py-3 rounded-xl shadow-lg border text-sm font-semibold flex items-center space-x-2 animate-fade-in">
+        <i id="sync-toast-icon" data-lucide="check-circle" class="w-4 h-4 shrink-0"></i>
+        <span id="sync-toast-text"></span>
+    </div>
+
+    <style>
+        .animate-fade-in {
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+
+    <script>
+        // Firebase Setup
+        const firebaseConfig = {
+            apiKey: "AIzaSyAnpeLs7fpfkWIxdlqttvd9N_kQM1fss0E",
+            authDomain: "cartpunch-a2267.firebaseapp.com",
+            databaseURL: "https://cartpunch-a2267-default-rtdb.asia-southeast1.firebasedatabase.app",
+            projectId: "cartpunch-a2267",
+            storageBucket: "cartpunch-a2267.firebasestorage.app",
+            messagingSenderId: "413542821283",
+            appId: "1:413542821283:web:3bb97cdb6f8b54e774fe16"
+        };
+        firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
+        const db = firebase.database();
+
+        const MAIN_ADMIN_EMAIL = 'cartpunch.security@gmail.com';
+
+        // Carts keep a copy of the product list. Changing productsMeta/version tells
+        // them to download the new names and prices.
+        async function bumpProductsVersion() {
+            try {
+                await db.ref('productsMeta/version').set(firebase.database.ServerValue.TIMESTAMP);
+            } catch (error) {
+                console.error('Could not update the product version for carts:', error);
+            }
+        }
+        let currentAdminProfile = {};
+        let monitoringListenerAttached = false;
+        let monitoringEvents = [];
+        let loggingOut = false;
+
+        function currentDisplayName(user) {
+            return currentAdminProfile.name || user.displayName || user.email || 'Unknown admin';
+        }
+
+        function showCurrentUser(user) {
+            const name = currentDisplayName(user);
+            const role = [currentAdminProfile.position, currentAdminProfile.department].filter(Boolean).join(' · ') ||
+                (user.email === MAIN_ADMIN_EMAIL ? 'Main Admin' : user.email || '');
+            const initials = name.split(/[\s@._-]+/).filter(Boolean).slice(0, 2).map(part => part[0].toUpperCase()).join('') || '?';
+            document.getElementById('current-user-name').textContent = name;
+            document.getElementById('current-user-role').textContent = role;
+            document.getElementById('current-user-initials').textContent = initials;
+        }
+
+        // Record one "login" event per real sign-in. Firebase updates lastSignInTime on every
+        // sign-in, so reopening the dashboard or opening a new tab does not create duplicates,
+        // and a session that was already signed in before this page existed still gets recorded.
+        async function recordSessionLogin(user) {
+            const signInTime = (user.metadata && user.metadata.lastSignInTime) || 'unknown';
+            const storageKey = `cartpunch_login_logged_${user.uid}`;
+            if (localStorage.getItem(storageKey) === signInTime) return;
+            const event = createMonitoringEvent('login', `Signed in (session started ${new Date(signInTime).toLocaleString()}).`);
+            const result = await writeMonitoringEvent(event);
+            if (result.ok) {
+                localStorage.setItem(storageKey, signInTime);
+            } else {
+                showToast(`Could not record your login in Monitoring: ${result.error.message}`, true);
+            }
+        }
+
+        async function logoutAdmin() {
+            if (loggingOut) return;
+            loggingOut = true;
+            const user = auth.currentUser;
+            if (user) {
+                const result = await writeMonitoringEvent(createMonitoringEvent('logout', 'Signed out.'));
+                if (!result.ok) console.error('Could not record logout:', result.error);
+            }
+            await auth.signOut();
+        }
+
+        // Enforce authentication and an approved admin profile.
+        auth.onAuthStateChanged(async user => {
+            if (!user) {
+                window.location.replace('Login.html');
+                return;
+            }
+
+            try {
+                let profile = {};
+                if (user.email === MAIN_ADMIN_EMAIL) {
+                    const profileSnapshot = await db.ref(`admins/${user.uid}`).once('value');
+                    profile = profileSnapshot.val() || {};
+                } else {
+                    const codeVerified = user.emailVerified ||
+                        Number.isFinite((await db.ref(`admin_otp/${user.uid}/verifiedAt`).once('value')).val());
+                    if (!codeVerified) {
+                        window.location.replace('VerifyCode.html');
+                        return;
+                    }
+                    const profileSnapshot = await db.ref(`admins/${user.uid}`).once('value');
+                    profile = profileSnapshot.val();
+                    if (!profile || profile.role !== 'admin') {
+                        await auth.signOut();
+                        window.location.replace('Login.html');
+                        return;
+                    }
+                }
+                currentAdminProfile = profile;
+                document.documentElement.classList.remove('auth-pending');
+                showCurrentUser(user);
+                subscribeToMonitoring();
+                subscribeToCarts();
+                recordSessionLogin(user);
+                startSessionTimeout({ auth, db, user, profile: currentAdminProfile });
+            } catch (error) {
+                console.error('Could not verify admin access:', error);
+                await auth.signOut();
+                window.location.replace('Login.html');
+            }
+        });
+
+        let allProducts = [];
+        let activityLogs = [];
+
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Ensure state persists across reloads and URL hash changes
+        document.addEventListener("DOMContentLoaded", () => {
+            let savedTab = window.location.hash.replace('#', '');
+            if (!['dashboard', 'inventory', 'carts', 'monitoring'].includes(savedTab)) {
+                savedTab = localStorage.getItem("cartpunch_admin_tab") || "dashboard";
+            }
+            switchTab(savedTab);
+        });
+
+        window.addEventListener('hashchange', () => {
+            const hash = window.location.hash.replace('#', '');
+            if (['dashboard', 'inventory', 'carts', 'monitoring'].includes(hash)) {
+                switchTab(hash, false);
+            }
+        });
+
+        function escapeHtml(value) {
+            return String(value ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        let toastTimer = null;
+        function showToast(message, isError = false) {
+            const toast = document.getElementById('sync-toast');
+            const icon = document.getElementById('sync-toast-icon');
+            const text = document.getElementById('sync-toast-text');
+            if (!toast || !text) return;
+
+            toast.className = `fixed bottom-6 right-6 z-[110] px-4 py-3 rounded-xl shadow-lg border text-sm font-semibold flex items-center space-x-2 animate-fade-in ${
+                isError
+                    ? 'bg-rose-50 text-rose-700 border-rose-200'
+                    : 'bg-emerald-50 text-emerald-700 border-emerald-200'
+            }`;
+            if (icon) {
+                icon.setAttribute('data-lucide', isError ? 'alert-circle' : 'check-circle');
+            }
+            text.innerText = message;
+            toast.classList.remove('hidden');
+            lucide.createIcons();
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('hidden'), 3500);
+        }
+
+        function applyProductsSnapshot(snapshot) {
+            const data = snapshot.val();
+            allProducts = [];
+            if (data) {
+                Object.keys(data).forEach(key => {
+                    const raw = data[key];
+                    if (!raw || typeof raw !== 'object') return;
+                    const itemName = raw.name || raw.item_name || raw.item_description || raw.description || 'Unknown Item';
+                    const itemPrice = parseFloat(raw.price !== undefined ? raw.price : raw.unit_price) || 0;
+                    const barcode = String(raw.sku || key);
+                    allProducts.push({
+                        ...raw,
+                        dbKey: key,
+                        barcode: barcode,
+                        name: itemName,
+                        price: itemPrice
+                    });
+                });
+            }
+            document.getElementById('stat-total-products').innerText = allProducts.length.toLocaleString();
+            const now = new Date();
+            const lastSyncEl = document.getElementById('last-sync-time');
+            if (lastSyncEl) {
+                lastSyncEl.innerText = `Last sync: ${now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}`;
+            }
+            filterProducts(false);
+        }
+
+        // Listen for Realtime Products
+        db.ref('products').on('value', applyProductsSnapshot, (error) => {
+            console.error('Firebase products listener error:', error);
+            showToast('Firebase sync error: ' + error.message, true);
+        });
+
+        async function forceSync() {
+            const syncBtn = document.getElementById('sync-status');
+            syncBtn.innerText = "Syncing...";
+            syncBtn.parentElement.classList.replace('text-emerald-600', 'text-brand-500');
+            syncBtn.parentElement.classList.replace('bg-emerald-100/50', 'bg-brand-50');
+
+            try {
+                const snapshot = await db.ref('products').once('value');
+                applyProductsSnapshot(snapshot);
+                addActivityLog("Just now", `Synced ${allProducts.length.toLocaleString()} products from Firebase`, "brand");
+                showToast(`Synced ${allProducts.length.toLocaleString()} products from Firebase`);
+            } catch (err) {
+                console.error('Force sync error:', err);
+                showToast('Sync failed: ' + err.message, true);
+            } finally {
+                syncBtn.innerText = "Firebase Synchronized";
+                syncBtn.parentElement.classList.replace('text-brand-500', 'text-emerald-600');
+                syncBtn.parentElement.classList.replace('bg-brand-50', 'bg-emerald-100/50');
+            }
+        }
+
+        function addActivityLog(time, text, color) {
+            const container = document.getElementById('activity-log');
+            const colorClass = color === 'brand' ? 'bg-brand-500' : color === 'emerald' ? 'bg-emerald-500' : color === 'amber' ? 'bg-amber-500' : 'bg-slate-400';
+            
+            const logHTML = `
+                <div class="relative flex items-start space-x-4 animate-fade-in">
+                    <div class="w-3 h-3 rounded-full ${colorClass} mt-1.5 relative z-10 shrink-0 border-2 border-white"></div>
+                    <div>
+                        <p class="text-[11px] text-slate-400 font-bold">${time}</p>
+                        <p class="text-sm font-medium text-slate-700 mt-0.5">${text}</p>
+                    </div>
+                </div>
+            `;
+            // insert at top
+            container.insertAdjacentHTML('afterbegin', logHTML);
+            
+            // keep only top 4
+            if(container.children.length > 4) {
+                container.removeChild(container.lastElementChild);
+            }
+        }
+
+        function subscribeToMonitoring() {
+            if (monitoringListenerAttached) return;
+            monitoringListenerAttached = true;
+            db.ref('monitoring').orderByChild('timestamp').on(
+                'value',
+                renderMonitoringEvents,
+                error => {
+                    console.error('Firebase monitoring listener error:', error);
+                    const connection = document.getElementById('monitoring-connection');
+                    connection.className = 'flex items-center space-x-2 bg-rose-50 text-rose-700 px-4 py-2 rounded-full text-sm font-semibold border border-rose-100';
+                    connection.innerHTML = '<span class="w-2 h-2 rounded-full bg-rose-500"></span><span>Monitoring unavailable</span>';
+                    document.getElementById('monitoring-list').innerHTML =
+                        '<tr><td colspan="4" class="text-sm text-rose-600 text-center py-8">Could not load monitoring events. Check your connection and admin access.</td></tr>';
+                }
+            );
+        }
+
+        function renderMonitoringEvents(snapshot) {
+            const data = snapshot.val() || {};
+            const events = Object.keys(data)
+                .map(key => ({ ...data[key], eventId: key }))
+                .filter(event => event && typeof event === 'object')
+                .sort((a, b) => (Number(b.timestamp) || 0) - (Number(a.timestamp) || 0));
+            const loginCount = events.filter(event => event.type === 'login').length;
+            const productCount = events.filter(event => event.type && event.type.startsWith('product_')).length;
+
+            document.getElementById('monitoring-total-count').innerText = events.length.toLocaleString();
+            document.getElementById('monitoring-login-count').innerText = loginCount.toLocaleString();
+            document.getElementById('monitoring-product-count').innerText = productCount.toLocaleString();
+
+            monitoringEvents = events;
+            renderMonitoringList();
+        }
+
+        function renderMonitoringList() {
+            const list = document.getElementById('monitoring-list');
+            const filter = document.getElementById('monitoring-filter').value;
+            const query = document.getElementById('monitoring-search').value.trim().toLowerCase();
+            const events = monitoringEvents.filter(event => {
+                if (filter !== 'all' && event.type !== filter) return false;
+                if (!query) return true;
+                return [event.displayName, event.email, event.details, event.productName, event.productBarcode]
+                    .some(value => typeof value === 'string' && value.toLowerCase().includes(query));
+            });
+            if (events.length === 0) {
+                list.innerHTML = `<tr><td colspan="4" class="text-sm text-slate-400 text-center py-8">${monitoringEvents.length ? 'No records match this filter.' : 'No monitoring events recorded yet.'}</td></tr>`;
+                return;
+            }
+
+            const labels = {
+                login: 'Login',
+                logout: 'Logout',
+                product_created: 'Added',
+                product_updated: 'Edited',
+                product_deleted: 'Removed',
+                product_upload: 'Uploaded',
+                product_upload_undone: 'Undo upload'
+            };
+            const colors = {
+                login: 'bg-emerald-50 text-emerald-700 border-emerald-100',
+                logout: 'bg-slate-100 text-slate-600 border-slate-200',
+                product_created: 'bg-blue-50 text-blue-700 border-blue-100',
+                product_updated: 'bg-amber-50 text-amber-700 border-amber-100',
+                product_deleted: 'bg-rose-50 text-rose-700 border-rose-100',
+                product_upload: 'bg-violet-50 text-violet-700 border-violet-100',
+                product_upload_undone: 'bg-slate-100 text-slate-700 border-slate-200'
+            };
+
+            list.innerHTML = events.map(event => {
+                const timestamp = Number(event.timestamp);
+                const time = Number.isFinite(timestamp)
+                    ? new Date(timestamp).toLocaleString()
+                    : 'Time unavailable';
+                const label = labels[event.type] || 'Activity';
+                const color = colors[event.type] || 'bg-slate-50 text-slate-700 border-slate-100';
+                const displayName = event.displayName || event.email || 'Unknown admin';
+                const userDetails = [event.position, event.department].filter(Boolean).join(' · ');
+                const adminTitle = [displayName, event.email, userDetails].filter(Boolean).join('\n');
+
+                return `
+                    <tr class="hover:bg-slate-50">
+                        <td class="px-5 py-2.5 whitespace-nowrap text-slate-600 tabular-nums"><time>${escapeHtml(time)}</time></td>
+                        <td class="px-5 py-2.5 whitespace-nowrap"><span class="px-2.5 py-0.5 rounded-full border text-xs font-bold ${color}">${escapeHtml(label)}</span></td>
+                        <td class="px-5 py-2.5 whitespace-nowrap font-semibold text-slate-800" title="${escapeHtml(adminTitle)}">${escapeHtml(displayName)}</td>
+                        <td class="px-5 py-2.5 text-slate-600">${escapeHtml(event.details || '')}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function createMonitoringEvent(type, details, product = {}) {
+            const user = auth.currentUser;
+            if (!user) {
+                throw new Error('No authenticated admin is available to record this change.');
+            }
+
+            const event = {
+                type,
+                uid: user.uid,
+                email: user.email || currentAdminProfile.email || '',
+                displayName: currentAdminProfile.name || user.displayName || user.email || 'Unknown admin',
+                timestamp: Date.now(),
+                details
+            };
+            // Blank fields are left out: the database does not store empty values.
+            const position = currentAdminProfile.position || (user.email === MAIN_ADMIN_EMAIL ? 'Main Admin' : '');
+            if (position) event.position = position;
+            if (currentAdminProfile.department) event.department = currentAdminProfile.department;
+            if (product.name) event.productName = product.name;
+            if (product.barcode) event.productBarcode = product.barcode;
+
+            const eventRef = db.ref('monitoring').push();
+            return {
+                path: `monitoring/${eventRef.key}`,
+                value: event
+            };
+        }
+
+        async function writeMonitoringEvent(event) {
+            try {
+                await db.ref(event.path).set(event.value);
+                return { ok: true };
+            } catch (error) {
+                console.error('Could not write monitoring event:', error);
+                return { ok: false, error };
+            }
+        }
+
+        let currentFilteredProducts = [];
+        let currentPage = 1;
+        const ITEMS_PER_PAGE = 100;
+
+        function renderProducts(list, page = 1) {
+            currentPage = page;
+            currentFilteredProducts = list;
+            const tbody = document.getElementById('products-table-body');
+            document.getElementById('product-count-label').innerText = `Found ${list.length.toLocaleString()} items`;
+
+            const paginationContainer = document.getElementById('pagination-controls');
+
+            if (list.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="4" class="p-8 text-center text-slate-400 font-medium">No matching products found.</td></tr>`;
+                if (paginationContainer) paginationContainer.classList.add('hidden');
+                return;
+            }
+
+            const totalPages = Math.ceil(list.length / ITEMS_PER_PAGE);
+            const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+            const endIndex = startIndex + ITEMS_PER_PAGE;
+            const displayList = list.slice(startIndex, endIndex);
+
+            tbody.innerHTML = displayList.map(item => {
+                const encodedKey = encodeURIComponent(item.dbKey);
+                return `
+                <tr class="hover:bg-slate-50 transition-colors group">
+                    <td class="p-4 pl-6 font-mono font-medium text-slate-500">${escapeHtml(item.barcode)}</td>
+                    <td class="p-4 font-bold text-slate-800">${escapeHtml(item.name)}</td>
+                    <td class="p-4 font-mono text-slate-700 font-semibold">₱${parseFloat(item.price || 0).toFixed(2)}</td>
+                    <td class="p-4 text-right pr-6 space-x-1">
+                        <button type="button" onclick="editProduct(decodeURIComponent('${encodedKey}'))" title="Edit Product" class="p-2 text-slate-400 hover:text-brand-500 hover:bg-brand-50 rounded-md transition-all"><i data-lucide="edit-3" class="w-4 h-4"></i></button>
+                        <button type="button" onclick="deleteProduct(decodeURIComponent('${encodedKey}'))" title="Delete Product" class="p-2 text-slate-400 hover:text-red-500 hover:bg-red-50 rounded-md transition-all"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+                    </td>
+                </tr>
+                `;
+            }).join('');
+            lucide.createIcons();
+
+            // Update Pagination
+            if (paginationContainer) {
+                paginationContainer.classList.remove('hidden');
+                const pageInput = document.getElementById('page-input');
+                if (pageInput) pageInput.value = currentPage;
+                
+                const totalIndicator = document.getElementById('total-pages-indicator');
+                if (totalIndicator) totalIndicator.innerText = `of ${totalPages}`;
+                
+                document.getElementById('pagination-info').innerText = `Showing ${startIndex + 1} to ${Math.min(endIndex, list.length)} of ${list.length} items`;
+                document.getElementById('prev-btn').disabled = currentPage === 1;
+                document.getElementById('next-btn').disabled = currentPage === totalPages || totalPages === 0;
+            }
+        }
+
+        function goToPage(pageNum) {
+            const totalPages = Math.ceil(currentFilteredProducts.length / ITEMS_PER_PAGE);
+            let page = parseInt(pageNum, 10);
+            if (isNaN(page) || page < 1) page = 1;
+            if (page > totalPages) page = totalPages;
+            
+            // Re-sync input if it was out of bounds
+            const pageInput = document.getElementById('page-input');
+            if (pageInput) pageInput.value = page;
+
+            if (page !== currentPage && page >= 1 && page <= totalPages) {
+                renderProducts(currentFilteredProducts, page);
+            }
+        }
+
+        function nextPage() {
+            const totalPages = Math.ceil(currentFilteredProducts.length / ITEMS_PER_PAGE);
+            if (currentPage < totalPages) {
+                renderProducts(currentFilteredProducts, currentPage + 1);
+            }
+        }
+
+        function prevPage() {
+            if (currentPage > 1) {
+                renderProducts(currentFilteredProducts, currentPage - 1);
+            }
+        }
+
+        function filterProducts(resetPage = true) {
+            const searchInput = document.getElementById('search-input');
+            const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
+            const sortSelect = document.getElementById('sort-by');
+            const sortBy = sortSelect ? sortSelect.value : 'default';
+
+            // 1. Filter by Search Query
+            let filtered = allProducts.filter(p => {
+                const barcode = (p.barcode || '').toString().toLowerCase();
+                const name = (p.name || '').toString().toLowerCase();
+                const matchesSearch = !query || barcode.includes(query) || name.includes(query);
+                return matchesSearch;
+            });
+
+            // 2. Sort the array
+            filtered.sort((a, b) => {
+                if (sortBy === 'name-asc') {
+                    return (a.name || '').localeCompare(b.name || '');
+                } else if (sortBy === 'name-desc') {
+                    return (b.name || '').localeCompare(a.name || '');
+                } else if (sortBy === 'price-asc') {
+                    return (parseFloat(a.price) || 0) - (parseFloat(b.price) || 0);
+                } else if (sortBy === 'price-desc') {
+                    return (parseFloat(b.price) || 0) - (parseFloat(a.price) || 0);
+                }
+                return 0; // default (keeps Firebase's default key order)
+            });
+
+            const totalPages = Math.max(1, Math.ceil(filtered.length / ITEMS_PER_PAGE));
+            const targetPage = resetPage ? 1 : Math.min(currentPage, totalPages);
+            renderProducts(filtered, targetPage);
+        }
+
+        // Navigation Tabs with localStorage persistence
+        function switchTab(tab, updateHash = true) {
+            localStorage.setItem("cartpunch_admin_tab", tab);
+            if (updateHash) {
+                history.pushState(null, null, `#${tab}`);
+            }
+            
+            ['dashboard', 'inventory', 'carts', 'monitoring'].forEach(t => {
+                document.getElementById(`view-${t}`).classList.add('hidden');
+                document.getElementById(`nav-${t}`).className = 'w-full flex items-center space-x-3 px-4 py-3 rounded-md font-medium text-sm transition-all text-white/90 hover:bg-white/10 hover:text-white';
+            });
+            
+            document.getElementById(`view-${tab}`).classList.remove('hidden');
+            document.getElementById(`nav-${tab}`).className = 'w-full flex items-center space-x-3 px-4 py-3 rounded-md font-medium text-sm transition-all bg-white text-brand-500 shadow-sm';
+        }
+
+        let editingKey = null;
+
+        function showProductModalError(msg) {
+            const box = document.getElementById('product-modal-error');
+            const text = document.getElementById('product-modal-error-text');
+            if (!box || !text) return;
+            text.innerText = msg;
+            box.classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function hideProductModalError() {
+            const box = document.getElementById('product-modal-error');
+            if (box) box.classList.add('hidden');
+        }
+
+        // Modal Handlers
+        function openAddModal() {
+            editingKey = null;
+            hideProductModalError();
+            document.getElementById('modal-title').innerText = 'Add New Product';
+            document.getElementById('input-barcode').value = '';
+            document.getElementById('input-barcode').disabled = false;
+            document.getElementById('input-name').value = '';
+            document.getElementById('input-price').value = '';
+            document.getElementById('product-modal').classList.remove('hidden');
+        }
+
+        function closeProductModal() {
+            hideProductModalError();
+            document.getElementById('product-modal').classList.add('hidden');
+        }
+
+        function editProduct(dbKey) {
+            const prod = allProducts.find(p => p.dbKey === dbKey || p.barcode === dbKey);
+            if (!prod) return;
+            editingKey = prod.dbKey;
+            hideProductModalError();
+            document.getElementById('modal-title').innerText = 'Edit Product';
+            document.getElementById('input-barcode').value = prod.barcode;
+            document.getElementById('input-barcode').disabled = false;
+            document.getElementById('input-name').value = prod.name;
+            document.getElementById('input-price').value = prod.price;
+            document.getElementById('product-modal').classList.remove('hidden');
+        }
+
+        async function saveProduct(e) {
+            e.preventDefault();
+            hideProductModalError();
+
+            if (!auth.currentUser) {
+                return showProductModalError('Your admin session expired. Please sign in again.');
+            }
+
+            const newBarcode = document.getElementById('input-barcode').value.trim();
+            const name = document.getElementById('input-name').value.trim();
+            const price = parseFloat(document.getElementById('input-price').value);
+
+            if (!newBarcode || !name || isNaN(price) || price < 0) {
+                return showProductModalError('Please enter a valid barcode number, product name, and non-negative price.');
+            }
+
+            // Firebase RTDB keys cannot contain . # $ [ ] /
+            if (/[.#$\[\]\/]/.test(newBarcode)) {
+                return showProductModalError('Barcode cannot contain . # $ [ ] or / characters.');
+            }
+
+            const conflict = allProducts.find(p => (p.dbKey === newBarcode || p.barcode === newBarcode) && p.dbKey !== editingKey);
+            if (conflict) {
+                const actionLabel = editingKey ? 'reassign to' : 'overwrite';
+                if (!confirm(`Barcode "${newBarcode}" already exists (${conflict.name}). Do you want to ${actionLabel} it?`)) {
+                    return;
+                }
+            }
+
+            const existingProduct = editingKey ? allProducts.find(product => product.dbKey === editingKey) : null;
+            const roundedPrice = Math.round(price * 100) / 100;
+            const productData = {
+                sku: newBarcode,
+                name: name,
+                item_name: name,
+                item_description: name,
+                price: roundedPrice,
+                unit_price: roundedPrice,
+                updatedAt: Date.now()
+            };
+            if (existingProduct && Object.prototype.hasOwnProperty.call(existingProduct, 'stock')) {
+                productData.stock = existingProduct.stock;
+            }
+            if (existingProduct && existingProduct.category) {
+                productData.category = existingProduct.category;
+            }
+            const saveBtn = document.getElementById('save-product-btn');
+            saveBtn.disabled = true;
+            saveBtn.innerText = 'Saving...';
+
+            try {
+                const updates = {};
+                if (editingKey && editingKey !== newBarcode) {
+                    updates[editingKey] = null;
+                }
+                updates[newBarcode] = productData;
+                await auth.currentUser.getIdToken(true);
+                await db.ref('products').update(updates);
+                await bumpProductsVersion();
+
+                const now = new Date();
+                const actionType = editingKey ? 'product_updated' : 'product_created';
+                const logLabel = editingKey
+                    ? (editingKey !== newBarcode ? `Updated ${editingKey} -> ${newBarcode}: ${name}` : `Updated ${newBarcode}: ${name}`)
+                    : `Added ${newBarcode}: ${name}`;
+                addActivityLog(now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), logLabel, 'emerald');
+                const changes = [];
+                if (existingProduct) {
+                    if (existingProduct.name !== name) {
+                        changes.push(`name changed from "${existingProduct.name}" to "${name}"`);
+                    }
+                    if (Number(existingProduct.price) !== roundedPrice) {
+                        changes.push(`price changed from ₱${Number(existingProduct.price || 0).toFixed(2)} to ₱${roundedPrice.toFixed(2)}`);
+                    }
+                    if (existingProduct.barcode !== newBarcode) {
+                        changes.push(`barcode changed from "${existingProduct.barcode}" to "${newBarcode}"`);
+                    }
+                }
+                const eventDetails = existingProduct
+                    ? `Updated product "${name}" (${newBarcode})${changes.length ? `: ${changes.join('; ')}.` : '.'}`
+                    : `Created product "${name}" (${newBarcode}) at ₱${roundedPrice.toFixed(2)}.`;
+                const monitoringEvent = createMonitoringEvent(
+                    actionType,
+                    eventDetails,
+                    { name, barcode: newBarcode }
+                );
+                const logResult = await writeMonitoringEvent(monitoringEvent);
+                closeProductModal();
+                showToast(
+                    logResult.ok
+                        ? `${editingKey ? 'Updated' : 'Added'} "${name}" (${newBarcode}) and recorded the activity in Firebase`
+                        : `Product saved, but monitoring logging failed: ${logResult.error.message}`,
+                    !logResult.ok
+                );
+            } catch (error) {
+                console.error("Firebase save error:", error);
+                showProductModalError("Error saving to Firebase: " + error.message);
+            } finally {
+                saveBtn.disabled = false;
+                saveBtn.innerText = 'Save Product';
+            }
+        }
+
+        async function deleteProduct(dbKey) {
+            const prod = allProducts.find(p => p.dbKey === dbKey || p.barcode === dbKey);
+            const targetKey = prod ? prod.dbKey : dbKey;
+            const label = prod ? `${prod.name} (${prod.barcode})` : dbKey;
+
+            if (!auth.currentUser) {
+                return showToast('Your admin session expired. Please sign in again.', true);
+            }
+
+            if (!confirm(`Are you sure you want to delete "${label}" from Firebase?`)) {
+                return;
+            }
+
+            try {
+                await auth.currentUser.getIdToken(true);
+                const monitoringEvent = createMonitoringEvent(
+                    'product_deleted',
+                    `Deleted product "${label}".`,
+                    { name: prod ? prod.name : '', barcode: prod ? prod.barcode : targetKey }
+                );
+                await db.ref(`products/${targetKey}`).remove();
+                await bumpProductsVersion();
+                const now = new Date();
+                addActivityLog(now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), `Deleted product: ${label}`, 'rose');
+                const logResult = await writeMonitoringEvent(monitoringEvent);
+                showToast(
+                    logResult.ok
+                        ? `Deleted "${label}" and recorded the activity in Firebase`
+                        : `Product deleted, but monitoring logging failed: ${logResult.error.message}`,
+                    !logResult.ok
+                );
+            } catch (error) {
+                console.error("Firebase delete error:", error);
+                showToast("Error deleting product: " + error.message, true);
+            }
+        }
+        
+        // --- Added Interactive Logic ---
+        function simulateFirebaseSync(btn) {
+            const icon = btn.querySelector('#sync-icon');
+            icon.classList.add('animate-spin');
+            setTimeout(() => icon.classList.remove('animate-spin'), 1000);
+        }
+
+        let autoRefreshStatus = true;
+        function toggleAutoRefresh() {
+            autoRefreshStatus = !autoRefreshStatus;
+            const btn = document.getElementById('auto-refresh-btn');
+            if (autoRefreshStatus) {
+                btn.className = "flex items-center space-x-2 text-emerald-600 hover:text-emerald-700 transition-colors focus:outline-none";
+                btn.innerHTML = `<i data-lucide="refresh-cw" class="w-3 h-3 animate-spin"></i><span class="font-semibold">Auto refresh: ON</span>`;
+            } else {
+                btn.className = "flex items-center space-x-2 text-slate-400 hover:text-slate-600 transition-colors focus:outline-none";
+                btn.innerHTML = `<i data-lucide="refresh-cw" class="w-3 h-3"></i><span class="font-semibold">Auto refresh: OFF</span>`;
+            }
+            lucide.createIcons();
+        }
+
+        let modalAutoRefreshStatus = true;
+        function toggleModalAutoRefresh() {
+            modalAutoRefreshStatus = !modalAutoRefreshStatus;
+            const btn = document.getElementById('modal-auto-refresh-btn');
+            if (modalAutoRefreshStatus) {
+                btn.className = "flex items-center space-x-2 text-emerald-600 hover:text-emerald-700 transition-colors focus:outline-none mb-1";
+                btn.innerHTML = `<i data-lucide="refresh-cw" class="w-4 h-4 animate-spin"></i><span class="font-semibold">Auto refresh: ON</span>`;
+            } else {
+                btn.className = "flex items-center space-x-2 text-slate-400 hover:text-slate-600 transition-colors focus:outline-none mb-1";
+                btn.innerHTML = `<i data-lucide="refresh-cw" class="w-4 h-4"></i><span class="font-semibold">Auto refresh: OFF</span>`;
+            }
+            lucide.createIcons();
+        }
+
+        // ---------- Live cart status (carts/<id>/status, sent by each cart every 30 s) ----------
+        const CART_OFFLINE_AFTER_MS = 90 * 1000;
+        const CART_LOW_BATTERY = 20;
+        let cartsData = {};
+        let serverTimeOffset = 0;
+        let cartsListenerAttached = false;
+        let cartQuickFilter = 'All';
+        let activeModalTargetCart = null;
+
+        function serverNow() {
+            return Date.now() + serverTimeOffset;
+        }
+
+        function subscribeToCarts() {
+            if (cartsListenerAttached) return;
+            cartsListenerAttached = true;
+            db.ref('.info/serverTimeOffset').on('value', snap => { serverTimeOffset = snap.val() || 0; });
+            db.ref('carts').on('value', snap => {
+                cartsData = snap.val() || {};
+                renderCarts();
+            }, error => {
+                console.error('Cart status listener error:', error);
+                document.getElementById('cart-table-body').innerHTML =
+                    `<tr><td colspan="6" class="p-8 text-center text-rose-600">Could not load cart status: ${escapeHtml(error.message)}</td></tr>`;
+            });
+            // Re-check every 5 s so a cart that stops reporting turns Offline without a refresh.
+            setInterval(renderCarts, 5000);
+        }
+
+        function cartList() {
+            const now = serverNow();
+            return Object.keys(cartsData).sort().map(id => {
+                const st = (cartsData[id] && cartsData[id].status) || {};
+                const lastSeen = Number(st.lastSeen) || 0;
+                const online = lastSeen > 0 && now - lastSeen < CART_OFFLINE_AFTER_MS;
+                const battery = Number.isFinite(st.battery) ? st.battery : null;
+                const scannerOk = st.scanner === 'ok';
+                const displayOk = st.display === 'ok';
+                const lowBattery = online && battery !== null && battery <= CART_LOW_BATTERY;
+                const error = online && (!scannerOk || !displayOk);
+                let status = 'Online';
+                if (!online) status = 'Offline';
+                else if (error) status = 'Error';
+                else if (lowBattery) status = 'Low Battery';
+                const problems = [];
+                if (!scannerOk) problems.push('Scanner not responding');
+                if (!displayOk) problems.push('Display not responding');
+                if (lowBattery) problems.push('Low battery');
+                return { id, st, lastSeen, online, battery, scannerOk, displayOk, lowBattery, error, status, problems };
+            });
+        }
+
+        function timeAgo(ms) {
+            if (!ms) return 'Never';
+            const sec = Math.max(0, Math.round((serverNow() - ms) / 1000));
+            if (sec < 10) return 'Just now';
+            if (sec < 60) return `${sec} sec ago`;
+            if (sec < 3600) return `${Math.floor(sec / 60)} min ago`;
+            if (sec < 86400) return `${Math.floor(sec / 3600)} hr ago`;
+            return `${Math.floor(sec / 86400)} day(s) ago`;
+        }
+
+        function wifiLabel(rssi) {
+            if (!Number.isFinite(rssi)) return '';
+            if (rssi >= -60) return `Strong Wi-Fi (${rssi} dBm)`;
+            if (rssi >= -70) return `Good Wi-Fi (${rssi} dBm)`;
+            if (rssi >= -80) return `Weak Wi-Fi (${rssi} dBm)`;
+            return `Very weak Wi-Fi (${rssi} dBm)`;
+        }
+
+        function batteryIcon(cart) {
+            if (cart.battery === null) return 'battery';
+            if (cart.battery <= CART_LOW_BATTERY) return 'battery-low';
+            if (cart.battery <= 60) return 'battery-medium';
+            return 'battery-full';
+        }
+
+        const CART_BADGES = {
+            'Online': ['bg-emerald-50 text-emerald-600 border-emerald-100', 'bg-emerald-500'],
+            'Offline': ['bg-slate-100 text-slate-500 border-slate-200', 'bg-slate-400'],
+            'Low Battery': ['bg-amber-50 text-amber-600 border-amber-100', 'bg-amber-500'],
+            'Error': ['bg-rose-50 text-rose-600 border-rose-100', 'bg-rose-500']
+        };
+
+        function statusPill(ok, okText, badText, offline) {
+            if (offline) {
+                return '<span class="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-500 flex items-center space-x-2 w-max"><div class="w-2 h-2 rounded-full bg-slate-400"></div><span>Unknown (cart offline)</span></span>';
+            }
+            return ok
+                ? `<span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700 flex items-center space-x-2 w-max"><div class="w-2 h-2 rounded-full bg-green-500"></div><span>${okText}</span></span>`
+                : `<span class="px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-700 flex items-center space-x-2 w-max"><div class="w-2 h-2 rounded-full bg-rose-500"></div><span>${badText}</span></span>`;
+        }
+
+        function setDashCard(prefix, total, okCount, okText, badText) {
+            const dot = document.getElementById(`${prefix}-dot`);
+            const text = document.getElementById(`${prefix}-text`);
+            const sub = document.getElementById(`${prefix}-sub`);
+            if (total === 0) {
+                dot.className = 'w-2 h-2 rounded-full bg-slate-300';
+                text.className = 'text-xs font-semibold text-slate-500';
+                text.textContent = 'No carts online';
+                sub.textContent = Object.keys(cartsData).length ? 'All carts are offline' : 'No cart has reported yet';
+                return;
+            }
+            const allOk = okCount === total;
+            dot.className = `w-2 h-2 rounded-full ${allOk ? 'bg-emerald-500' : 'bg-rose-500'}`;
+            text.className = `text-xs font-semibold ${allOk ? 'text-emerald-600' : 'text-rose-600'}`;
+            text.textContent = allOk ? okText : badText;
+            sub.textContent = `${okCount} of ${total} online cart${total === 1 ? '' : 's'} OK`;
+        }
+
+        function renderCarts() {
+            const carts = cartList();
+            const online = carts.filter(c => c.online);
+            const counts = {
+                online: online.length,
+                offline: carts.length - online.length,
+                lowbattery: carts.filter(c => c.lowBattery).length,
+                error: carts.filter(c => c.error).length
+            };
+            Object.keys(counts).forEach(k => {
+                document.querySelectorAll(`.cart-count-${k}`).forEach(el => { el.textContent = counts[k]; });
+            });
+            setDashCard('dash-scanner', online.length, online.filter(c => c.scannerOk).length, 'Operational', 'Needs attention');
+            setDashCard('dash-display', online.length, online.filter(c => c.displayOk).length, 'Active', 'Needs attention');
+
+            // Main table
+            const body = document.getElementById('cart-table-body');
+            if (!carts.length) {
+                body.innerHTML = '<tr><td colspan="6" class="p-8 text-center text-slate-400">No carts have reported yet. Switch on a cart with the CartPunch firmware and it will appear here within 30 seconds.</td></tr>';
+            } else {
+                body.innerHTML = carts.map(c => {
+                    const [pill, dot] = CART_BADGES[c.status];
+                    const batteryText = c.battery === null ? '-' : `${c.battery}%`;
+                    const volts = Number.isFinite(c.st.batteryVoltage) && c.online ? `<span class="block text-[10px] text-slate-400 font-sans">${c.st.batteryVoltage.toFixed(2)} V</span>` : '';
+                    let message;
+                    if (!c.online) {
+                        message = '<span class="text-slate-500 flex items-center space-x-2"><i data-lucide="wifi-off" class="w-4 h-4"></i><span>Not connected</span></span>';
+                    } else if (c.problems.length) {
+                        message = `<span class="${c.error ? 'text-rose-600' : 'text-amber-600'} flex items-center space-x-2 font-medium"><i data-lucide="alert-triangle" class="w-4 h-4"></i><span>${escapeHtml(c.problems.join(', '))}</span></span>`;
+                    } else {
+                        message = '<span class="text-emerald-600 flex items-center space-x-2 font-medium"><i data-lucide="check-circle" class="w-4 h-4"></i><span>All systems OK</span></span>';
+                    }
+                    const id = escapeHtml(c.id);
+                    return `<tr class="cart-row hover:bg-slate-50 transition-colors" data-status="${c.status}" data-online="${c.online}" data-cart="${id}">
+                        <td class="p-4 pl-6 font-bold text-slate-800"><span class="flex items-center space-x-2"><i data-lucide="shopping-cart" class="w-4 h-4 ${c.online ? 'text-emerald-500' : 'text-slate-400'}"></i><span>${id}</span></span></td>
+                        <td class="p-4"><span class="px-2.5 py-1 rounded-full text-xs font-bold border flex items-center space-x-1 w-max ${pill}"><div class="w-1.5 h-1.5 rounded-full ${dot}"></div><span>${c.status}</span></span></td>
+                        <td class="p-4 font-mono ${c.lowBattery ? 'text-amber-600 font-bold' : 'text-slate-600'}"><span class="flex items-center space-x-2"><span>${batteryText}</span><i data-lucide="${batteryIcon(c)}" class="w-4 h-4"></i></span>${volts}</td>
+                        <td class="p-4"><p class="font-medium text-slate-700">${timeAgo(c.lastSeen)}</p><p class="text-[10px] text-slate-400">${c.online ? escapeHtml(wifiLabel(c.st.wifiRssi)) : 'No connection'}</p></td>
+                        <td class="p-4">${message}</td>
+                        <td class="p-4 text-right pr-6"><button data-cart-details="${id}" class="px-3 py-1.5 border border-slate-200 rounded-md text-slate-500 hover:text-brand-500 hover:border-brand-500 transition-colors text-xs font-bold inline-flex items-center space-x-1"><i data-lucide="eye" class="w-3 h-3"></i><span>View Details</span></button></td>
+                    </tr>`;
+                }).join('');
+                body.querySelectorAll('[data-cart-details]').forEach(btn =>
+                    btn.addEventListener('click', () => openScannerModal(btn.dataset.cartDetails)));
+            }
+            applyCartFilter();
+
+            // Hardware modal
+            const modalBody = document.getElementById('modal-cart-body');
+            const modalCarts = activeModalTargetCart ? carts.filter(c => c.id === activeModalTargetCart) : carts;
+            modalBody.innerHTML = modalCarts.length ? modalCarts.map(c => `<tr class="hover:bg-slate-50">
+                    <td class="p-4 pl-6 font-bold text-slate-800"><span class="flex items-center space-x-2"><i data-lucide="shopping-cart" class="w-4 h-4 text-slate-400"></i><span>${escapeHtml(c.id)}</span></span>
+                        <span class="block text-[10px] font-normal text-slate-400">Last seen ${timeAgo(c.lastSeen)}${c.st.firmware ? ` · firmware ${escapeHtml(c.st.firmware)}` : ''}</span></td>
+                    <td class="p-4">${statusPill(c.scannerOk, 'Operational', 'Not responding', !c.online)}</td>
+                    <td class="p-4">${statusPill(c.displayOk, 'Active', 'Not responding', !c.online)}</td>
+                </tr>`).join('')
+                : '<tr><td colspan="3" class="p-8 text-center text-slate-400">No carts have reported yet.</td></tr>';
+            document.getElementById('modal-cart-showing-text').textContent = activeModalTargetCart
+                ? `Showing ${activeModalTargetCart}`
+                : `Showing ${carts.length} cart${carts.length === 1 ? '' : 's'}`;
+            lucide.createIcons();
+        }
+
+        function filterCarts(source) {
+            const selectEl = document.getElementById('cart-status-select');
+            const searchEl = document.getElementById('cart-search-input');
+            if (['Online', 'Offline', 'Low Battery', 'Error'].includes(source)) {
+                cartQuickFilter = source;
+                selectEl.value = source;
+                searchEl.value = '';
+            } else {
+                cartQuickFilter = selectEl.value;
+            }
+            applyCartFilter();
+        }
+
+        // "Online" includes every connected cart (also ones with low battery or an error).
+        function applyCartFilter() {
+            const query = document.getElementById('cart-search-input').value.toLowerCase();
+            const rows = document.querySelectorAll('.cart-row');
+            let visible = 0;
+            rows.forEach(row => {
+                const isOnline = row.dataset.online === 'true';
+                const matchesStatus = cartQuickFilter === 'All' ||
+                    (cartQuickFilter === 'Online' ? isOnline : row.dataset.status === cartQuickFilter);
+                const show = matchesStatus && row.dataset.cart.toLowerCase().includes(query);
+                row.style.display = show ? '' : 'none';
+                if (show) visible++;
+            });
+            document.getElementById('cart-showing-text').textContent = rows.length
+                ? `Showing ${visible} of ${rows.length} cart${rows.length === 1 ? '' : 's'}`
+                : 'No carts yet';
+        }
+
+        function filterModalCarts() {
+            renderCarts();
+        }
+
+        function openScannerModal(cartName = null) {
+            activeModalTargetCart = cartName;
+            const modalTitle = document.getElementById('modal-main-title');
+            const subTitle = document.getElementById('modal-header-subtitle');
+
+            if (cartName) {
+                if (modalTitle) modalTitle.innerText = `Display & Scanner Status — ${cartName}`;
+                if (subTitle) subTitle.innerText = `${cartName} Status`;
+            } else {
+                if (modalTitle) modalTitle.innerText = 'Display & Scanner Status';
+                if (subTitle) subTitle.innerText = 'All Smart Carts';
+            }
+
+            filterModalCarts();
+            document.getElementById('scanner-modal').classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function closeScannerModal() {
+            activeModalTargetCart = null;
+            document.getElementById('scanner-modal').classList.add('hidden');
+        }
+    </script>
+
+    <!-- Scanner Status Modal (Image 4 Mockup) -->
+    <div id="scanner-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center bg-black/60 backdrop-blur-sm animate-fade-in">
+        <div class="bg-white w-full max-w-4xl rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+            <div class="bg-brand-500 text-white p-6 flex justify-between items-center">
+                <h3 id="modal-main-title" class="text-xl font-bold">Display & Scanner Status</h3>
+                <button onclick="closeScannerModal()" class="text-white/80 hover:text-white transition-colors focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+            
+            <div class="p-6 overflow-y-auto flex-1">
+                <div class="flex items-center justify-between mb-4">
+                    <h4 id="modal-header-subtitle" class="font-bold text-slate-800">All Smart Carts</h4>
+                </div>
+
+                <table class="w-full text-left text-sm text-slate-600 border border-slate-200 rounded-lg overflow-hidden">
+                    <thead class="bg-slate-50 text-xs font-bold text-slate-500 border-b border-slate-200">
+                        <tr>
+                            <th class="p-4 pl-6">Cart Name</th>
+                            <th class="p-4">Scanner Status</th>
+                            <th class="p-4">Display Module</th>
+                        </tr>
+                    </thead>
+                    <tbody id="modal-cart-body" class="divide-y divide-slate-100">
+                        <tr><td colspan="3" class="p-8 text-center text-slate-400">Waiting for carts to report...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="bg-slate-50 border-t border-slate-200 p-6 flex justify-between items-center text-sm text-slate-500">
+                <span id="modal-cart-showing-text">No carts yet</span>
+                <div class="flex flex-col items-end">
+                    <button id="modal-auto-refresh-btn" onclick="toggleModalAutoRefresh()" class="flex items-center space-x-2 text-emerald-600 hover:text-emerald-700 transition-colors focus:outline-none mb-1">
+                        <i data-lucide="refresh-cw" class="w-4 h-4 animate-spin"></i>
+                        <span class="font-semibold">Auto refresh: ON</span>
+                    </button>
+                    <span id="modal-last-updated" class="text-xs text-slate-400">Live from Firebase</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+.firebase/
+
+# Activity log backups contain admin emails; keep them on this computer only
+backups/monitoring_*.json
+# Device login for the cart firmware
+backups/cart01_device_login.txt
+backend/**/secrets.h
+# PlatformIO build output and generated editor config
+backend/**/.pio/
+backend/**/.vscode/

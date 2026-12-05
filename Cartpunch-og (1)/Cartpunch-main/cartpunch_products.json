@@ -1,0 +1,4930 @@
+{
+  "4801688103719": {
+    "sku": "4801688103719",
+    "name": "GOLDEN SWEET CORN 25GX30",
+    "item_description": "GOLDEN SWEET CORN 25GX30",
+    "price": 8.05,
+    "unit_price": 8.05
+  },
+  "4801188102021": {
+    "sku": "4801188102021",
+    "name": "ROYAL SWEET CORN 8GX20SX15",
+    "item_description": "ROYAL SWEET CORN 8GX20SX15",
+    "price": 19.85,
+    "unit_price": 19.85
+  },
+  "4801688102125": {
+    "sku": "4801688102125",
+    "name": "CHEESE BALL  60GX25",
+    "item_description": "CHEESE BALL  60GX25",
+    "price": 17.3,
+    "unit_price": 17.3
+  },
+  "4801688103511": {
+    "sku": "4801688103511",
+    "name": "CHEESE RING 60GX25",
+    "item_description": "CHEESE RING 60GX25",
+    "price": 17.3,
+    "unit_price": 17.3
+  },
+  "4801688103726": {
+    "sku": "4801688103726",
+    "name": "GOLDEN SWEET CORN  65G X25",
+    "item_description": "GOLDEN SWEET CORN  65G X25",
+    "price": 17.3,
+    "unit_price": 17.3
+  },
+  "4801688103818": {
+    "sku": "4801688103818",
+    "name": "SNACKU  25GX30",
+    "item_description": "SNACKU  25GX30",
+    "price": 8.05,
+    "unit_price": 8.05
+  },
+  "4801688103825": {
+    "sku": "4801688103825",
+    "name": "SNACKU 65G X25",
+    "item_description": "SNACKU 65G X25",
+    "price": 17.3,
+    "unit_price": 17.3
+  },
+  "4801688104112": {
+    "sku": "4801688104112",
+    "name": "CHEESE BALL 25GX30",
+    "item_description": "CHEESE BALL 25GX30",
+    "price": 8.05,
+    "unit_price": 8.05
+  },
+  "4801688108318": {
+    "sku": "4801688108318",
+    "name": "TEMPURA SHRIMP FLAV. 100GX25",
+    "item_description": "TEMPURA SHRIMP FLAV. 100GX25",
+    "price": 23.35,
+    "unit_price": 23.35
+  },
+  "4801688109810": {
+    "sku": "4801688109810",
+    "name": "LABSTER CRACKERS 100GX25",
+    "item_description": "LABSTER CRACKERS 100GX25",
+    "price": 23.35,
+    "unit_price": 23.35
+  },
+  "729461168158": {
+    "sku": "729461168158",
+    "name": "CHEESE RING 25GX30",
+    "item_description": "CHEESE RING 25GX30",
+    "price": 8.05,
+    "unit_price": 8.05
+  },
+  "4800024588548": {
+    "sku": "4800024588548",
+    "name": "CDM DM POTATO CRISP 50G ORIG B1T1X24",
+    "item_description": "CDM DM POTATO CRISP 50G ORIG B1T1X24",
+    "price": 20.95,
+    "unit_price": 20.95
+  },
+  "4800024588555": {
+    "sku": "4800024588555",
+    "name": "CDM DM POTATO CRISP 50G ORIG B1T1X24",
+    "item_description": "CDM DM POTATO CRISP 50G ORIG B1T1X24",
+    "price": 20.95,
+    "unit_price": 20.95
+  },
+  "4800216128149": {
+    "sku": "4800216128149",
+    "name": "CHEEZY LOOTBAG X 7",
+    "item_description": "CHEEZY LOOTBAG X 7",
+    "price": 118.75,
+    "unit_price": 118.75
+  },
+  "4800216126749": {
+    "sku": "4800216126749",
+    "name": "CLOVER POTATO CHIPS  SALTED 55GX36",
+    "item_description": "CLOVER POTATO CHIPS  SALTED 55GX36",
+    "price": 37.75,
+    "unit_price": 37.75
+  },
+  "4800216126732": {
+    "sku": "4800216126732",
+    "name": "CLOVER POTATO CHIPS CHED&SC 55GX36",
+    "item_description": "CLOVER POTATO CHIPS CHED&SC 55GX36",
+    "price": 37.75,
+    "unit_price": 37.75
+  },
+  "4800216126725": {
+    "sku": "4800216126725",
+    "name": "CHEEZY CORN CRUNCH RED HOT 150GX24",
+    "item_description": "CHEEZY CORN CRUNCH RED HOT 150GX24",
+    "price": 60.75,
+    "unit_price": 60.75
+  },
+  "4800216125933": {
+    "sku": "4800216125933",
+    "name": "FARMER JOHN SC&FRNCHONION55GX36",
+    "item_description": "FARMER JOHN SC&FRNCHONION55GX36",
+    "price": 37.75,
+    "unit_price": 37.75
+  },
+  "4800216125926": {
+    "sku": "4800216125926",
+    "name": "FARMER JOHN POTATO CHIPS SALT&VIN 55GX36",
+    "item_description": "FARMER JOHN POTATO CHIPS SALT&VIN 55GX36",
+    "price": 37.75,
+    "unit_price": 37.75
+  },
+  "4800216125919": {
+    "sku": "4800216125919",
+    "name": "CHEEZY CORN CRUNCH ORIG CHSE 150GX24",
+    "item_description": "CHEEZY CORN CRUNCH ORIG CHSE 150GX24",
+    "price": 60.75,
+    "unit_price": 60.75
+  },
+  "4800216125704": {
+    "sku": "4800216125704",
+    "name": "CHEEZY C/CRNCH B.WINGS S/CHCKN*** 70GX48",
+    "item_description": "CHEEZY C/CRNCH B.WINGS S/CHCKN*** 70GX48",
+    "price": 30.2,
+    "unit_price": 30.2
+  },
+  "4800216125698": {
+    "sku": "4800216125698",
+    "name": "CHEEZY C/CRNCH B.WINGS S/CHKN*** 24GX105",
+    "item_description": "CHEEZY C/CRNCH B.WINGS S/CHKN*** 24GX105",
+    "price": 8.0,
+    "unit_price": 8.0
+  },
+  "4800216125230": {
+    "sku": "4800216125230",
+    "name": "FARMER JOHN POTATO CHIPS BB SAU(SPCBBQ)90GX24",
+    "item_description": "FARMER JOHN POTATO CHIPS BB SAU(SPCBBQ)90GX24",
+    "price": 62.2,
+    "unit_price": 62.2
+  },
+  "4800216126800": {
+    "sku": "4800216126800",
+    "name": "CLOVER CHIPS CHILI&CHEESE 55GX48",
+    "item_description": "CLOVER CHIPS CHILI&CHEESE 55GX48",
+    "price": 25.4,
+    "unit_price": 25.4
+  },
+  "4800216127166": {
+    "sku": "4800216127166",
+    "name": "CLOVER CHIPS SHRIMP BBQ 20GX100***",
+    "item_description": "CLOVER CHIPS SHRIMP BBQ 20GX100***",
+    "price": 7.2,
+    "unit_price": 7.2
+  },
+  "4800216129474": {
+    "sku": "4800216129474",
+    "name": "CLOVER CHS85G FREE FJ CDR&SC20GX27",
+    "item_description": "CLOVER CHS85G FREE FJ CDR&SC20GX27",
+    "price": 33.6,
+    "unit_price": 33.6
+  },
+  "4800216129887": {
+    "sku": "4800216129887",
+    "name": "CLOVER BITS SPICED VINEGAR 35GX110",
+    "item_description": "CLOVER BITS SPICED VINEGAR 35GX110",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800216128132": {
+    "sku": "4800216128132",
+    "name": "CLOVER LOOT BAG X 7",
+    "item_description": "CLOVER LOOT BAG X 7",
+    "price": 110.45,
+    "unit_price": 110.45
+  },
+  "4800216128118": {
+    "sku": "4800216128118",
+    "name": "CLOVER BITS CHICKEN 35GX110",
+    "item_description": "CLOVER BITS CHICKEN 35GX110",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800216130012": {
+    "sku": "4800216130012",
+    "name": "CLOVER HAM & CHEESE 24GX105",
+    "item_description": "CLOVER HAM & CHEESE 24GX105",
+    "price": 8.0,
+    "unit_price": 8.0
+  },
+  "4800216130029": {
+    "sku": "4800216130029",
+    "name": "CLOVER HAM & CHEESE 55GX48***",
+    "item_description": "CLOVER HAM & CHEESE 55GX48***",
+    "price": 25.4,
+    "unit_price": 25.4
+  },
+  "4800216130036": {
+    "sku": "4800216130036",
+    "name": "CLOVER HAM & CHEESE  85GX36",
+    "item_description": "CLOVER HAM & CHEESE  85GX36",
+    "price": 36.55,
+    "unit_price": 36.55
+  },
+  "4800216128101": {
+    "sku": "4800216128101",
+    "name": "CLOVER BITS TACO BBQ 35GX110",
+    "item_description": "CLOVER BITS TACO BBQ 35GX110",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800216127418": {
+    "sku": "4800216127418",
+    "name": "CLOVER I HEART CHEESE BS 50GX60",
+    "item_description": "CLOVER I HEART CHEESE BS 50GX60",
+    "price": 17.3,
+    "unit_price": 17.3
+  },
+  "4800216127173": {
+    "sku": "4800216127173",
+    "name": "CLOVER CHIPS SHRIMP BBQ 50GX40***",
+    "item_description": "CLOVER CHIPS SHRIMP BBQ 50GX40***",
+    "price": 18.15,
+    "unit_price": 18.15
+  },
+  "4800216125216": {
+    "sku": "4800216125216",
+    "name": "FARMER JOHN WAVY CHED&SC 90GX24",
+    "item_description": "FARMER JOHN WAVY CHED&SC 90GX24",
+    "price": 62.2,
+    "unit_price": 62.2
+  },
+  "4800216125193": {
+    "sku": "4800216125193",
+    "name": "CLOVER POTATO CHIPS MESQ BBQ 90GX24",
+    "item_description": "CLOVER POTATO CHIPS MESQ BBQ 90GX24",
+    "price": 62.2,
+    "unit_price": 62.2
+  },
+  "4800216110144": {
+    "sku": "4800216110144",
+    "name": "CLOVER CHIPS BBQ 145GX30***",
+    "item_description": "CLOVER CHIPS BBQ 145GX30***",
+    "price": 61.3,
+    "unit_price": 61.3
+  },
+  "4800216110113": {
+    "sku": "4800216110113",
+    "name": "CLOVER CHIPS BBQ 85GX36",
+    "item_description": "CLOVER CHIPS BBQ 85GX36",
+    "price": 36.55,
+    "unit_price": 36.55
+  },
+  "4800216110069": {
+    "sku": "4800216110069",
+    "name": "CLOVER CHIPS CHEESE 55GX48",
+    "item_description": "CLOVER CHIPS CHEESE 55GX48",
+    "price": 25.4,
+    "unit_price": 25.4
+  },
+  "4800216110045": {
+    "sku": "4800216110045",
+    "name": "CLOVER CHIPS CHEESE 145GX30",
+    "item_description": "CLOVER CHIPS CHEESE 145GX30",
+    "price": 61.3,
+    "unit_price": 61.3
+  },
+  "18769": {
+    "sku": "18769",
+    "name": "CLOVER CHIPS BBQ 55GX40",
+    "item_description": "CLOVER CHIPS BBQ 55GX40",
+    "price": 680.0,
+    "unit_price": 680.0
+  },
+  "4800216122215": {
+    "sku": "4800216122215",
+    "name": "CLOVER CHIPS CHILI&CHEESE 24GX105",
+    "item_description": "CLOVER CHIPS CHILI&CHEESE 24GX105",
+    "price": 8.0,
+    "unit_price": 8.0
+  },
+  "4800216110014": {
+    "sku": "4800216110014",
+    "name": "CLOVER CHIPS CHEESE  85GX36",
+    "item_description": "CLOVER CHIPS CHEESE  85GX36",
+    "price": 36.55,
+    "unit_price": 36.55
+  },
+  "4800216126756": {
+    "sku": "4800216126756",
+    "name": "CLOVER POTATO CHIPS MESQ BBQ 55GX36",
+    "item_description": "CLOVER POTATO CHIPS MESQ BBQ 55GX36",
+    "price": 37.75,
+    "unit_price": 37.75
+  },
+  "732413110709": {
+    "sku": "732413110709",
+    "name": "BANANA CHIPS THIN&CRSPY PCH 40GX105***",
+    "item_description": "BANANA CHIPS THIN&CRSPY PCH 40GX105***",
+    "price": 19.9,
+    "unit_price": 19.9
+  },
+  "4800216110168": {
+    "sku": "4800216110168",
+    "name": "CLOVER CHIPS BBQ 55GX48",
+    "item_description": "CLOVER CHIPS BBQ 55GX48",
+    "price": 25.4,
+    "unit_price": 25.4
+  },
+  "4800216120013": {
+    "sku": "4800216120013",
+    "name": "CLOVER CHIPS CHEESE 24GX105",
+    "item_description": "CLOVER CHIPS CHEESE 24GX105",
+    "price": 8.0,
+    "unit_price": 8.0
+  },
+  "4800216125179": {
+    "sku": "4800216125179",
+    "name": "CLOVER POTATO CHIPS SALTED 90GX24",
+    "item_description": "CLOVER POTATO CHIPS SALTED 90GX24",
+    "price": 62.2,
+    "unit_price": 62.2
+  },
+  "4800216123922": {
+    "sku": "4800216123922",
+    "name": "CLOVER PARTY PACK X5",
+    "item_description": "CLOVER PARTY PACK X5",
+    "price": 162.65,
+    "unit_price": 162.65
+  },
+  "4800216122222": {
+    "sku": "4800216122222",
+    "name": "CLOVER CHIPS CHILI&CHEESE 85GX36",
+    "item_description": "CLOVER CHIPS CHILI&CHEESE 85GX36",
+    "price": 36.55,
+    "unit_price": 36.55
+  },
+  "4800216121928": {
+    "sku": "4800216121928",
+    "name": "CLOVER RED HOT CHEEZY 70GX48",
+    "item_description": "CLOVER RED HOT CHEEZY 70GX48",
+    "price": 30.2,
+    "unit_price": 30.2
+  },
+  "4800216121911": {
+    "sku": "4800216121911",
+    "name": "CLOVER RED HOT CHEEZY 22GX105",
+    "item_description": "CLOVER RED HOT CHEEZY 22GX105",
+    "price": 8.0,
+    "unit_price": 8.0
+  },
+  "4800216120112": {
+    "sku": "4800216120112",
+    "name": "CLOVER CHIPS BBQ 24GX105",
+    "item_description": "CLOVER CHIPS BBQ 24GX105",
+    "price": 8.0,
+    "unit_price": 8.0
+  },
+  "4800216121058": {
+    "sku": "4800216121058",
+    "name": "CHEEZY CORN CRUNCH  70GX48",
+    "item_description": "CHEEZY CORN CRUNCH  70GX48",
+    "price": 30.2,
+    "unit_price": 30.2
+  },
+  "4800216121041": {
+    "sku": "4800216121041",
+    "name": "CHEEZY CORN CRUNCH ORIG.CHEESE 24GX105",
+    "item_description": "CHEEZY CORN CRUNCH ORIG.CHEESE 24GX105",
+    "price": 8.0,
+    "unit_price": 8.0
+  },
+  "8850718805761": {
+    "sku": "8850718805761",
+    "name": "LAYS STAX THAI S/CRM&ONION 35GX48",
+    "item_description": "LAYS STAX THAI S/CRM&ONION 35GX48",
+    "price": 22.25,
+    "unit_price": 22.25
+  },
+  "8850718804245": {
+    "sku": "8850718804245",
+    "name": "LAY'S STAX ORIGINAL 38GX16",
+    "item_description": "LAY'S STAX ORIGINAL 38GX16",
+    "price": 22.25,
+    "unit_price": 22.25
+  },
+  "4800365100430": {
+    "sku": "4800365100430",
+    "name": "SUPER CRUNCH CHIPCHARON L/KAWALI 415 415GX12",
+    "item_description": "SUPER CRUNCH CHIPCHARON L/KAWALI 415 415GX12",
+    "price": 105.05,
+    "unit_price": 105.05
+  },
+  "4800365100485": {
+    "sku": "4800365100485",
+    "name": "SUPER CRUNCH CHEESE RINGS 22GX100",
+    "item_description": "SUPER CRUNCH CHEESE RINGS 22GX100",
+    "price": 7.5,
+    "unit_price": 7.5
+  },
+  "4800365701064": {
+    "sku": "4800365701064",
+    "name": "SUPER CRUNCH CHIPCHARON P.BAWANG 32GX100",
+    "item_description": "SUPER CRUNCH CHIPCHARON P.BAWANG 32GX100",
+    "price": 9.7,
+    "unit_price": 9.7
+  },
+  "4800365101017": {
+    "sku": "4800365101017",
+    "name": "SUPER CRUNCH GREEN  7GX12SX20",
+    "item_description": "SUPER CRUNCH GREEN  7GX12SX20",
+    "price": 14.75,
+    "unit_price": 14.75
+  },
+  "4800365101024": {
+    "sku": "4800365101024",
+    "name": "SUPER CRUNCH CHSE FLAV.BLUE 7GX12'SX20",
+    "item_description": "SUPER CRUNCH CHSE FLAV.BLUE 7GX12'SX20",
+    "price": 14.75,
+    "unit_price": 14.75
+  },
+  "4800365100423": {
+    "sku": "4800365100423",
+    "name": "SUPER CRUNCH CHEESE RING 370GX12",
+    "item_description": "SUPER CRUNCH CHEESE RING 370GX12",
+    "price": 120.25,
+    "unit_price": 120.25
+  },
+  "4800365100416": {
+    "sku": "4800365100416",
+    "name": "SUPER CRUNCH CHEESE PUFFS 300GX12",
+    "item_description": "SUPER CRUNCH CHEESE PUFFS 300GX12",
+    "price": 116.85,
+    "unit_price": 116.85
+  },
+  "4800365100409": {
+    "sku": "4800365100409",
+    "name": "SUPER CRUNCH SWEETCORN 500GX12",
+    "item_description": "SUPER CRUNCH SWEETCORN 500GX12",
+    "price": 110.6,
+    "unit_price": 110.6
+  },
+  "4800365100386": {
+    "sku": "4800365100386",
+    "name": "SUPER CRUNCH NACHOS CHSE 500GX12",
+    "item_description": "SUPER CRUNCH NACHOS CHSE 500GX12",
+    "price": 100.4,
+    "unit_price": 100.4
+  },
+  "48000365671671": {
+    "sku": "48000365671671",
+    "name": "SNACKERS CHEESE PUFFS JR 110GX24",
+    "item_description": "SNACKERS CHEESE PUFFS JR 110GX24",
+    "price": 44.25,
+    "unit_price": 44.25
+  },
+  "9900000022013": {
+    "sku": "9900000022013",
+    "name": "4'S SUPER CRUNCH CHEDDAR CHEESE 120G",
+    "item_description": "4'S SUPER CRUNCH CHEDDAR CHEESE 120G",
+    "price": 0.0,
+    "unit_price": 0.0
+  },
+  "4800365101031": {
+    "sku": "4800365101031",
+    "name": "SUPER CRUNCH BBQ FLV.RED 7GX12'SX20",
+    "item_description": "SUPER CRUNCH BBQ FLV.RED 7GX12'SX20",
+    "price": 14.75,
+    "unit_price": 14.75
+  },
+  "4840365601029": {
+    "sku": "4840365601029",
+    "name": "BIG MUNCH BBQ 110GX25",
+    "item_description": "BIG MUNCH BBQ 110GX25",
+    "price": 29.5,
+    "unit_price": 29.5
+  },
+  "4800365791010": {
+    "sku": "4800365791010",
+    "name": "CHUMZ CHEESE RING 15GX10SX10",
+    "item_description": "CHUMZ CHEESE RING 15GX10SX10",
+    "price": 24.4,
+    "unit_price": 24.4
+  },
+  "4800365711056": {
+    "sku": "4800365711056",
+    "name": "BIG MUNCH OUTBACK CLASSIC 170GX12",
+    "item_description": "BIG MUNCH OUTBACK CLASSIC 170GX12",
+    "price": 91.0,
+    "unit_price": 91.0
+  },
+  "4800365711049": {
+    "sku": "4800365711049",
+    "name": "BIG MUNCH OUTBACK ULTIMATE CHSE 170GX12",
+    "item_description": "BIG MUNCH OUTBACK ULTIMATE CHSE 170GX12",
+    "price": 91.0,
+    "unit_price": 91.0
+  },
+  "4800365711025": {
+    "sku": "4800365711025",
+    "name": "BIG MUNCH OUTBACK ULTIMATE CHSE 55GX50",
+    "item_description": "BIG MUNCH OUTBACK ULTIMATE CHSE 55GX50",
+    "price": 31.05,
+    "unit_price": 31.05
+  },
+  "4800365701088": {
+    "sku": "4800365701088",
+    "name": "SUPERCRUNCH CHPCHARON PNYBWNG90GX25",
+    "item_description": "SUPERCRUNCH CHPCHARON PNYBWNG90GX25",
+    "price": 28.4,
+    "unit_price": 28.4
+  },
+  "4800365701057": {
+    "sku": "4800365701057",
+    "name": "SUPER CRUNCH CHIPCHARON L.KAWALI 32GX100",
+    "item_description": "SUPER CRUNCH CHIPCHARON L.KAWALI 32GX100",
+    "price": 9.7,
+    "unit_price": 9.7
+  },
+  "4800365671633": {
+    "sku": "4800365671633",
+    "name": "SNACKERS NACHOS CHEESE JR 150GX24",
+    "item_description": "SNACKERS NACHOS CHEESE JR 150GX24",
+    "price": 41.4,
+    "unit_price": 41.4
+  },
+  "4800365671626": {
+    "sku": "4800365671626",
+    "name": "SNACKERS CEESE RING JR 120GX24",
+    "item_description": "SNACKERS CEESE RING JR 120GX24",
+    "price": 48.25,
+    "unit_price": 48.25
+  },
+  "4800365601081": {
+    "sku": "4800365601081",
+    "name": "BIG MUNCH BLACK PEPPER 110GX25",
+    "item_description": "BIG MUNCH BLACK PEPPER 110GX25",
+    "price": 19.55,
+    "unit_price": 19.55
+  },
+  "4800365601074": {
+    "sku": "4800365601074",
+    "name": "BIG MUNCH BLACK PEPPER 28GX100",
+    "item_description": "BIG MUNCH BLACK PEPPER 28GX100",
+    "price": 5.2,
+    "unit_price": 5.2
+  },
+  "4800365601067": {
+    "sku": "4800365601067",
+    "name": "BIG MUNCH CORN PUFFCHEESE 90GX25",
+    "item_description": "BIG MUNCH CORN PUFFCHEESE 90GX25",
+    "price": 20.55,
+    "unit_price": 20.55
+  },
+  "4800365791065": {
+    "sku": "4800365791065",
+    "name": "CHUMZ CHEESE RING 55GX25",
+    "item_description": "CHUMZ CHEESE RING 55GX25",
+    "price": 18.3,
+    "unit_price": 18.3
+  },
+  "4800365811015": {
+    "sku": "4800365811015",
+    "name": "CORNHAUS BEEFY BARBECUE 26GX10SX5",
+    "item_description": "CORNHAUS BEEFY BARBECUE 26GX10SX5",
+    "price": 4.45,
+    "unit_price": 4.45
+  },
+  "4830365601043": {
+    "sku": "4830365601043",
+    "name": "BIG MUNCH BBQ 28GX100",
+    "item_description": "BIG MUNCH BBQ 28GX100",
+    "price": 5.2,
+    "unit_price": 5.2
+  },
+  "4810365601036": {
+    "sku": "4810365601036",
+    "name": "BIG MUNCH CHEESE 28GX100",
+    "item_description": "BIG MUNCH CHEESE 28GX100",
+    "price": 5.2,
+    "unit_price": 5.2
+  },
+  "4820865601012": {
+    "sku": "4820865601012",
+    "name": "BIG MUNCH CHEESE 110GX25",
+    "item_description": "BIG MUNCH CHEESE 110GX25",
+    "price": 29.5,
+    "unit_price": 29.5
+  },
+  "4800365900627": {
+    "sku": "4800365900627",
+    "name": "CHUMZ CHEESE RING 55G(5+1SCG)X5",
+    "item_description": "CHUMZ CHEESE RING 55G(5+1SCG)X5",
+    "price": 91.3,
+    "unit_price": 91.3
+  },
+  "4800365900610": {
+    "sku": "4800365900610",
+    "name": "SUPER CRUNCH CHPCHARON PB 32G(10+1SCG)X10",
+    "item_description": "SUPER CRUNCH CHPCHARON PB 32G(10+1SCG)X10",
+    "price": 97.0,
+    "unit_price": 97.0
+  },
+  "4800365900603": {
+    "sku": "4800365900603",
+    "name": "SUPE CRUNCH CHEESE 55G(10+1SCG)X5",
+    "item_description": "SUPE CRUNCH CHEESE 55G(10+1SCG)X5",
+    "price": 103.8,
+    "unit_price": 103.8
+  },
+  "4800365900573": {
+    "sku": "4800365900573",
+    "name": "SUPER CRUNCH SWEETCORN 55G(10+1)X5",
+    "item_description": "SUPER CRUNCH SWEETCORN 55G(10+1)X5",
+    "price": 103.8,
+    "unit_price": 103.8
+  },
+  "4800365900313": {
+    "sku": "4800365900313",
+    "name": "SUPER DLGHT MINI C/CHIP28GX10+1KOPIKOX10",
+    "item_description": "SUPER DLGHT MINI C/CHIP28GX10+1KOPIKOX10",
+    "price": 89.85,
+    "unit_price": 89.85
+  },
+  "4800365890034": {
+    "sku": "4800365890034",
+    "name": "MEGA BINI BUNDLE 4`SX10",
+    "item_description": "MEGA BINI BUNDLE 4`SX10",
+    "price": 99.0,
+    "unit_price": 99.0
+  },
+  "4800365890027": {
+    "sku": "4800365890027",
+    "name": "SUPER BINI BUNDLE 10`SX10",
+    "item_description": "SUPER BINI BUNDLE 10`SX10",
+    "price": 99.0,
+    "unit_price": 99.0
+  },
+  "4800365811022": {
+    "sku": "4800365811022",
+    "name": "CORNHAUS CHILI CHEESE 26GX50",
+    "item_description": "CORNHAUS CHILI CHEESE 26GX50",
+    "price": 4.45,
+    "unit_price": 4.45
+  },
+  "4800365531029": {
+    "sku": "4800365531029",
+    "name": "YAPPEE TWINS UBE-FILLED SNACKS 20SX20",
+    "item_description": "YAPPEE TWINS UBE-FILLED SNACKS 20SX20",
+    "price": 26.1,
+    "unit_price": 26.1
+  },
+  "4800365531012": {
+    "sku": "4800365531012",
+    "name": "YAPEE TWINS CHOCO-FILLED SNACKS 20SX20",
+    "item_description": "YAPEE TWINS CHOCO-FILLED SNACKS 20SX20",
+    "price": 26.1,
+    "unit_price": 26.1
+  },
+  "4800365401094": {
+    "sku": "4800365401094",
+    "name": "YIPYAP CORN RING SWEET&SPCY 14GX12SX20",
+    "item_description": "YIPYAP CORN RING SWEET&SPCY 14GX12SX20",
+    "price": 30.85,
+    "unit_price": 30.85
+  },
+  "4800365221029": {
+    "sku": "4800365221029",
+    "name": "SWEET CHILI BBQ 7GX12`SX20",
+    "item_description": "SWEET CHILI BBQ 7GX12`SX20",
+    "price": 10.9,
+    "unit_price": 10.9
+  },
+  "4800365221012": {
+    "sku": "4800365221012",
+    "name": "RED CHILI CORN CHIPS 10GX10'SX20",
+    "item_description": "RED CHILI CORN CHIPS 10GX10'SX20",
+    "price": 14.75,
+    "unit_price": 14.75
+  },
+  "4800365181040": {
+    "sku": "4800365181040",
+    "name": "TAGAY CHILI & GARLIC 55GX50",
+    "item_description": "TAGAY CHILI & GARLIC 55GX50",
+    "price": 10.4,
+    "unit_price": 10.4
+  },
+  "4800365181026": {
+    "sku": "4800365181026",
+    "name": "TAGAY CORN SNACKS 7GX12'SX20",
+    "item_description": "TAGAY CORN SNACKS 7GX12'SX20",
+    "price": 14.75,
+    "unit_price": 14.75
+  },
+  "4800365109372": {
+    "sku": "4800365109372",
+    "name": "SUPER CRUNCH CORNICK RINGS 45GX10'SX5",
+    "item_description": "SUPER CRUNCH CORNICK RINGS 45GX10'SX5",
+    "price": 7.4,
+    "unit_price": 7.4
+  },
+  "4800365101260": {
+    "sku": "4800365101260",
+    "name": "SUPER CRUNCH YELLOW 55GX50",
+    "item_description": "SUPER CRUNCH YELLOW 55GX50",
+    "price": 10.4,
+    "unit_price": 10.4
+  },
+  "4800365101246": {
+    "sku": "4800365101246",
+    "name": "SUPER CRUNCH***CHEESE 120GX50",
+    "item_description": "SUPER CRUNCH***CHEESE 120GX50",
+    "price": 26.45,
+    "unit_price": 26.45
+  },
+  "4800365101239": {
+    "sku": "4800365101239",
+    "name": "SUPER CRUNCH SWT CORN GRN120GX50",
+    "item_description": "SUPER CRUNCH SWT CORN GRN120GX50",
+    "price": 26.45,
+    "unit_price": 26.45
+  },
+  "4800365101222": {
+    "sku": "4800365101222",
+    "name": "SUPER CRUNCH RED 55GX10SX5",
+    "item_description": "SUPER CRUNCH RED 55GX10SX5",
+    "price": 10.4,
+    "unit_price": 10.4
+  },
+  "4800365101215": {
+    "sku": "4800365101215",
+    "name": "SUPER CRUNCH BLUE CHEESE 55GX50",
+    "item_description": "SUPER CRUNCH BLUE CHEESE 55GX50",
+    "price": 10.4,
+    "unit_price": 10.4
+  },
+  "4800365101208": {
+    "sku": "4800365101208",
+    "name": "SUPER CRUNCH SWEETCORN 55GX50",
+    "item_description": "SUPER CRUNCH SWEETCORN 55GX50",
+    "price": 10.4,
+    "unit_price": 10.4
+  },
+  "4800365221036": {
+    "sku": "4800365221036",
+    "name": "BLACK CHILI BBQ 12SX20",
+    "item_description": "BLACK CHILI BBQ 12SX20",
+    "price": 14.75,
+    "unit_price": 14.75
+  },
+  "4800365221050": {
+    "sku": "4800365221050",
+    "name": "RED CHILI BBQ 55GX50",
+    "item_description": "RED CHILI BBQ 55GX50",
+    "price": 10.4,
+    "unit_price": 10.4
+  },
+  "4800365221057": {
+    "sku": "4800365221057",
+    "name": "BLACK CHILI BBQ 55GX50",
+    "item_description": "BLACK CHILI BBQ 55GX50",
+    "price": 10.4,
+    "unit_price": 10.4
+  },
+  "4800365401070": {
+    "sku": "4800365401070",
+    "name": "YIPYAP CORN RINGS CHEESE 14GX12'SX20",
+    "item_description": "YIPYAP CORN RINGS CHEESE 14GX12'SX20",
+    "price": 30.85,
+    "unit_price": 30.85
+  },
+  "4800365401056": {
+    "sku": "4800365401056",
+    "name": "YIPYAP BLACK PEPPER 18GX12SX20",
+    "item_description": "YIPYAP BLACK PEPPER 18GX12SX20",
+    "price": 24.0,
+    "unit_price": 24.0
+  },
+  "4800365401049": {
+    "sku": "4800365401049",
+    "name": "YIPYAP SWEETCORN 18GX12SX20",
+    "item_description": "YIPYAP SWEETCORN 18GX12SX20",
+    "price": 30.85,
+    "unit_price": 30.85
+  },
+  "4800365401025": {
+    "sku": "4800365401025",
+    "name": "YIPYAP NACHO CHEESE 18GX12SX20",
+    "item_description": "YIPYAP NACHO CHEESE 18GX12SX20",
+    "price": 30.85,
+    "unit_price": 30.85
+  },
+  "4800365401018": {
+    "sku": "4800365401018",
+    "name": "YIPYAP SPEEDY HOT 18GX12SX20",
+    "item_description": "YIPYAP SPEEDY HOT 18GX12SX20",
+    "price": 30.85,
+    "unit_price": 30.85
+  },
+  "4800365400097": {
+    "sku": "4800365400097",
+    "name": "YIPYAP CORNSNACKS SPEEDY HOT 55GX10'SX5",
+    "item_description": "YIPYAP CORNSNACKS SPEEDY HOT 55GX10'SX5",
+    "price": 10.4,
+    "unit_price": 10.4
+  },
+  "4800365321019": {
+    "sku": "4800365321019",
+    "name": "G-MIX CHEDDAR CHEESE 100GX50",
+    "item_description": "G-MIX CHEDDAR CHEESE 100GX50",
+    "price": 21.0,
+    "unit_price": 21.0
+  },
+  "4800365250128": {
+    "sku": "4800365250128",
+    "name": "HITS CARAMEL 7GX12'SX120",
+    "item_description": "HITS CARAMEL 7GX12'SX120",
+    "price": 10.9,
+    "unit_price": 10.9
+  },
+  "4800365250104": {
+    "sku": "4800365250104",
+    "name": "HITS STRAWBERRY 7GX12'SX120",
+    "item_description": "HITS STRAWBERRY 7GX12'SX120",
+    "price": 10.9,
+    "unit_price": 10.9
+  },
+  "4800365221074": {
+    "sku": "4800365221074",
+    "name": "SWEET CHILI CORN CHIPS 55GX50",
+    "item_description": "SWEET CHILI CORN CHIPS 55GX50",
+    "price": 10.4,
+    "unit_price": 10.4
+  },
+  "4800365101093": {
+    "sku": "4800365101093",
+    "name": "SUPER CRUNCH YELLOW 7GX12SX20",
+    "item_description": "SUPER CRUNCH YELLOW 7GX12SX20",
+    "price": 14.75,
+    "unit_price": 14.75
+  },
+  "9900000127190": {
+    "sku": "9900000127190",
+    "name": "GEA GRAINY BITES 30G",
+    "item_description": "GEA GRAINY BITES 30G",
+    "price": 19.65,
+    "unit_price": 19.65
+  },
+  "4800691000510": {
+    "sku": "4800691000510",
+    "name": "3+2 CHOCO CRUNCH X24",
+    "item_description": "3+2 CHOCO CRUNCH X24",
+    "price": 18.2,
+    "unit_price": 18.2
+  },
+  "4800631681403": {
+    "sku": "4800631681403",
+    "name": "KRISPEE CORN CHIPS 10X10X12X100",
+    "item_description": "KRISPEE CORN CHIPS 10X10X12X100",
+    "price": 10.85,
+    "unit_price": 10.85
+  },
+  "4800631681397": {
+    "sku": "4800631681397",
+    "name": "CHIZMISS 6X10X12X100",
+    "item_description": "CHIZMISS 6X10X12X100",
+    "price": 10.85,
+    "unit_price": 10.85
+  },
+  "4800631681007": {
+    "sku": "4800631681007",
+    "name": "CHIPS SUPERSTAR 1X10X100",
+    "item_description": "CHIPS SUPERSTAR 1X10X100",
+    "price": 10.85,
+    "unit_price": 10.85
+  },
+  "4800365671183": {
+    "sku": "4800365671183",
+    "name": "SNACKERS NACHOSE SWEET&SPICY 500G",
+    "item_description": "SNACKERS NACHOSE SWEET&SPICY 500G",
+    "price": 88.0,
+    "unit_price": 88.0
+  },
+  "4800365671060": {
+    "sku": "4800365671060",
+    "name": "SNACKERS CUTTLEFISH 250G",
+    "item_description": "SNACKERS CUTTLEFISH 250G",
+    "price": 60.5,
+    "unit_price": 60.5
+  },
+  "4806523540698": {
+    "sku": "4806523540698",
+    "name": "TRIPLE L BANANA CHIPS JAR 250GX12",
+    "item_description": "TRIPLE L BANANA CHIPS JAR 250GX12",
+    "price": 265.95,
+    "unit_price": 265.95
+  },
+  "9900000041854": {
+    "sku": "9900000041854",
+    "name": "TRIPLE L BANANA CHIPS JAR250G (L-50%)",
+    "item_description": "TRIPLE L BANANA CHIPS JAR250G (L-50%)",
+    "price": 150.25,
+    "unit_price": 150.25
+  },
+  "9900000041861": {
+    "sku": "9900000041861",
+    "name": "TRIPLE L BANANA CHIPS 160G (L-50%)",
+    "item_description": "TRIPLE L BANANA CHIPS 160G (L-50%)",
+    "price": 91.5,
+    "unit_price": 91.5
+  },
+  "4800092556227": {
+    "sku": "4800092556227",
+    "name": "PIER 28 KOREAN SEAFOOD KIMCHI 17GX50X4",
+    "item_description": "PIER 28 KOREAN SEAFOOD KIMCHI 17GX50X4",
+    "price": 303.85,
+    "unit_price": 303.85
+  },
+  "4800092772528": {
+    "sku": "4800092772528",
+    "name": "CRISS CROSS CHEESY SC& ONION 20GX100",
+    "item_description": "CRISS CROSS CHEESY SC& ONION 20GX100",
+    "price": 5.05,
+    "unit_price": 5.05
+  },
+  "4800092663192": {
+    "sku": "4800092663192",
+    "name": "SUPERSTIX DOUBLE CHOCO 12X240G",
+    "item_description": "SUPERSTIX DOUBLE CHOCO 12X240G",
+    "price": 67.85,
+    "unit_price": 67.85
+  },
+  "4800092772764": {
+    "sku": "4800092772764",
+    "name": "POTATO PLUS ORIGINAL FLAVOR 22GX100",
+    "item_description": "POTATO PLUS ORIGINAL FLAVOR 22GX100",
+    "price": 5.25,
+    "unit_price": 5.25
+  },
+  "4800092771118": {
+    "sku": "4800092771118",
+    "name": "FUNKY PLAIN 25GX100",
+    "item_description": "FUNKY PLAIN 25GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092771187": {
+    "sku": "4800092771187",
+    "name": "FUNKY CHEESE 25GX100",
+    "item_description": "FUNKY CHEESE 25GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092773174": {
+    "sku": "4800092773174",
+    "name": "TORII SEAFOOD FLAVORED SNACK 24GX100",
+    "item_description": "TORII SEAFOOD FLAVORED SNACK 24GX100",
+    "price": 5.25,
+    "unit_price": 5.25
+  },
+  "4800092771279": {
+    "sku": "4800092771279",
+    "name": "FUNKY CHEDDAR 25GX100",
+    "item_description": "FUNKY CHEDDAR 25GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092773167": {
+    "sku": "4800092773167",
+    "name": "CHISKALOG 27GX100",
+    "item_description": "CHISKALOG 27GX100",
+    "price": 5.05,
+    "unit_price": 5.05
+  },
+  "4800092772771": {
+    "sku": "4800092772771",
+    "name": "CRISS CROSS SWEET CORN 20GX100",
+    "item_description": "CRISS CROSS SWEET CORN 20GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092771606": {
+    "sku": "4800092771606",
+    "name": "FUNKY HOT SPICY 25GX100",
+    "item_description": "FUNKY HOT SPICY 25GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092771675": {
+    "sku": "4800092771675",
+    "name": "FUNKY BBQ 20GX100",
+    "item_description": "FUNKY BBQ 20GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092772214": {
+    "sku": "4800092772214",
+    "name": "FUNKY CRISS CROSS CRMY CHEESE 25GX100",
+    "item_description": "FUNKY CRISS CROSS CRMY CHEESE 25GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092772498": {
+    "sku": "4800092772498",
+    "name": "CRISS CROSS SWEET PEPPER 20GX100",
+    "item_description": "CRISS CROSS SWEET PEPPER 20GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092555374": {
+    "sku": "4800092555374",
+    "name": "FLIPPERS SPICY HOT 23GX50`S",
+    "item_description": "FLIPPERS SPICY HOT 23GX50`S",
+    "price": 5.05,
+    "unit_price": 5.05
+  },
+  "4800092772610": {
+    "sku": "4800092772610",
+    "name": "CRISS CROSS CLASSIC POTATO 25GX100",
+    "item_description": "CRISS CROSS CLASSIC POTATO 25GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092773143": {
+    "sku": "4800092773143",
+    "name": "FLIPPERS 28GX100",
+    "item_description": "FLIPPERS 28GX100",
+    "price": 5.25,
+    "unit_price": 5.25
+  },
+  "4800092772757": {
+    "sku": "4800092772757",
+    "name": "PIER 28 SWEET&SPICY VIN. 22GX100",
+    "item_description": "PIER 28 SWEET&SPICY VIN. 22GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092556630": {
+    "sku": "4800092556630",
+    "name": "TOSTAS BBQ&CHEESE 100GX30",
+    "item_description": "TOSTAS BBQ&CHEESE 100GX30",
+    "price": 26.65,
+    "unit_price": 26.65
+  },
+  "4800092556586": {
+    "sku": "4800092556586",
+    "name": "CRISS CROSS CREAMY CHEESE 64GX30",
+    "item_description": "CRISS CROSS CREAMY CHEESE 64GX30",
+    "price": 21.55,
+    "unit_price": 21.55
+  },
+  "4800092555718": {
+    "sku": "4800092555718",
+    "name": "TOSTAS BBQ & CHEESE 49GX60",
+    "item_description": "TOSTAS BBQ & CHEESE 49GX60",
+    "price": 14.0,
+    "unit_price": 14.0
+  },
+  "4718755555015": {
+    "sku": "4718755555015",
+    "name": "CHOKALOG CHOCO FLAVOR 24GX100",
+    "item_description": "CHOKALOG CHOCO FLAVOR 24GX100",
+    "price": 5.05,
+    "unit_price": 5.05
+  },
+  "4800092555039": {
+    "sku": "4800092555039",
+    "name": "TOSTAS BBQ AND CHEESE 24GX100",
+    "item_description": "TOSTAS BBQ AND CHEESE 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800092555022": {
+    "sku": "4800092555022",
+    "name": "CORNKALOG SWEET CORN FLVR 24GX100",
+    "item_description": "CORNKALOG SWEET CORN FLVR 24GX100",
+    "price": 5.05,
+    "unit_price": 5.05
+  },
+  "4800092771446": {
+    "sku": "4800092771446",
+    "name": "FUNKY SPAGHETTI 25GX100",
+    "item_description": "FUNKY SPAGHETTI 25GX100",
+    "price": 6.1,
+    "unit_price": 6.1
+  },
+  "4800092331268": {
+    "sku": "4800092331268",
+    "name": "HIHO 50GX20X10X7*****",
+    "item_description": "HIHO 50GX20X10X7*****",
+    "price": 20.6,
+    "unit_price": 20.6
+  },
+  "4800092331626": {
+    "sku": "4800092331626",
+    "name": "HIHO BBQ 70GX50****",
+    "item_description": "HIHO BBQ 70GX50****",
+    "price": 15.25,
+    "unit_price": 15.25
+  },
+  "4806511018765": {
+    "sku": "4806511018765",
+    "name": "W.L MUNCHER SHASHIMI CRACKER 8GX20'SX12",
+    "item_description": "W.L MUNCHER SHASHIMI CRACKER 8GX20'SX12",
+    "price": 19.4,
+    "unit_price": 19.4
+  },
+  "4806511018673": {
+    "sku": "4806511018673",
+    "name": "W.L MUNCHER SALTED CORN 100GX50",
+    "item_description": "W.L MUNCHER SALTED CORN 100GX50",
+    "price": 14.35,
+    "unit_price": 14.35
+  },
+  "4806511018109": {
+    "sku": "4806511018109",
+    "name": "W.L SUGPO PRAWN CRACKERS 7GX20'SX15",
+    "item_description": "W.L SUGPO PRAWN CRACKERS 7GX20'SX15",
+    "price": 19.4,
+    "unit_price": 19.4
+  },
+  "4806511018055": {
+    "sku": "4806511018055",
+    "name": "W.L BARQUILLOS CHOCO 8GX20'SX12",
+    "item_description": "W.L BARQUILLOS CHOCO 8GX20'SX12",
+    "price": 18.5,
+    "unit_price": 18.5
+  },
+  "4806511017829": {
+    "sku": "4806511017829",
+    "name": "W.L SUPER BAWANG 250GX25",
+    "item_description": "W.L SUPER BAWANG 250GX25",
+    "price": 47.25,
+    "unit_price": 47.25
+  },
+  "4806511017461": {
+    "sku": "4806511017461",
+    "name": "W.L SIGA BAWANG 5GX12'SX20",
+    "item_description": "W.L SIGA BAWANG 5GX12'SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806521791696": {
+    "sku": "4806521791696",
+    "name": "W.L EC CRUNCHY CHOCO FLKES 60GX100",
+    "item_description": "W.L EC CRUNCHY CHOCO FLKES 60GX100",
+    "price": 10.45,
+    "unit_price": 10.45
+  },
+  "4806511016310": {
+    "sku": "4806511016310",
+    "name": "W.L SUPER BAWANG MIX 50GX100",
+    "item_description": "W.L SUPER BAWANG MIX 50GX100",
+    "price": 10.35,
+    "unit_price": 10.35
+  },
+  "4806511018840": {
+    "sku": "4806511018840",
+    "name": "W.L MUNCHER ORIGINAL 200GX50",
+    "item_description": "W.L MUNCHER ORIGINAL 200GX50",
+    "price": 36.45,
+    "unit_price": 36.45
+  },
+  "4806511018857": {
+    "sku": "4806511018857",
+    "name": "W.L MUNCHER COATED 200GX50",
+    "item_description": "W.L MUNCHER COATED 200GX50",
+    "price": 36.45,
+    "unit_price": 36.45
+  },
+  "4806511019366": {
+    "sku": "4806511019366",
+    "name": "W.L MUNCHER SALTED CORN 500GX10",
+    "item_description": "W.L MUNCHER SALTED CORN 500GX10",
+    "price": 102.4,
+    "unit_price": 102.4
+  },
+  "4806521790750": {
+    "sku": "4806521790750",
+    "name": "W.L TATTOOS CORN TUBE 60GX10'SX10",
+    "item_description": "W.L TATTOOS CORN TUBE 60GX10'SX10",
+    "price": 10.45,
+    "unit_price": 10.45
+  },
+  "4806521790989": {
+    "sku": "4806521790989",
+    "name": "W.L MUNCHER ORIGINAL JUMBO 25GX10`SX20",
+    "item_description": "W.L MUNCHER ORIGINAL JUMBO 25GX10`SX20",
+    "price": 22.05,
+    "unit_price": 22.05
+  },
+  "4806521791023": {
+    "sku": "4806521791023",
+    "name": "W.L MUNCHER COATD JUM G.PEAS 20GX10`SX20",
+    "item_description": "W.L MUNCHER COATD JUM G.PEAS 20GX10`SX20",
+    "price": 22.05,
+    "unit_price": 22.05
+  },
+  "4806521791115": {
+    "sku": "4806521791115",
+    "name": "W.L SULIT CORN SNACK MILK 10GX12`SX20",
+    "item_description": "W.L SULIT CORN SNACK MILK 10GX12`SX20",
+    "price": 22.05,
+    "unit_price": 22.05
+  },
+  "4806521790705": {
+    "sku": "4806521790705",
+    "name": "SULIT CORN SNACKS M/FLV.12.68GX10SX24",
+    "item_description": "SULIT CORN SNACKS M/FLV.12.68GX10SX24",
+    "price": 18.4,
+    "unit_price": 18.4
+  },
+  "4806511019540": {
+    "sku": "4806511019540",
+    "name": "W.L TATTOS CORN TUBE SPCYCHSE 10GX12'SX20",
+    "item_description": "W.L TATTOS CORN TUBE SPCYCHSE 10GX12'SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806521791467": {
+    "sku": "4806521791467",
+    "name": "W.L SULIT NACHO CHEESE RING 20GX10`SX20",
+    "item_description": "W.L SULIT NACHO CHEESE RING 20GX10`SX20",
+    "price": 22.05,
+    "unit_price": 22.05
+  },
+  "4806521791528": {
+    "sku": "4806521791528",
+    "name": "W.L TATTOOS CORN TUBE SPCY CHEESE 88GX30",
+    "item_description": "W.L TATTOOS CORN TUBE SPCY CHEESE 88GX30",
+    "price": 13.7,
+    "unit_price": 13.7
+  },
+  "4806511016259": {
+    "sku": "4806511016259",
+    "name": "W.L SUPER BAWANG 50GX100",
+    "item_description": "W.L SUPER BAWANG 50GX100",
+    "price": 9.75,
+    "unit_price": 9.75
+  },
+  "4806511015030": {
+    "sku": "4806511015030",
+    "name": "W.L CORN BITS SUPREME BBQ 200GX50",
+    "item_description": "W.L CORN BITS SUPREME BBQ 200GX50",
+    "price": 36.05,
+    "unit_price": 36.05
+  },
+  "4806511015023": {
+    "sku": "4806511015023",
+    "name": "W.L CORN BITS SUPREME MIX 200GX50",
+    "item_description": "W.L CORN BITS SUPREME MIX 200GX50",
+    "price": 39.0,
+    "unit_price": 39.0
+  },
+  "4806511010486": {
+    "sku": "4806511010486",
+    "name": "W.L CB SARAP MIX 10GX12'SX20",
+    "item_description": "W.L CB SARAP MIX 10GX12'SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806511010295": {
+    "sku": "4806511010295",
+    "name": "W.L SIGA CORN 8GX12'SX20",
+    "item_description": "W.L SIGA CORN 8GX12'SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806511010189": {
+    "sku": "4806511010189",
+    "name": "W.L CHEEZUM 5GX20SX12",
+    "item_description": "W.L CHEEZUM 5GX20SX12",
+    "price": 19.4,
+    "unit_price": 19.4
+  },
+  "4806511010165": {
+    "sku": "4806511010165",
+    "name": "W.L HOT NA HOT CORN CHIPS 8GX12'SX20",
+    "item_description": "W.L HOT NA HOT CORN CHIPS 8GX12'SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806511010080": {
+    "sku": "4806511010080",
+    "name": "W.L MUNCHER ORIGINAL 8GX12SX20",
+    "item_description": "W.L MUNCHER ORIGINAL 8GX12SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806511010066": {
+    "sku": "4806511010066",
+    "name": "W.L CORN BITS MIX SPECIAL 70GX100",
+    "item_description": "W.L CORN BITS MIX SPECIAL 70GX100",
+    "price": 14.1,
+    "unit_price": 14.1
+  },
+  "4806511010028": {
+    "sku": "4806511010028",
+    "name": "W.L CORN BITS BBQ SPECIAL 70GX100",
+    "item_description": "W.L CORN BITS BBQ SPECIAL 70GX100",
+    "price": 13.15,
+    "unit_price": 13.15
+  },
+  "4806511010660": {
+    "sku": "4806511010660",
+    "name": "W.L GREEN CURLS 10GX20'SX12",
+    "item_description": "W.L GREEN CURLS 10GX20'SX12",
+    "price": 19.4,
+    "unit_price": 19.4
+  },
+  "4806511010509": {
+    "sku": "4806511010509",
+    "name": "W.L WACKY 50GX20SX15",
+    "item_description": "W.L WACKY 50GX20SX15",
+    "price": 18.0,
+    "unit_price": 18.0
+  },
+  "4806511010806": {
+    "sku": "4806511010806",
+    "name": "W.L ZESTY CHEEPEE ORIG 8GX12'SX20",
+    "item_description": "W.L ZESTY CHEEPEE ORIG 8GX12'SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806511010844": {
+    "sku": "4806511010844",
+    "name": "W.L XSAKTO SPICY PIZZA 8GX12SX20",
+    "item_description": "W.L XSAKTO SPICY PIZZA 8GX12SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806511014279": {
+    "sku": "4806511014279",
+    "name": "W.L CB CORN FLAKES CHOCO 10GX12'SX20",
+    "item_description": "W.L CB CORN FLAKES CHOCO 10GX12'SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806511013869": {
+    "sku": "4806511013869",
+    "name": "W.L MUNCHER COATED 10GX12'SX20",
+    "item_description": "W.L MUNCHER COATED 10GX12'SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806511013562": {
+    "sku": "4806511013562",
+    "name": "W.L SUPER BAWANG 100GX50",
+    "item_description": "W.L SUPER BAWANG 100GX50",
+    "price": 18.95,
+    "unit_price": 18.95
+  },
+  "4806511012916": {
+    "sku": "4806511012916",
+    "name": "W.L CB ORIGINAL 70GX100",
+    "item_description": "W.L CB ORIGINAL 70GX100",
+    "price": 13.15,
+    "unit_price": 13.15
+  },
+  "4806511012510": {
+    "sku": "4806511012510",
+    "name": "W.L SUPER BAWANG 10GX12'SX20",
+    "item_description": "W.L SUPER BAWANG 10GX12'SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806511012459": {
+    "sku": "4806511012459",
+    "name": "W.L ORANGE CURLS 10GX20'SX15",
+    "item_description": "W.L ORANGE CURLS 10GX20'SX15",
+    "price": 18.0,
+    "unit_price": 18.0
+  },
+  "4806511012442": {
+    "sku": "4806511012442",
+    "name": "W.L STRAWBERRY CURLS 10GX20'SX15",
+    "item_description": "W.L STRAWBERRY CURLS 10GX20'SX15",
+    "price": 18.0,
+    "unit_price": 18.0
+  },
+  "4806511011551": {
+    "sku": "4806511011551",
+    "name": "W.L SIGA 70GX100",
+    "item_description": "W.L SIGA 70GX100",
+    "price": 13.15,
+    "unit_price": 13.15
+  },
+  "4806511017058": {
+    "sku": "4806511017058",
+    "name": "W.L MUNCHER BIG BAR 8GX10'SX20",
+    "item_description": "W.L MUNCHER BIG BAR 8GX10'SX20",
+    "price": 28.4,
+    "unit_price": 28.4
+  },
+  "4806521797117": {
+    "sku": "4806521797117",
+    "name": "W.L KOROPOK ONION&GARLIC FLAVOR 408.68GX24",
+    "item_description": "W.L KOROPOK ONION&GARLIC FLAVOR 408.68GX24",
+    "price": 74.85,
+    "unit_price": 74.85
+  },
+  "4806521796356": {
+    "sku": "4806521796356",
+    "name": "W.L SIGA CORN SPICY BEEF FLAVOR 100GX50",
+    "item_description": "W.L SIGA CORN SPICY BEEF FLAVOR 100GX50",
+    "price": 18.95,
+    "unit_price": 18.95
+  },
+  "4806521796059": {
+    "sku": "4806521796059",
+    "name": "W.L CB HALO-HALO MIX NUTS GARLIC FLAVOR 100GX50",
+    "item_description": "W.L CB HALO-HALO MIX NUTS GARLIC FLAVOR 100GX50",
+    "price": 18.1,
+    "unit_price": 18.1
+  },
+  "4806521796042": {
+    "sku": "4806521796042",
+    "name": "W.L CB HALO-HALO CHILI HOT SPICY 100GX50",
+    "item_description": "W.L CB HALO-HALO CHILI HOT SPICY 100GX50",
+    "price": 18.1,
+    "unit_price": 18.1
+  },
+  "4806521795984": {
+    "sku": "4806521795984",
+    "name": "W.L MUNCHER POTATO CHIPS CHEESE FLAVOR 100GX20",
+    "item_description": "W.L MUNCHER POTATO CHIPS CHEESE FLAVOR 100GX20",
+    "price": 30.05,
+    "unit_price": 30.05
+  },
+  "4806521795977": {
+    "sku": "4806521795977",
+    "name": "W.L MUNCHER POTATO CHIPS BBQ 100GX20",
+    "item_description": "W.L MUNCHER POTATO CHIPS BBQ 100GX20",
+    "price": 30.05,
+    "unit_price": 30.05
+  },
+  "4806521795922": {
+    "sku": "4806521795922",
+    "name": "W.L TATTOOS CORN CHIPS BBQ 58GX50",
+    "item_description": "W.L TATTOOS CORN CHIPS BBQ 58GX50",
+    "price": 7.75,
+    "unit_price": 7.75
+  },
+  "4806521795915": {
+    "sku": "4806521795915",
+    "name": "W.L TATTOOS CORN CHIP CHEESE FLAVOR 58GX50",
+    "item_description": "W.L TATTOOS CORN CHIP CHEESE FLAVOR 58GX50",
+    "price": 7.75,
+    "unit_price": 7.75
+  },
+  "4806521795908": {
+    "sku": "4806521795908",
+    "name": "W.L TATTOOS CORN CHIPS SWEET CORN 58GX50",
+    "item_description": "W.L TATTOOS CORN CHIPS SWEET CORN 58GX50",
+    "price": 7.75,
+    "unit_price": 7.75
+  },
+  "4806521795861": {
+    "sku": "4806521795861",
+    "name": "W.L YAAHOO TOSTA BREAD GARLIC FLAVOR 56GX100",
+    "item_description": "W.L YAAHOO TOSTA BREAD GARLIC FLAVOR 56GX100",
+    "price": 10.45,
+    "unit_price": 10.45
+  },
+  "4806521795816": {
+    "sku": "4806521795816",
+    "name": "W.L XSAKTO CC SWEETCORN FLAVOR 20GX10SX20",
+    "item_description": "W.L XSAKTO CC SWEETCORN FLAVOR 20GX10SX20",
+    "price": 23.2,
+    "unit_price": 23.2
+  },
+  "4806521796066": {
+    "sku": "4806521796066",
+    "name": "W.L CB HALO-HALO MIX NUTS ORIG FLAVOR 100GX50",
+    "item_description": "W.L CB HALO-HALO MIX NUTS ORIG FLAVOR 100GX50",
+    "price": 18.1,
+    "unit_price": 18.1
+  },
+  "4806521796363": {
+    "sku": "4806521796363",
+    "name": "W.L SIGA BAWANG ORIGINAL FLAVOR 100GX50",
+    "item_description": "W.L SIGA BAWANG ORIGINAL FLAVOR 100GX50",
+    "price": 18.95,
+    "unit_price": 18.95
+  },
+  "4806521797100": {
+    "sku": "4806521797100",
+    "name": "W.L KOROPOK ORIGINAL FLAVOR 408.68GX24",
+    "item_description": "W.L KOROPOK ORIGINAL FLAVOR 408.68GX24",
+    "price": 74.85,
+    "unit_price": 74.85
+  },
+  "4806521797094": {
+    "sku": "4806521797094",
+    "name": "W.L KOROPOK ONION&GARLIC FLAVOR 258.68GX40",
+    "item_description": "W.L KOROPOK ONION&GARLIC FLAVOR 258.68GX40",
+    "price": 51.8,
+    "unit_price": 51.8
+  },
+  "4806521797087": {
+    "sku": "4806521797087",
+    "name": "W.L KOROPOK ORIGINAL FLAVOR 258.68GX40",
+    "item_description": "W.L KOROPOK ORIGINAL FLAVOR 258.68GX40",
+    "price": 51.8,
+    "unit_price": 51.8
+  },
+  "4806521796738": {
+    "sku": "4806521796738",
+    "name": "W.L SUPER BAWANG MIX SAVORY FLAVOR 500GX10",
+    "item_description": "W.L SUPER BAWANG MIX SAVORY FLAVOR 500GX10",
+    "price": 105.9,
+    "unit_price": 105.9
+  },
+  "4806521796721": {
+    "sku": "4806521796721",
+    "name": "W.L SUPER BAWANG SPICY BEEF FLAVOR 500GX10",
+    "item_description": "W.L SUPER BAWANG SPICY BEEF FLAVOR 500GX10",
+    "price": 102.4,
+    "unit_price": 102.4
+  },
+  "4806521796554": {
+    "sku": "4806521796554",
+    "name": "W.L SIGA MIX SAVORY FLAVOR 100GX50",
+    "item_description": "W.L SIGA MIX SAVORY FLAVOR 100GX50",
+    "price": 19.95,
+    "unit_price": 19.95
+  },
+  "4806521796547": {
+    "sku": "4806521796547",
+    "name": "W.L SUPER BAWANG SPICY BEEF FLAVOR 250GX25",
+    "item_description": "W.L SUPER BAWANG SPICY BEEF FLAVOR 250GX25",
+    "price": 47.25,
+    "unit_price": 47.25
+  },
+  "4806521796530": {
+    "sku": "4806521796530",
+    "name": "W.L SUPER BAWANG MIX SAVORY FLAVOR 250GX25",
+    "item_description": "W.L SUPER BAWANG MIX SAVORY FLAVOR 250GX25",
+    "price": 51.0,
+    "unit_price": 51.0
+  },
+  "4806521796523": {
+    "sku": "4806521796523",
+    "name": "W.L SUPER BAWANG CORN SNACK SPICY BEEF FLAVOR 100GX50",
+    "item_description": "W.L SUPER BAWANG CORN SNACK SPICY BEEF FLAVOR 100GX50",
+    "price": 18.95,
+    "unit_price": 18.95
+  },
+  "4806521796516": {
+    "sku": "4806521796516",
+    "name": "W.L SUPER BAWANG MIX SAVORY FLAVOR 100GX50",
+    "item_description": "W.L SUPER BAWANG MIX SAVORY FLAVOR 100GX50",
+    "price": 19.1,
+    "unit_price": 19.1
+  },
+  "4806521795809": {
+    "sku": "4806521795809",
+    "name": "W.L CORNBITS FLAKES CHEESE 16.68GX10SX20",
+    "item_description": "W.L CORNBITS FLAKES CHEESE 16.68GX10SX20",
+    "price": 22.05,
+    "unit_price": 22.05
+  },
+  "4806521795786": {
+    "sku": "4806521795786",
+    "name": "W.L UNLIMITED FUN SNACK CORNCHPS 550GX20",
+    "item_description": "W.L UNLIMITED FUN SNACK CORNCHPS 550GX20",
+    "price": 78.6,
+    "unit_price": 78.6
+  },
+  "4806521795762": {
+    "sku": "4806521795762",
+    "name": "W.L UNLIMITED FUN SNCK PUFF CORN 350GX20",
+    "item_description": "W.L UNLIMITED FUN SNCK PUFF CORN 350GX20",
+    "price": 55.95,
+    "unit_price": 55.95
+  },
+  "4806521794369": {
+    "sku": "4806521794369",
+    "name": "W.L EC TWIN LION CRNCHY CHCOFKLS 25GX10X10",
+    "item_description": "W.L EC TWIN LION CRNCHY CHCOFKLS 25GX10X10",
+    "price": 5.1,
+    "unit_price": 5.1
+  },
+  "4806521794284": {
+    "sku": "4806521794284",
+    "name": "W.L TATTOOS CORN TUBER PZZA FLVR 60GX100",
+    "item_description": "W.L TATTOOS CORN TUBER PZZA FLVR 60GX100",
+    "price": 10.45,
+    "unit_price": 10.45
+  },
+  "4806521794260": {
+    "sku": "4806521794260",
+    "name": "W.L Q-T CUTE TIGER SHRMP CRCKR 60GX30",
+    "item_description": "W.L Q-T CUTE TIGER SHRMP CRCKR 60GX30",
+    "price": 14.45,
+    "unit_price": 14.45
+  },
+  "4806521794246": {
+    "sku": "4806521794246",
+    "name": "W.L EC TWIN LION BONES 58GX100",
+    "item_description": "W.L EC TWIN LION BONES 58GX100",
+    "price": 10.45,
+    "unit_price": 10.45
+  },
+  "4806521794093": {
+    "sku": "4806521794093",
+    "name": "W.L MUNCHER D PATATA BAKED POTATO 60GX30",
+    "item_description": "W.L MUNCHER D PATATA BAKED POTATO 60GX30",
+    "price": 19.3,
+    "unit_price": 19.3
+  },
+  "4806521793430": {
+    "sku": "4806521793430",
+    "name": "W.L MUNCHER D PATATA CHEESE FLVR 60GX30",
+    "item_description": "W.L MUNCHER D PATATA CHEESE FLVR 60GX30",
+    "price": 19.3,
+    "unit_price": 19.3
+  },
+  "4806521793423": {
+    "sku": "4806521793423",
+    "name": "W.L MUNCHER D PATATA CHIPS 60GX30",
+    "item_description": "W.L MUNCHER D PATATA CHIPS 60GX30",
+    "price": 19.3,
+    "unit_price": 19.3
+  },
+  "4806521792846": {
+    "sku": "4806521792846",
+    "name": "W.L CB HALO HALO 16.68GX10SX20",
+    "item_description": "W.L CB HALO HALO 16.68GX10SX20",
+    "price": 22.25,
+    "unit_price": 22.25
+  },
+  "4806521792655": {
+    "sku": "4806521792655",
+    "name": "W.L CB FLAKES STRAWBERRY 10GX12'SX20",
+    "item_description": "W.L CB FLAKES STRAWBERRY 10GX12'SX20",
+    "price": 11.4,
+    "unit_price": 11.4
+  },
+  "4806521792648": {
+    "sku": "4806521792648",
+    "name": "W.L CB GREEN FLAKES MLK FLVR 10GX12'SX20",
+    "item_description": "W.L CB GREEN FLAKES MLK FLVR 10GX12'SX20",
+    "price": 10.85,
+    "unit_price": 10.85
+  },
+  "4806521794468": {
+    "sku": "4806521794468",
+    "name": "W.L TATTOOS CHEESE FLAVOR 30GX40",
+    "item_description": "W.L TATTOOS CHEESE FLAVOR 30GX40",
+    "price": 5.25,
+    "unit_price": 5.25
+  },
+  "4806521794475": {
+    "sku": "4806521794475",
+    "name": "W.L TATTOOS CORN CHPS SWTCRN 30GX40",
+    "item_description": "W.L TATTOOS CORN CHPS SWTCRN 30GX40",
+    "price": 5.7,
+    "unit_price": 5.7
+  },
+  "4806521795502": {
+    "sku": "4806521795502",
+    "name": "CORN BITS ORIGINAL 200GX50",
+    "item_description": "CORN BITS ORIGINAL 200GX50",
+    "price": 36.05,
+    "unit_price": 36.05
+  },
+  "4806521795397": {
+    "sku": "4806521795397",
+    "name": "W.L CB ORIG GARLIC PASALUBONG SIZE 450GX12",
+    "item_description": "W.L CB ORIG GARLIC PASALUBONG SIZE 450GX12",
+    "price": 106.35,
+    "unit_price": 106.35
+  },
+  "4806521795380": {
+    "sku": "4806521795380",
+    "name": "W.L CB BBQ PASALUBONG SIZE 450GX12",
+    "item_description": "W.L CB BBQ PASALUBONG SIZE 450GX12",
+    "price": 106.35,
+    "unit_price": 106.35
+  },
+  "4806521795373": {
+    "sku": "4806521795373",
+    "name": "W.L CB MIX PASALUBONG SIZE 450GX12",
+    "item_description": "W.L CB MIX PASALUBONG SIZE 450GX12",
+    "price": 110.1,
+    "unit_price": 110.1
+  },
+  "4806521795281": {
+    "sku": "4806521795281",
+    "name": "W.L CB CORN SNACK MIX FLAVOR 100GX50",
+    "item_description": "W.L CB CORN SNACK MIX FLAVOR 100GX50",
+    "price": 18.1,
+    "unit_price": 18.1
+  },
+  "4806521795069": {
+    "sku": "4806521795069",
+    "name": "W.L EC TWIN LION P-STICK 58GX10SX10",
+    "item_description": "W.L EC TWIN LION P-STICK 58GX10SX10",
+    "price": 10.45,
+    "unit_price": 10.45
+  },
+  "4806521794734": {
+    "sku": "4806521794734",
+    "name": "W.L  PANDA JACK POP 50GX10SX10",
+    "item_description": "W.L  PANDA JACK POP 50GX10SX10",
+    "price": 13.45,
+    "unit_price": 13.45
+  },
+  "4806521794727": {
+    "sku": "4806521794727",
+    "name": "W.L PANDA CHOCO-DATE 56GX10SX10",
+    "item_description": "W.L PANDA CHOCO-DATE 56GX10SX10",
+    "price": 11.85,
+    "unit_price": 11.85
+  },
+  "4806521794659": {
+    "sku": "4806521794659",
+    "name": "MUNCHER D`PATATA CHIPS SOUR C&O 60GX30",
+    "item_description": "MUNCHER D`PATATA CHIPS SOUR C&O 60GX30",
+    "price": 19.3,
+    "unit_price": 19.3
+  },
+  "4806521794499": {
+    "sku": "4806521794499",
+    "name": "W.L EC TWIN LION PUFF 38GX10",
+    "item_description": "W.L EC TWIN LION PUFF 38GX10",
+    "price": 10.45,
+    "unit_price": 10.45
+  },
+  "4806521792099": {
+    "sku": "4806521792099",
+    "name": "W.L MUNCHER POTATO CHIPS 100GX20",
+    "item_description": "W.L MUNCHER POTATO CHIPS 100GX20",
+    "price": 30.05,
+    "unit_price": 30.05
+  },
+  "4806521793928": {
+    "sku": "4806521793928",
+    "name": "W.L BLACK O CHOCO CRUNCH 56GX100",
+    "item_description": "W.L BLACK O CHOCO CRUNCH 56GX100",
+    "price": 15.1,
+    "unit_price": 15.1
+  },
+  "4806521792020": {
+    "sku": "4806521792020",
+    "name": "BICOL KRUNCH C/CORN S/FOOD 18GX10'SX20",
+    "item_description": "BICOL KRUNCH C/CORN S/FOOD 18GX10'SX20",
+    "price": 18.05,
+    "unit_price": 18.05
+  },
+  "4800523220123": {
+    "sku": "4800523220123",
+    "name": "RICHEE MILK 65G 60GX50",
+    "item_description": "RICHEE MILK 65G 60GX50",
+    "price": 18.25,
+    "unit_price": 18.25
+  },
+  "4800523224176": {
+    "sku": "4800523224176",
+    "name": "PEEWEE PIZZA 95GX25",
+    "item_description": "PEEWEE PIZZA 95GX25",
+    "price": 28.1,
+    "unit_price": 28.1
+  },
+  "4800523440095": {
+    "sku": "4800523440095",
+    "name": "HUMPY DUMPY CHILI 110GX50",
+    "item_description": "HUMPY DUMPY CHILI 110GX50",
+    "price": 25.1,
+    "unit_price": 25.1
+  },
+  "4800523441832": {
+    "sku": "4800523441832",
+    "name": "TOMI SWEET CORN (30G)25GX100",
+    "item_description": "TOMI SWEET CORN (30G)25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523441849": {
+    "sku": "4800523441849",
+    "name": "HUMPY DUMPY CHILLI GARLIC (30G)25GX100",
+    "item_description": "HUMPY DUMPY CHILLI GARLIC (30G)25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523441856": {
+    "sku": "4800523441856",
+    "name": "HUMPY DUMPY BTTRDCHEESE (30G)25GX100",
+    "item_description": "HUMPY DUMPY BTTRDCHEESE (30G)25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523442945": {
+    "sku": "4800523442945",
+    "name": "MEXI CORN BBQ (30G)25GX100",
+    "item_description": "MEXI CORN BBQ (30G)25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523443010": {
+    "sku": "4800523443010",
+    "name": "MEXICORN CHEEZE  110GX50",
+    "item_description": "MEXICORN CHEEZE  110GX50",
+    "price": 25.1,
+    "unit_price": 25.1
+  },
+  "4800523443027": {
+    "sku": "4800523443027",
+    "name": "MEXICORN BBQ 110G50",
+    "item_description": "MEXICORN BBQ 110G50",
+    "price": 25.1,
+    "unit_price": 25.1
+  },
+  "4800523220086": {
+    "sku": "4800523220086",
+    "name": "CHEEZ-IT (65) 60GX50",
+    "item_description": "CHEEZ-IT (65) 60GX50",
+    "price": 18.25,
+    "unit_price": 18.25
+  },
+  "4800523220079": {
+    "sku": "4800523220079",
+    "name": "CHEEZ-IT CHZ (30G) 25GX100",
+    "item_description": "CHEEZ-IT CHZ (30G) 25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523220048": {
+    "sku": "4800523220048",
+    "name": "PEEWEE BBQ 65GX50",
+    "item_description": "PEEWEE BBQ 65GX50",
+    "price": 18.25,
+    "unit_price": 18.25
+  },
+  "4800523223971": {
+    "sku": "4800523223971",
+    "name": "CHEEZ IT CHEESE&HAM 95GX25",
+    "item_description": "CHEEZ IT CHEESE&HAM 95GX25",
+    "price": 28.1,
+    "unit_price": 28.1
+  },
+  "4800523223827": {
+    "sku": "4800523223827",
+    "name": "MOBY CRUNCHY CARAMEL 95GX25",
+    "item_description": "MOBY CRUNCHY CARAMEL 95GX25",
+    "price": 28.1,
+    "unit_price": 28.1
+  },
+  "4800523220284": {
+    "sku": "4800523220284",
+    "name": "MOBY CHOCO (30G)25GX100",
+    "item_description": "MOBY CHOCO (30G)25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523220376": {
+    "sku": "4800523220376",
+    "name": "PEEWEE PIZZA 30G 25GX100",
+    "item_description": "PEEWEE PIZZA 30G 25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523220116": {
+    "sku": "4800523220116",
+    "name": "RICHEE MILK (30G) 25GX100",
+    "item_description": "RICHEE MILK (30G) 25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523220420": {
+    "sku": "4800523220420",
+    "name": "PEEWEE PIZZA 65G 60GX50",
+    "item_description": "PEEWEE PIZZA 65G 60GX50",
+    "price": 18.25,
+    "unit_price": 18.25
+  },
+  "4800523220659": {
+    "sku": "4800523220659",
+    "name": "PEEWEE CHILI (30G)25GX100",
+    "item_description": "PEEWEE CHILI (30G)25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523220987": {
+    "sku": "4800523220987",
+    "name": "MOBY CARAMEL (65G) 60GX50",
+    "item_description": "MOBY CARAMEL (65G) 60GX50",
+    "price": 18.25,
+    "unit_price": 18.25
+  },
+  "4800523222103": {
+    "sku": "4800523222103",
+    "name": "CHEEZ-IT HAM&CHEESE 30G 25GX100",
+    "item_description": "CHEEZ-IT HAM&CHEESE 30G 25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523223025": {
+    "sku": "4800523223025",
+    "name": "OKEJIE TEMPURA 100GX25",
+    "item_description": "OKEJIE TEMPURA 100GX25",
+    "price": 28.1,
+    "unit_price": 28.1
+  },
+  "4800523223162": {
+    "sku": "4800523223162",
+    "name": "CHEEZ IT CHEESE 95GX25",
+    "item_description": "CHEEZ IT CHEESE 95GX25",
+    "price": 28.1,
+    "unit_price": 28.1
+  },
+  "4800523223179": {
+    "sku": "4800523223179",
+    "name": "PEEWEE BBQ 95GX25",
+    "item_description": "PEEWEE BBQ 95GX25",
+    "price": 28.1,
+    "unit_price": 28.1
+  },
+  "4800523223810": {
+    "sku": "4800523223810",
+    "name": "MOBY CRUNCHY CHOCOLATE 95GX25",
+    "item_description": "MOBY CRUNCHY CHOCOLATE 95GX25",
+    "price": 28.1,
+    "unit_price": 28.1
+  },
+  "4800523220031": {
+    "sku": "4800523220031",
+    "name": "PEEWEE BARBEQUE 30G 25GX100",
+    "item_description": "PEEWEE BARBEQUE 30G 25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523220192": {
+    "sku": "4800523220192",
+    "name": "NUTRI STAR CHICKEN  (30G)25GX100",
+    "item_description": "NUTRI STAR CHICKEN  (30G)25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523440880": {
+    "sku": "4800523440880",
+    "name": "HUMPY DUMPY BUTTERED CHEEZE 110GX50",
+    "item_description": "HUMPY DUMPY BUTTERED CHEEZE 110GX50",
+    "price": 25.1,
+    "unit_price": 25.1
+  },
+  "4800523442938": {
+    "sku": "4800523442938",
+    "name": "MEXI CORN CHEESE (30G)25GX100",
+    "item_description": "MEXI CORN CHEESE (30G)25GX100",
+    "price": 8.15,
+    "unit_price": 8.15
+  },
+  "4800523220482": {
+    "sku": "4800523220482",
+    "name": "MOBY CHOCO (65G) 60GX50",
+    "item_description": "MOBY CHOCO (65G) 60GX50",
+    "price": 18.25,
+    "unit_price": 18.25
+  },
+  "4800523440316": {
+    "sku": "4800523440316",
+    "name": "TOMI SWEET CORN 110GX50",
+    "item_description": "TOMI SWEET CORN 110GX50",
+    "price": 25.1,
+    "unit_price": 25.1
+  },
+  "4806509191463": {
+    "sku": "4806509191463",
+    "name": "EMPEROR GREEN PANDA 90GX20",
+    "item_description": "EMPEROR GREEN PANDA 90GX20",
+    "price": 24.75,
+    "unit_price": 24.75
+  },
+  "4806509191722": {
+    "sku": "4806509191722",
+    "name": "ALIBABA SWEETCORN 25GX60",
+    "item_description": "ALIBABA SWEETCORN 25GX60",
+    "price": 7.15,
+    "unit_price": 7.15
+  },
+  "4806509191456": {
+    "sku": "4806509191456",
+    "name": "EMPEROR CHEESE TURON 90GX20",
+    "item_description": "EMPEROR CHEESE TURON 90GX20",
+    "price": 24.75,
+    "unit_price": 24.75
+  },
+  "4806509191340": {
+    "sku": "4806509191340",
+    "name": "EMPEROR CHEESE BARREL 90GX20",
+    "item_description": "EMPEROR CHEESE BARREL 90GX20",
+    "price": 24.75,
+    "unit_price": 24.75
+  },
+  "4809010109743": {
+    "sku": "4809010109743",
+    "name": "LAURA'S OTAP UBE 210GX60",
+    "item_description": "LAURA'S OTAP UBE 210GX60",
+    "price": 88.45,
+    "unit_price": 88.45
+  },
+  "4809011291485": {
+    "sku": "4809011291485",
+    "name": "IFP MABUHAY CHEESE 12SX20",
+    "item_description": "IFP MABUHAY CHEESE 12SX20",
+    "price": 10.95,
+    "unit_price": 10.95
+  },
+  "4809011292796": {
+    "sku": "4809011292796",
+    "name": "IFP FAVORITOS CHOCO 12GX20SX10",
+    "item_description": "IFP FAVORITOS CHOCO 12GX20SX10",
+    "price": 18.2,
+    "unit_price": 18.2
+  },
+  "4809011293250": {
+    "sku": "4809011293250",
+    "name": "IFP CHEEP CHIPS BBQ 20SX20",
+    "item_description": "IFP CHEEP CHIPS BBQ 20SX20",
+    "price": 10.95,
+    "unit_price": 10.95
+  },
+  "4800365671299": {
+    "sku": "4800365671299",
+    "name": "SNACKERS CHEESE-PUFF 330GX15",
+    "item_description": "SNACKERS CHEESE-PUFF 330GX15",
+    "price": 162.0,
+    "unit_price": 162.0
+  },
+  "7265290090404": {
+    "sku": "7265290090404",
+    "name": "MIKAKO SPICY FLAVOR 18GX10`SX10",
+    "item_description": "MIKAKO SPICY FLAVOR 18GX10`SX10",
+    "price": 5.3,
+    "unit_price": 5.3
+  },
+  "4806510786900": {
+    "sku": "4806510786900",
+    "name": "KIXX BAKED CEREALS APPLE PIE 625GX6",
+    "item_description": "KIXX BAKED CEREALS APPLE PIE 625GX6",
+    "price": 194.75,
+    "unit_price": 194.75
+  },
+  "4800365671305": {
+    "sku": "4800365671305",
+    "name": "SNACKERS CHEESE RING 450GX15",
+    "item_description": "SNACKERS CHEESE RING 450GX15",
+    "price": 162.0,
+    "unit_price": 162.0
+  },
+  "7265290090640": {
+    "sku": "7265290090640",
+    "name": "MIKAKO HONEY ROASTED FLVR 18GX10`SX10",
+    "item_description": "MIKAKO HONEY ROASTED FLVR 18GX10`SX10",
+    "price": 5.3,
+    "unit_price": 5.3
+  },
+  "7265290090886": {
+    "sku": "7265290090886",
+    "name": "MIKAKO SEAWEED FLAVOR 18GX10`SX10",
+    "item_description": "MIKAKO SEAWEED FLAVOR 18GX10`SX10",
+    "price": 5.3,
+    "unit_price": 5.3
+  },
+  "4800365671473": {
+    "sku": "4800365671473",
+    "name": "CHIPCHARON SUKAT SILI 415GX15",
+    "item_description": "CHIPCHARON SUKAT SILI 415GX15",
+    "price": 162.0,
+    "unit_price": 162.0
+  },
+  "4806510786412": {
+    "sku": "4806510786412",
+    "name": "JR MUNCHITOS CHOCO BALLS 170GX20",
+    "item_description": "JR MUNCHITOS CHOCO BALLS 170GX20",
+    "price": 64.95,
+    "unit_price": 64.95
+  },
+  "4806510788164": {
+    "sku": "4806510788164",
+    "name": "MUNCHITOS CHICARONI CRISPY PATA 400GX10",
+    "item_description": "MUNCHITOS CHICARONI CRISPY PATA 400GX10",
+    "price": 145.0,
+    "unit_price": 145.0
+  },
+  "4800365671176": {
+    "sku": "4800365671176",
+    "name": "SNACKERS CHEESE RING 280GX22",
+    "item_description": "SNACKERS CHEESE RING 280GX22",
+    "price": 93.5,
+    "unit_price": 93.5
+  },
+  "4800365671121": {
+    "sku": "4800365671121",
+    "name": "SNACKERS CHEESE PUFF 250GX20",
+    "item_description": "SNACKERS CHEESE PUFF 250GX20",
+    "price": 82.5,
+    "unit_price": 82.5
+  },
+  "4806510788171": {
+    "sku": "4806510788171",
+    "name": "MUNCHITOS CHICHARONI GRLD CHICKEN400GX10",
+    "item_description": "MUNCHITOS CHICHARONI GRLD CHICKEN400GX10",
+    "price": 145.0,
+    "unit_price": 145.0
+  },
+  "4809016457381": {
+    "sku": "4809016457381",
+    "name": "TB PASTA CHEESE FLAVOR 18G+2GX10`SX10",
+    "item_description": "TB PASTA CHEESE FLAVOR 18G+2GX10`SX10",
+    "price": 5.3,
+    "unit_price": 5.3
+  },
+  "4809016457374": {
+    "sku": "4809016457374",
+    "name": "TB PASTA BEEF FLAVOR 18G+2GX10`SX10",
+    "item_description": "TB PASTA BEEF FLAVOR 18G+2GX10`SX10",
+    "price": 5.3,
+    "unit_price": 5.3
+  },
+  "7265290090268": {
+    "sku": "7265290090268",
+    "name": "MIKAKO STEAK FLAVOR 18GX10`SX10",
+    "item_description": "MIKAKO STEAK FLAVOR 18GX10`SX10",
+    "price": 5.3,
+    "unit_price": 5.3
+  },
+  "4809016457367": {
+    "sku": "4809016457367",
+    "name": "TB FISHBALL BBQ FLAVOR 10G+2X10`SX10",
+    "item_description": "TB FISHBALL BBQ FLAVOR 10G+2X10`SX10",
+    "price": 5.3,
+    "unit_price": 5.3
+  },
+  "4809016457343": {
+    "sku": "4809016457343",
+    "name": "TB SHRIMP ROOL SWD FLVR 10G+2GX10`SX10",
+    "item_description": "TB SHRIMP ROOL SWD FLVR 10G+2GX10`SX10",
+    "price": 5.3,
+    "unit_price": 5.3
+  },
+  "7265290090022": {
+    "sku": "7265290090022",
+    "name": "MIKAKO SMOKED HAM FLAVOR 18GX10`SX10",
+    "item_description": "MIKAKO SMOKED HAM FLAVOR 18GX10`SX10",
+    "price": 5.3,
+    "unit_price": 5.3
+  },
+  "4806510788188": {
+    "sku": "4806510788188",
+    "name": "MUNCHITOS CHICHARONIE LECHON BAKA400GX10",
+    "item_description": "MUNCHITOS CHICHARONIE LECHON BAKA400GX10",
+    "price": 145.0,
+    "unit_price": 145.0
+  },
+  "4800365671015": {
+    "sku": "4800365671015",
+    "name": "SNACKERS NACHO BARBEQUE 350GX24",
+    "item_description": "SNACKERS NACHO BARBEQUE 350GX24",
+    "price": 82.5,
+    "unit_price": 82.5
+  },
+  "4800365671022": {
+    "sku": "4800365671022",
+    "name": "SNACKERS NACHO CHEESE 350GX24",
+    "item_description": "SNACKERS NACHO CHEESE 350GX24",
+    "price": 82.5,
+    "unit_price": 82.5
+  },
+  "4806510786399": {
+    "sku": "4806510786399",
+    "name": "JR MUNCHITOS CHEESE CURLS 170GX20",
+    "item_description": "JR MUNCHITOS CHEESE CURLS 170GX20",
+    "price": 64.95,
+    "unit_price": 64.95
+  },
+  "4806510788454": {
+    "sku": "4806510788454",
+    "name": "MUNCHITOS CHEESE BARREL400GX10",
+    "item_description": "MUNCHITOS CHEESE BARREL400GX10",
+    "price": 145.0,
+    "unit_price": 145.0
+  },
+  "4800631002246": {
+    "sku": "4800631002246",
+    "name": "SNB TORTELLA BBQ 380GX12",
+    "item_description": "SNB TORTELLA BBQ 380GX12",
+    "price": 119.0,
+    "unit_price": 119.0
+  },
+  "4800631002239": {
+    "sku": "4800631002239",
+    "name": "SNB TORTILLA CHEESE 380GX",
+    "item_description": "SNB TORTILLA CHEESE 380GX",
+    "price": 119.0,
+    "unit_price": 119.0
+  },
+  "4806510785828": {
+    "sku": "4806510785828",
+    "name": "KIXX BAKED CHIPS CHOCOLATE 650GX6",
+    "item_description": "KIXX BAKED CHIPS CHOCOLATE 650GX6",
+    "price": 184.15,
+    "unit_price": 184.15
+  },
+  "9900000041717": {
+    "sku": "9900000041717",
+    "name": "NACHO CHIPS CHILI&LIME 500G",
+    "item_description": "NACHO CHIPS CHILI&LIME 500G",
+    "price": 94.8,
+    "unit_price": 94.8
+  },
+  "9900000041724": {
+    "sku": "9900000041724",
+    "name": "BACHO CHIPS COLORED 500G (50%OFF)",
+    "item_description": "BACHO CHIPS COLORED 500G (50%OFF)",
+    "price": 83.4,
+    "unit_price": 83.4
+  },
+  "4800016635717": {
+    "sku": "4800016635717",
+    "name": "PIATTOS SPICY SEAFOOD 85GX50",
+    "item_description": "PIATTOS SPICY SEAFOOD 85GX50",
+    "price": 26.05,
+    "unit_price": 26.05
+  },
+  "4800016677243": {
+    "sku": "4800016677243",
+    "name": "UCS PIATTOS FOUR CHEESE 170GX18",
+    "item_description": "UCS PIATTOS FOUR CHEESE 170GX18",
+    "price": 66.9,
+    "unit_price": 66.9
+  },
+  "4800016115707": {
+    "sku": "4800016115707",
+    "name": "GRANNY GOOSE KRRRRUNCH 24GX80",
+    "item_description": "GRANNY GOOSE KRRRRUNCH 24GX80",
+    "price": 14.35,
+    "unit_price": 14.35
+  },
+  "9900000059996": {
+    "sku": "9900000059996",
+    "name": "J&J PIATOS CHEESE/SOURCREAM 85GX3'S@53.00",
+    "item_description": "J&J PIATOS CHEESE/SOURCREAM 85GX3'S@53.00",
+    "price": 53.0,
+    "unit_price": 53.0
+  },
+  "9900000080099": {
+    "sku": "9900000080099",
+    "name": "BUY 4 NOVA CLSC CRUNCH 40G+1MR CHIPS 26G",
+    "item_description": "BUY 4 NOVA CLSC CRUNCH 40G+1MR CHIPS 26G",
+    "price": 64.6,
+    "unit_price": 64.6
+  },
+  "9900000090319": {
+    "sku": "9900000090319",
+    "name": "B3PIATTOS CHS40G&2RHBBQ40G W/FMJ 26G",
+    "item_description": "B3PIATTOS CHS40G&2RHBBQ40G W/FMJ 26G",
+    "price": 79.5,
+    "unit_price": 79.5
+  },
+  "9900000090326": {
+    "sku": "9900000090326",
+    "name": "B6 PIATTOS CHS40G&4 SC40G W/F 2MJ26G",
+    "item_description": "B6 PIATTOS CHS40G&4 SC40G W/F 2MJ26G",
+    "price": 159.0,
+    "unit_price": 159.0
+  },
+  "9900000090333": {
+    "sku": "9900000090333",
+    "name": "B8 PIATTOS CHS 40G&2RHBBQ40G W/FMJ 26G",
+    "item_description": "B8 PIATTOS CHS 40G&2RHBBQ40G W/FMJ 26G",
+    "price": 159.0,
+    "unit_price": 159.0
+  },
+  "9900000090340": {
+    "sku": "9900000090340",
+    "name": "B2 PRESTO CRM PBUTTER W/F C2SOLO APPLE",
+    "item_description": "B2 PRESTO CRM PBUTTER W/F C2SOLO APPLE",
+    "price": 119.1,
+    "unit_price": 119.1
+  },
+  "9900000090418": {
+    "sku": "9900000090418",
+    "name": "B4 NOVA CHDDR 40G&1 SS 40G W/F MJ 26G",
+    "item_description": "B4 NOVA CHDDR 40G&1 SS 40G W/F MJ 26G",
+    "price": 80.75,
+    "unit_price": 80.75
+  },
+  "9900000090425": {
+    "sku": "9900000090425",
+    "name": "B8 NOVA CHDDRD 40G&2HS BBQ40G W/F MJ26G",
+    "item_description": "B8 NOVA CHDDRD 40G&2HS BBQ40G W/F MJ26G",
+    "price": 161.5,
+    "unit_price": 161.5
+  },
+  "9900000090432": {
+    "sku": "9900000090432",
+    "name": "B8 NOVA CHDDR 40G&2 SC 40G W/F MJ 26G",
+    "item_description": "B8 NOVA CHDDR 40G&2 SC 40G W/F MJ 26G",
+    "price": 161.5,
+    "unit_price": 161.5
+  },
+  "4800016115677": {
+    "sku": "4800016115677",
+    "name": "SUKI SNACK PK CHOIPPY BBQ+1C/BBQ27GX18",
+    "item_description": "SUKI SNACK PK CHOIPPY BBQ+1C/BBQ27GX18",
+    "price": 35.25,
+    "unit_price": 35.25
+  },
+  "4800016115646": {
+    "sku": "4800016115646",
+    "name": "JACK N JILL FUN SNACK FAVORITE 1X12",
+    "item_description": "JACK N JILL FUN SNACK FAVORITE 1X12",
+    "price": 85.05,
+    "unit_price": 85.05
+  },
+  "4800016677182": {
+    "sku": "4800016677182",
+    "name": "MR CHIPS MANAMIS-MAIS SEEDING PACK X26",
+    "item_description": "MR CHIPS MANAMIS-MAIS SEEDING PACK X26",
+    "price": 27.9,
+    "unit_price": 27.9
+  },
+  "4800016677175": {
+    "sku": "4800016677175",
+    "name": "BUY 2 P/CHHSE 40G+P/S/CHSE40GX24(SAVEP8)",
+    "item_description": "BUY 2 P/CHHSE 40G+P/S/CHSE40GX24(SAVEP8)",
+    "price": 37.6,
+    "unit_price": 37.6
+  },
+  "4800016635786": {
+    "sku": "4800016635786",
+    "name": "BUY 8 GET 1 SNACKS RETAILER PK X8",
+    "item_description": "BUY 8 GET 1 SNACKS RETAILER PK X8",
+    "price": 82.4,
+    "unit_price": 82.4
+  },
+  "4800016636257": {
+    "sku": "4800016636257",
+    "name": "CHILLTIME FAVE PARTY PK CHEESEX5",
+    "item_description": "CHILLTIME FAVE PARTY PK CHEESEX5",
+    "price": 147.3,
+    "unit_price": 147.3
+  },
+  "4800016665219": {
+    "sku": "4800016665219",
+    "name": "J & J VCUT CALDERETA FLAVOR 25GX80",
+    "item_description": "J & J VCUT CALDERETA FLAVOR 25GX80",
+    "price": 9.7,
+    "unit_price": 9.7
+  },
+  "4800016666377": {
+    "sku": "4800016666377",
+    "name": "CHILL TIME FAVORITES BBQ MULTIPACK X8",
+    "item_description": "CHILL TIME FAVORITES BBQ MULTIPACK X8",
+    "price": 92.45,
+    "unit_price": 92.45
+  },
+  "4800016666230": {
+    "sku": "4800016666230",
+    "name": "UCS NOVA SWEET CHILI 78GX50",
+    "item_description": "UCS NOVA SWEET CHILI 78GX50",
+    "price": 34.8,
+    "unit_price": 34.8
+  },
+  "4800016066146": {
+    "sku": "4800016066146",
+    "name": "BUY3 MAGIC CHIPS BBQ&2MCC+1FR MCCCX12",
+    "item_description": "BUY3 MAGIC CHIPS BBQ&2MCC+1FR MCCCX12",
+    "price": 35.7,
+    "unit_price": 35.7
+  },
+  "4800016666254": {
+    "sku": "4800016666254",
+    "name": "UCS NOVA CLASSIC CRUNCH 78GX50",
+    "item_description": "UCS NOVA CLASSIC CRUNCH 78GX50",
+    "price": 34.8,
+    "unit_price": 34.8
+  },
+  "4806524221688": {
+    "sku": "4806524221688",
+    "name": "OK CRISPYNET CHIC INASAL 60GX100",
+    "item_description": "OK CRISPYNET CHIC INASAL 60GX100",
+    "price": 11.85,
+    "unit_price": 11.85
+  },
+  "4806524221640": {
+    "sku": "4806524221640",
+    "name": "OK PAM PAM POTATO SNACK 60GX100",
+    "item_description": "OK PAM PAM POTATO SNACK 60GX100",
+    "price": 11.85,
+    "unit_price": 11.85
+  },
+  "4809014288215": {
+    "sku": "4809014288215",
+    "name": "OK PISDA SEAWEED 60GX100",
+    "item_description": "OK PISDA SEAWEED 60GX100",
+    "price": 8.9,
+    "unit_price": 8.9
+  },
+  "4809011293472": {
+    "sku": "4809011293472",
+    "name": "OK PISDA SEAWEED 16GX10`SX10",
+    "item_description": "OK PISDA SEAWEED 16GX10`SX10",
+    "price": 20.85,
+    "unit_price": 20.85
+  },
+  "4806524219128": {
+    "sku": "4806524219128",
+    "name": "OK POTATO FINGER TOMATO 16GX10`SX10",
+    "item_description": "OK POTATO FINGER TOMATO 16GX10`SX10",
+    "price": 20.85,
+    "unit_price": 20.85
+  },
+  "4806524220452": {
+    "sku": "4806524220452",
+    "name": "OK MY FRIES 16GX10`SX10",
+    "item_description": "OK MY FRIES 16GX10`SX10",
+    "price": 20.85,
+    "unit_price": 20.85
+  },
+  "4806524220285": {
+    "sku": "4806524220285",
+    "name": "OK PAM PAM POTATO SNACK 16GX10`SX10",
+    "item_description": "OK PAM PAM POTATO SNACK 16GX10`SX10",
+    "price": 20.85,
+    "unit_price": 20.85
+  },
+  "4806524220339": {
+    "sku": "4806524220339",
+    "name": "OK CRISPYNET CHIC INASAL 16GX10`SX10",
+    "item_description": "OK CRISPYNET CHIC INASAL 16GX10`SX10",
+    "price": 20.85,
+    "unit_price": 20.85
+  },
+  "4806510788737": {
+    "sku": "4806510788737",
+    "name": "FUNKIDS SARAP ASIM 45GX25",
+    "item_description": "FUNKIDS SARAP ASIM 45GX25",
+    "price": 7.8,
+    "unit_price": 7.8
+  },
+  "4806510786504": {
+    "sku": "4806510786504",
+    "name": "FUNKIDS POTITOS 60GX25",
+    "item_description": "FUNKIDS POTITOS 60GX25",
+    "price": 7.8,
+    "unit_price": 7.8
+  },
+  "4806510785347": {
+    "sku": "4806510785347",
+    "name": "FUNKIDS MOONCHIPS CHEESE 60GX25",
+    "item_description": "FUNKIDS MOONCHIPS CHEESE 60GX25",
+    "price": 7.8,
+    "unit_price": 7.8
+  },
+  "4806510788706": {
+    "sku": "4806510788706",
+    "name": "FUNKIDS CRAB 40GX25",
+    "item_description": "FUNKIDS CRAB 40GX25",
+    "price": 7.8,
+    "unit_price": 7.8
+  },
+  "4806510787266": {
+    "sku": "4806510787266",
+    "name": "FUNKIDS KAPITAN TUNA 50GX25",
+    "item_description": "FUNKIDS KAPITAN TUNA 50GX25",
+    "price": 7.8,
+    "unit_price": 7.8
+  },
+  "4806510788393": {
+    "sku": "4806510788393",
+    "name": "FUNKIDS INIHAW NA BANGUS 45GX25",
+    "item_description": "FUNKIDS INIHAW NA BANGUS 45GX25",
+    "price": 7.8,
+    "unit_price": 7.8
+  },
+  "4806510785200": {
+    "sku": "4806510785200",
+    "name": "FUNKIDS MOONCHIPS CHEESE 30GX20",
+    "item_description": "FUNKIDS MOONCHIPS CHEESE 30GX20",
+    "price": 5.95,
+    "unit_price": 5.95
+  },
+  "4800365701101": {
+    "sku": "4800365701101",
+    "name": "SUPER CRUNCH  SUKA`T SILI 32GX100",
+    "item_description": "SUPER CRUNCH  SUKA`T SILI 32GX100",
+    "price": 9.7,
+    "unit_price": 9.7
+  },
+  "48065058554232": {
+    "sku": "48065058554232",
+    "name": "CHICKBOY SWEET CORN 100GX40",
+    "item_description": "CHICKBOY SWEET CORN 100GX40",
+    "price": 20.15,
+    "unit_price": 20.15
+  },
+  "4806505854164": {
+    "sku": "4806505854164",
+    "name": "CHICKBOY CHEESE 25GX50",
+    "item_description": "CHICKBOY CHEESE 25GX50",
+    "price": 7.0,
+    "unit_price": 7.0
+  },
+  "4806505854188": {
+    "sku": "4806505854188",
+    "name": "CHICKBOY SWEET CORN 25GX50",
+    "item_description": "CHICKBOY SWEET CORN 25GX50",
+    "price": 7.0,
+    "unit_price": 7.0
+  },
+  "4806505854225": {
+    "sku": "4806505854225",
+    "name": "CHICKBOY CHEESE 100GX40",
+    "item_description": "CHICKBOY CHEESE 100GX40",
+    "price": 20.15,
+    "unit_price": 20.15
+  },
+  "4809010449627": {
+    "sku": "4809010449627",
+    "name": "ILOCOS CHICHARON CORN GARLIC 350GX24",
+    "item_description": "ILOCOS CHICHARON CORN GARLIC 350GX24",
+    "price": 155.25,
+    "unit_price": 155.25
+  },
+  "4809010449696": {
+    "sku": "4809010449696",
+    "name": "ILOCOS CHICHARON CORN BBQ 100GX50",
+    "item_description": "ILOCOS CHICHARON CORN BBQ 100GX50",
+    "price": 51.75,
+    "unit_price": 51.75
+  },
+  "4809010449641": {
+    "sku": "4809010449641",
+    "name": "ILOCOS CHICHARON CORN BBQ 350GX24",
+    "item_description": "ILOCOS CHICHARON CORN BBQ 350GX24",
+    "price": 155.25,
+    "unit_price": 155.25
+  },
+  "4809010449658": {
+    "sku": "4809010449658",
+    "name": "ILOCOS CHICHARON CORN CHEESE 350GX24",
+    "item_description": "ILOCOS CHICHARON CORN CHEESE 350GX24",
+    "price": 155.25,
+    "unit_price": 155.25
+  },
+  "4809010449665": {
+    "sku": "4809010449665",
+    "name": "ILOCOS CHICHARON CORN GARLIC 100GX50",
+    "item_description": "ILOCOS CHICHARON CORN GARLIC 100GX50",
+    "price": 51.75,
+    "unit_price": 51.75
+  },
+  "4809010449672": {
+    "sku": "4809010449672",
+    "name": "ILOCOS CHICHARON CORN SPICY 100GX50",
+    "item_description": "ILOCOS CHICHARON CORN SPICY 100GX50",
+    "price": 51.75,
+    "unit_price": 51.75
+  },
+  "4809010449689": {
+    "sku": "4809010449689",
+    "name": "ILOCOS CHICHARON CORN CHEESE 100GX50",
+    "item_description": "ILOCOS CHICHARON CORN CHEESE 100GX50",
+    "price": 51.75,
+    "unit_price": 51.75
+  },
+  "4809010449634": {
+    "sku": "4809010449634",
+    "name": "ILOCOS CHICHARON CORN SPICY 350GX24",
+    "item_description": "ILOCOS CHICHARON CORN SPICY 350GX24",
+    "price": 155.25,
+    "unit_price": 155.25
+  },
+  "0710535410921": {
+    "sku": "0710535410921",
+    "name": "ALIBABA HAPPY BEAR PNUT FIL BIS56GX10X10",
+    "item_description": "ALIBABA HAPPY BEAR PNUT FIL BIS56GX10X10",
+    "price": 104.75,
+    "unit_price": 104.75
+  },
+  "0769503413792": {
+    "sku": "0769503413792",
+    "name": "ALIBABA CRIZPEA VEGETABLES 22GX20",
+    "item_description": "ALIBABA CRIZPEA VEGETABLES 22GX20",
+    "price": 5.9,
+    "unit_price": 5.9
+  },
+  "0710535411942": {
+    "sku": "0710535411942",
+    "name": "ALIBABA SWEETCORN 55GX10X10",
+    "item_description": "ALIBABA SWEETCORN 55GX10X10",
+    "price": 10.0,
+    "unit_price": 10.0
+  },
+  "0710535411966": {
+    "sku": "0710535411966",
+    "name": "ALIBABA GREEN PEASE 100GX20",
+    "item_description": "ALIBABA GREEN PEASE 100GX20",
+    "price": 22.0,
+    "unit_price": 22.0
+  },
+  "0710535411782": {
+    "sku": "0710535411782",
+    "name": "ALIBABA BBQ  55GX10X10",
+    "item_description": "ALIBABA BBQ  55GX10X10",
+    "price": 10.0,
+    "unit_price": 10.0
+  },
+  "710535411959": {
+    "sku": "710535411959",
+    "name": "ALIBABA CHRISTMAS PACK X12",
+    "item_description": "ALIBABA CHRISTMAS PACK X12",
+    "price": 107.05,
+    "unit_price": 107.05
+  },
+  "0710535410945": {
+    "sku": "0710535410945",
+    "name": "ALIBABA HPPY BEAR W/MLK FIL BIS56GX10X10",
+    "item_description": "ALIBABA HPPY BEAR W/MLK FIL BIS56GX10X10",
+    "price": 11.05,
+    "unit_price": 11.05
+  },
+  "710535410464": {
+    "sku": "710535410464",
+    "name": "ALIBABA GREEN PEAS 30GX100",
+    "item_description": "ALIBABA GREEN PEAS 30GX100",
+    "price": 5.8,
+    "unit_price": 5.8
+  },
+  "710535411911": {
+    "sku": "710535411911",
+    "name": "ALIBABA SWEETCORN BALLS 60GX15",
+    "item_description": "ALIBABA SWEETCORN BALLS 60GX15",
+    "price": 17.3,
+    "unit_price": 17.3
+  },
+  "0710535410846": {
+    "sku": "0710535410846",
+    "name": "ALADDINFUNTAS STICK PEANUT 56GX10X10",
+    "item_description": "ALADDINFUNTAS STICK PEANUT 56GX10X10",
+    "price": 107.05,
+    "unit_price": 107.05
+  },
+  "769503412252": {
+    "sku": "769503412252",
+    "name": "ALIBABA CHEEZEE RING 22GX20",
+    "item_description": "ALIBABA CHEEZEE RING 22GX20",
+    "price": 6.85,
+    "unit_price": 6.85
+  },
+  "769503413792": {
+    "sku": "769503413792",
+    "name": "ALIBABA CRIZPEA VEGETABLE 22GX20",
+    "item_description": "ALIBABA CRIZPEA VEGETABLE 22GX20",
+    "price": 6.85,
+    "unit_price": 6.85
+  },
+  "0710535410839": {
+    "sku": "0710535410839",
+    "name": "ALADDIN FUNTAS STICK CHEESE 56GX10X10",
+    "item_description": "ALADDIN FUNTAS STICK CHEESE 56GX10X10",
+    "price": 11.6,
+    "unit_price": 11.6
+  },
+  "0710535410822": {
+    "sku": "0710535410822",
+    "name": "ALADDIN FUNTAS STICK CHEESE56GX10X10",
+    "item_description": "ALADDIN FUNTAS STICK CHEESE56GX10X10",
+    "price": 94.4,
+    "unit_price": 94.4
+  },
+  "0710535411706": {
+    "sku": "0710535411706",
+    "name": "ALIBABA NACHO CHEESE  55GX10X10",
+    "item_description": "ALIBABA NACHO CHEESE  55GX10X10",
+    "price": 10.0,
+    "unit_price": 10.0
+  },
+  "0710535411713": {
+    "sku": "0710535411713",
+    "name": "ALIBABA HOT & SPICY  55GX10X10",
+    "item_description": "ALIBABA HOT & SPICY  55GX10X10",
+    "price": 10.0,
+    "unit_price": 10.0
+  },
+  "4809013041361": {
+    "sku": "4809013041361",
+    "name": "ALIBABA CRUNCHY CORN BBQ 30GX20`SX10",
+    "item_description": "ALIBABA CRUNCHY CORN BBQ 30GX20`SX10",
+    "price": 6.85,
+    "unit_price": 6.85
+  },
+  "4809013041514": {
+    "sku": "4809013041514",
+    "name": "ALIBABA BBQ 120GX15",
+    "item_description": "ALIBABA BBQ 120GX15",
+    "price": 24.1,
+    "unit_price": 24.1
+  },
+  "4809013041538": {
+    "sku": "4809013041538",
+    "name": "ALIBABA SWEETCORN 120GX15",
+    "item_description": "ALIBABA SWEETCORN 120GX15",
+    "price": 24.1,
+    "unit_price": 24.1
+  },
+  "4809013041705": {
+    "sku": "4809013041705",
+    "name": "ALIBABA CHEESE BALL 60GX15",
+    "item_description": "ALIBABA CHEESE BALL 60GX15",
+    "price": 17.3,
+    "unit_price": 17.3
+  },
+  "4809013041712": {
+    "sku": "4809013041712",
+    "name": "ALIBABA CHEESE BALL 22GX20`SX10",
+    "item_description": "ALIBABA CHEESE BALL 22GX20`SX10",
+    "price": 6.85,
+    "unit_price": 6.85
+  },
+  "4809013135794": {
+    "sku": "4809013135794",
+    "name": "BAWANG BA BAWANG 100GX20",
+    "item_description": "BAWANG BA BAWANG 100GX20",
+    "price": 22.0,
+    "unit_price": 22.0
+  },
+  "4809013041422": {
+    "sku": "4809013041422",
+    "name": "ALIBABA SNACK MIXED 100GX20",
+    "item_description": "ALIBABA SNACK MIXED 100GX20",
+    "price": 22.0,
+    "unit_price": 22.0
+  },
+  "9555805800702": {
+    "sku": "9555805800702",
+    "name": "KELLOGG'S FROOTLOOPS MASH-UP 160GX2X6",
+    "item_description": "KELLOGG'S FROOTLOOPS MASH-UP 160GX2X6",
+    "price": 218.0,
+    "unit_price": 218.0
+  },
+  "9555805800726": {
+    "sku": "9555805800726",
+    "name": "KELLOGG'S STRAWBERRY CF MASH-UP 180GX2X6(PROMO)",
+    "item_description": "KELLOGG'S STRAWBERRY CF MASH-UP 180GX2X6(PROMO)",
+    "price": 186.0,
+    "unit_price": 186.0
+  },
+  "8886467120862": {
+    "sku": "8886467120862",
+    "name": "PRINGLES SICHUAN STYLE KUNG PAN CHICKEN 147G",
+    "item_description": "PRINGLES SICHUAN STYLE KUNG PAN CHICKEN 147G",
+    "price": 85.0,
+    "unit_price": 85.0
+  },
+  "8886467120855": {
+    "sku": "8886467120855",
+    "name": "PRINGLES ITALIAN STYLE BLACK PEPPER&CHEESE 147G",
+    "item_description": "PRINGLES ITALIAN STYLE BLACK PEPPER&CHEESE 147G",
+    "price": 85.0,
+    "unit_price": 85.0
+  },
+  "8886467119774": {
+    "sku": "8886467119774",
+    "name": "PRINGLES LONDON FISH&CHIPS 147GX12(PROMO SKU)",
+    "item_description": "PRINGLES LONDON FISH&CHIPS 147GX12(PROMO SKU)",
+    "price": 85.0,
+    "unit_price": 85.0
+  },
+  "8886467112867": {
+    "sku": "8886467112867",
+    "name": "PRINGLES SNACK CHEESE 147GX4 W/SPRTS BOT",
+    "item_description": "PRINGLES SNACK CHEESE 147GX4 W/SPRTS BOT",
+    "price": 166.55,
+    "unit_price": 166.55
+  },
+  "8886467119767": {
+    "sku": "8886467119767",
+    "name": "PRINGLES NY CHEESEBURGER 147GX12(PROMO SKU'S)",
+    "item_description": "PRINGLES NY CHEESEBURGER 147GX12(PROMO SKU'S)",
+    "price": 85.0,
+    "unit_price": 85.0
+  },
+  "8886467114250": {
+    "sku": "8886467114250",
+    "name": "PRINGLES 147G W/FREEPRINGLES 42G(2+2)x4",
+    "item_description": "PRINGLES 147G W/FREEPRINGLES 42G(2+2)x4",
+    "price": 168.5,
+    "unit_price": 168.5
+  },
+  "8886467117411": {
+    "sku": "8886467117411",
+    "name": "PRINGLES SNACKS SAUCY BBQ 42GX12 (NEW)",
+    "item_description": "PRINGLES SNACKS SAUCY BBQ 42GX12 (NEW)",
+    "price": 44.6,
+    "unit_price": 44.6
+  },
+  "8886467118562": {
+    "sku": "8886467118562",
+    "name": "PRINGLES 107G 3+1",
+    "item_description": "PRINGLES 107G 3+1",
+    "price": 207.0,
+    "unit_price": 207.0
+  },
+  "8886467122125": {
+    "sku": "8886467122125",
+    "name": "BUY2 PRINGLES 147G FREE1 COOK 325ML",
+    "item_description": "BUY2 PRINGLES 147G FREE1 COOK 325ML",
+    "price": 170.0,
+    "unit_price": 170.0
+  },
+  "8886467124747": {
+    "sku": "8886467124747",
+    "name": "MERRY PRINGLES BUY3 SAVE P25.00",
+    "item_description": "MERRY PRINGLES BUY3 SAVE P25.00",
+    "price": 194.0,
+    "unit_price": 194.0
+  },
+  "8886467125799": {
+    "sku": "8886467125799",
+    "name": "PRINGLES 107G BUY3 SAVE P25 BBQ BDL",
+    "item_description": "PRINGLES 107G BUY3 SAVE P25 BBQ BDL",
+    "price": 250.0,
+    "unit_price": 250.0
+  },
+  "9900000092177": {
+    "sku": "9900000092177",
+    "name": "PRINGLES SOUR&CREAM 134G L-10",
+    "item_description": "PRINGLES SOUR&CREAM 134G L-10",
+    "price": 94.1,
+    "unit_price": 94.1
+  },
+  "9900000092160": {
+    "sku": "9900000092160",
+    "name": "PRINGLES ORIGINAL 134G L-10",
+    "item_description": "PRINGLES ORIGINAL 134G L-10",
+    "price": 94.1,
+    "unit_price": 94.1
+  },
+  "0037000332084": {
+    "sku": "0037000332084",
+    "name": "PRINGLES ORIGINAL  47GX12",
+    "item_description": "PRINGLES ORIGINAL  47GX12",
+    "price": 42.15,
+    "unit_price": 42.15
+  },
+  "8886467127472": {
+    "sku": "8886467127472",
+    "name": "PRINGLES SCO 102G BUY2 SAVE20X6",
+    "item_description": "PRINGLES SCO 102G BUY2 SAVE20X6",
+    "price": 150.55,
+    "unit_price": 150.55
+  },
+  "9900000092191": {
+    "sku": "9900000092191",
+    "name": "PRINGLES CHEESE 134G L-10",
+    "item_description": "PRINGLES CHEESE 134G L-10",
+    "price": 99.05,
+    "unit_price": 99.05
+  },
+  "8886467127465": {
+    "sku": "8886467127465",
+    "name": "PRINGLES ORIGINAL 102G BUY2SAVE20X6",
+    "item_description": "PRINGLES ORIGINAL 102G BUY2SAVE20X6",
+    "price": 150.55,
+    "unit_price": 150.55
+  },
+  "8886467125829": {
+    "sku": "8886467125829",
+    "name": "PRINGLES 107G BUY3 SAVE P25 CHEESE BDL",
+    "item_description": "PRINGLES 107G BUY3 SAVE P25 CHEESE BDL",
+    "price": 250.0,
+    "unit_price": 250.0
+  },
+  "8886467125805": {
+    "sku": "8886467125805",
+    "name": "PRINGLES 107G BUY3 SAVE P25 HOT&SPCY BDL",
+    "item_description": "PRINGLES 107G BUY3 SAVE P25 HOT&SPCY BDL",
+    "price": 250.0,
+    "unit_price": 250.0
+  },
+  "8886467112850": {
+    "sku": "8886467112850",
+    "name": "PRINGLES SNACK SCO 147GX4 W/SPRTS BOT.",
+    "item_description": "PRINGLES SNACK SCO 147GX4 W/SPRTS BOT.",
+    "price": 166.55,
+    "unit_price": 166.55
+  },
+  "8886467112843": {
+    "sku": "8886467112843",
+    "name": "PRINGLES SNACK OR. 147GX4 W/ SPRTS BOT.",
+    "item_description": "PRINGLES SNACK OR. 147GX4 W/ SPRTS BOT.",
+    "price": 166.55,
+    "unit_price": 166.55
+  },
+  "8886467125812": {
+    "sku": "8886467125812",
+    "name": "PRINGLES 107G BUY3 SAVE P25 PIZZA BDL",
+    "item_description": "PRINGLES 107G BUY3 SAVE P25 PIZZA BDL",
+    "price": 250.0,
+    "unit_price": 250.0
+  },
+  "8886467103605": {
+    "sku": "8886467103605",
+    "name": "PRINGLES POUCH SCO 13GX108",
+    "item_description": "PRINGLES POUCH SCO 13GX108",
+    "price": 9.9,
+    "unit_price": 9.9
+  },
+  "8886467100093": {
+    "sku": "8886467100093",
+    "name": "PRINGLES CHEESE 150G(134G)X12",
+    "item_description": "PRINGLES CHEESE 150G(134G)X12",
+    "price": 110.0,
+    "unit_price": 110.0
+  },
+  "8886467100086": {
+    "sku": "8886467100086",
+    "name": "PRINGLES SNACKS SOUR CREAM&ONION 134GX12 GAMING",
+    "item_description": "PRINGLES SNACKS SOUR CREAM&ONION 134GX12 GAMING",
+    "price": 105.05,
+    "unit_price": 105.05
+  },
+  "4902430162784": {
+    "sku": "4902430162784",
+    "name": "PRINGLES SNACK WILD SPICES 160GX12",
+    "item_description": "PRINGLES SNACK WILD SPICES 160GX12",
+    "price": 79.35,
+    "unit_price": 79.35
+  },
+  "4902430141208": {
+    "sku": "4902430141208",
+    "name": "PRINGLES CHEESY CHEESE 40GX24",
+    "item_description": "PRINGLES CHEESY CHEESE 40GX24",
+    "price": 24.45,
+    "unit_price": 24.45
+  },
+  "4902430119689": {
+    "sku": "4902430119689",
+    "name": "PRINGLES CHEESE 102GX12",
+    "item_description": "PRINGLES CHEESE 102GX12",
+    "price": 95.1,
+    "unit_price": 95.1
+  },
+  "4902430023948": {
+    "sku": "4902430023948",
+    "name": "PRINGLES BBQ 107GX12 GX",
+    "item_description": "PRINGLES BBQ 107GX12 GX",
+    "price": 95.1,
+    "unit_price": 95.1
+  },
+  "4902430007450": {
+    "sku": "4902430007450",
+    "name": "PRINGLES SCO 110GX12 GX",
+    "item_description": "PRINGLES SCO 110GX12 GX",
+    "price": 85.2,
+    "unit_price": 85.2
+  },
+  "4902430007443": {
+    "sku": "4902430007443",
+    "name": "PRINGLES ORIGINAL 102GX12 GX",
+    "item_description": "PRINGLES ORIGINAL 102GX12 GX",
+    "price": 85.2,
+    "unit_price": 85.2
+  },
+  "8886467103612": {
+    "sku": "8886467103612",
+    "name": "PRINGLES POUCH CHEESE 13GX108",
+    "item_description": "PRINGLES POUCH CHEESE 13GX108",
+    "price": 9.9,
+    "unit_price": 9.9
+  },
+  "8886467103636": {
+    "sku": "8886467103636",
+    "name": "PRINGLES POUCH ORIGINAL 40GX60",
+    "item_description": "PRINGLES POUCH ORIGINAL 40GX60",
+    "price": 25.25,
+    "unit_price": 25.25
+  },
+  "8886467112836": {
+    "sku": "8886467112836",
+    "name": "PRINGLES SNACK SCO 110GX4(2+1 )",
+    "item_description": "PRINGLES SNACK SCO 110GX4(2+1 )",
+    "price": 116.6,
+    "unit_price": 116.6
+  },
+  "8886467112829": {
+    "sku": "8886467112829",
+    "name": "PRINGLES SNACK ORIG.110GX4(2+1)C/CHEESE",
+    "item_description": "PRINGLES SNACK ORIG.110GX4(2+1)C/CHEESE",
+    "price": 136.8,
+    "unit_price": 136.8
+  },
+  "8886467112812": {
+    "sku": "8886467112812",
+    "name": "PRINGLES SNACKS ORIG 110GX4(2+1 PROMO)",
+    "item_description": "PRINGLES SNACKS ORIG 110GX4(2+1 PROMO)",
+    "price": 136.8,
+    "unit_price": 136.8
+  },
+  "8886467105814": {
+    "sku": "8886467105814",
+    "name": "PRINGLES SNACK CHEESE 42GX12",
+    "item_description": "PRINGLES SNACK CHEESE 42GX12",
+    "price": 45.15,
+    "unit_price": 45.15
+  },
+  "8886467105210": {
+    "sku": "8886467105210",
+    "name": "PRINGLES TORTILLA CORN SPICYGRNPR 110GX12",
+    "item_description": "PRINGLES TORTILLA CORN SPICYGRNPR 110GX12",
+    "price": 70.5,
+    "unit_price": 70.5
+  },
+  "8886467105203": {
+    "sku": "8886467105203",
+    "name": "PRINGLES TORTILLA CORN NACHO CHEESE 110GX12",
+    "item_description": "PRINGLES TORTILLA CORN NACHO CHEESE 110GX12",
+    "price": 70.5,
+    "unit_price": 70.5
+  },
+  "8886467105197": {
+    "sku": "8886467105197",
+    "name": "PRINGLES TORTILLA CORN SOURCREAM 110GX12",
+    "item_description": "PRINGLES TORTILLA CORN SOURCREAM 110GX12",
+    "price": 70.5,
+    "unit_price": 70.5
+  },
+  "8886467103650": {
+    "sku": "8886467103650",
+    "name": "PRINGLES POUCH CHEESE 40GX60",
+    "item_description": "PRINGLES POUCH CHEESE 40GX60",
+    "price": 24.5,
+    "unit_price": 24.5
+  },
+  "8886467103643": {
+    "sku": "8886467103643",
+    "name": "PRINGLES POUCH SCO 40GX60",
+    "item_description": "PRINGLES POUCH SCO 40GX60",
+    "price": 25.25,
+    "unit_price": 25.25
+  },
+  "4902430975087": {
+    "sku": "4902430975087",
+    "name": "PRINGLES BBQ 147GX12 GX",
+    "item_description": "PRINGLES BBQ 147GX12 GX",
+    "price": 110.0,
+    "unit_price": 110.0
+  },
+  "1429": {
+    "sku": "1429",
+    "name": "PRINGLES CHEESE 134G L-10",
+    "item_description": "PRINGLES CHEESE 134G L-10",
+    "price": 99.05,
+    "unit_price": 99.05
+  },
+  "8886467100246": {
+    "sku": "8886467100246",
+    "name": "PRINGLES S/CRM ONION SCO 47GX12",
+    "item_description": "PRINGLES S/CRM ONION SCO 47GX12",
+    "price": 42.15,
+    "unit_price": 42.15
+  },
+  "4800016635533": {
+    "sku": "4800016635533",
+    "name": "UCS PICA SWEET CHILI 170GX18",
+    "item_description": "UCS PICA SWEET CHILI 170GX18",
+    "price": 58.55,
+    "unit_price": 58.55
+  },
+  "4800016622571": {
+    "sku": "4800016622571",
+    "name": "UCS PIC-A ULTIMATE CHEDDAR SNACKMIX 180GX18",
+    "item_description": "UCS PIC-A ULTIMATE CHEDDAR SNACKMIX 180GX18",
+    "price": 58.55,
+    "unit_price": 58.55
+  },
+  "4800016622533": {
+    "sku": "4800016622533",
+    "name": "UCS VCUT SPICY BBQ  25GX80",
+    "item_description": "UCS VCUT SPICY BBQ  25GX80",
+    "price": 16.8,
+    "unit_price": 16.8
+  },
+  "4800016622526": {
+    "sku": "4800016622526",
+    "name": "UCS POTATO CHIPS BBQ 60GX50",
+    "item_description": "UCS POTATO CHIPS BBQ 60GX50",
+    "price": 36.9,
+    "unit_price": 36.9
+  },
+  "4800016604225": {
+    "sku": "4800016604225",
+    "name": "UCS NOVA HOMESTYLE BBQ 38GX80",
+    "item_description": "UCS NOVA HOMESTYLE BBQ 38GX80",
+    "price": 16.5,
+    "unit_price": 16.5
+  },
+  "4800016603297": {
+    "sku": "4800016603297",
+    "name": "UCS V-CUT ONION & GARLIC 60GX50",
+    "item_description": "UCS V-CUT ONION & GARLIC 60GX50",
+    "price": 36.95,
+    "unit_price": 36.95
+  },
+  "4800016603266": {
+    "sku": "4800016603266",
+    "name": "UCS V-CUT POTATO CHIPS CHEESE 60GX50",
+    "item_description": "UCS V-CUT POTATO CHIPS CHEESE 60GX50",
+    "price": 36.95,
+    "unit_price": 36.95
+  },
+  "4800016603259": {
+    "sku": "4800016603259",
+    "name": "UCS V-CUT POTATO CHIPSCHEESE 25GX80",
+    "item_description": "UCS V-CUT POTATO CHIPSCHEESE 25GX80",
+    "price": 16.8,
+    "unit_price": 16.8
+  },
+  "4800016663802": {
+    "sku": "4800016663802",
+    "name": "UCS NOVA COUNTRY CHEDDAR 38G X80",
+    "item_description": "UCS NOVA COUNTRY CHEDDAR 38G X80",
+    "price": 16.5,
+    "unit_price": 16.5
+  },
+  "4800016601590": {
+    "sku": "4800016601590",
+    "name": "UCS CHIPPY GARLIC&VIN 108GX50",
+    "item_description": "UCS CHIPPY GARLIC&VIN 108GX50",
+    "price": 25.9,
+    "unit_price": 25.9
+  },
+  "4800016678288": {
+    "sku": "4800016678288",
+    "name": "PIATTOS&NOVA TNDHAN PCK X9",
+    "item_description": "PIATTOS&NOVA TNDHAN PCK X9",
+    "price": 108.05,
+    "unit_price": 108.05
+  },
+  "4800016601583": {
+    "sku": "4800016601583",
+    "name": "UCS CHIPPY GARLIC&VIN 25GX100",
+    "item_description": "UCS CHIPPY GARLIC&VIN 25GX100",
+    "price": 7.65,
+    "unit_price": 7.65
+  },
+  "4800016115936": {
+    "sku": "4800016115936",
+    "name": "UCS KROPEK NI MJUAN SWTCHL HPON 22GX72",
+    "item_description": "UCS KROPEK NI MJUAN SWTCHL HPON 22GX72",
+    "price": 7.75,
+    "unit_price": 7.75
+  },
+  "4800016671807": {
+    "sku": "4800016671807",
+    "name": "UCS PIATTOS SOUR CREAM 40GX80",
+    "item_description": "UCS PIATTOS SOUR CREAM 40GX80",
+    "price": 16.3,
+    "unit_price": 16.3
+  },
+  "4800016622588": {
+    "sku": "4800016622588",
+    "name": "UCS PIC-A BBQ OVERLOAD SNCK MIX 180GX18",
+    "item_description": "UCS PIC-A BBQ OVERLOAD SNCK MIX 180GX18",
+    "price": 58.55,
+    "unit_price": 58.55
+  },
+  "4800016625534": {
+    "sku": "4800016625534",
+    "name": "UCS VCUT POTATO CHIPS SPICY BBQ 60GX50",
+    "item_description": "UCS VCUT POTATO CHIPS SPICY BBQ 60GX50",
+    "price": 36.95,
+    "unit_price": 36.95
+  },
+  "4800016635342": {
+    "sku": "4800016635342",
+    "name": "UCS POTATO CHIPS SOUR CRM&ONION 22GX80",
+    "item_description": "UCS POTATO CHIPS SOUR CRM&ONION 22GX80",
+    "price": 16.25,
+    "unit_price": 16.25
+  },
+  "4800016635809": {
+    "sku": "4800016635809",
+    "name": "UCS PIATTOS SOUR CREAM&ONION 170GX18",
+    "item_description": "UCS PIATTOS SOUR CREAM&ONION 170GX18",
+    "price": 66.0,
+    "unit_price": 66.0
+  },
+  "4800016604232": {
+    "sku": "4800016604232",
+    "name": "UCS J&J NOVA SNACKS BBQ 78GX50",
+    "item_description": "UCS J&J NOVA SNACKS BBQ 78GX50",
+    "price": 34.8,
+    "unit_price": 34.8
+  },
+  "4800016635250": {
+    "sku": "4800016635250",
+    "name": "UCS PIC-A BBQ OVERLOAD SNACK MIX 90GX50",
+    "item_description": "UCS PIC-A BBQ OVERLOAD SNACK MIX 90GX50",
+    "price": 35.95,
+    "unit_price": 35.95
+  },
+  "4800016635243": {
+    "sku": "4800016635243",
+    "name": "UCS PIC-A ULTIMATE CHEDDAR SNACK MIX 90GX50",
+    "item_description": "UCS PIC-A ULTIMATE CHEDDAR SNACK MIX 90GX50",
+    "price": 35.95,
+    "unit_price": 35.95
+  },
+  "4800016635076": {
+    "sku": "4800016635076",
+    "name": "UCS CHIPPY MILD&TASTY 50SX108G",
+    "item_description": "UCS CHIPPY MILD&TASTY 50SX108G",
+    "price": 25.9,
+    "unit_price": 25.9
+  },
+  "4800016635052": {
+    "sku": "4800016635052",
+    "name": "UCS CHIPPY MILD&TASTY 25GX100",
+    "item_description": "UCS CHIPPY MILD&TASTY 25GX100",
+    "price": 7.65,
+    "unit_price": 7.65
+  },
+  "4800016633799": {
+    "sku": "4800016633799",
+    "name": "UCS  PIATTOS ROADHOUSE BBQ 85GX50",
+    "item_description": "UCS  PIATTOS ROADHOUSE BBQ 85GX50",
+    "price": 33.9,
+    "unit_price": 33.9
+  },
+  "4800016633782": {
+    "sku": "4800016633782",
+    "name": "UCS PIATTOS ROADHOUSE BBQ  38G  X80",
+    "item_description": "UCS PIATTOS ROADHOUSE BBQ  38G  X80",
+    "price": 16.3,
+    "unit_price": 16.3
+  },
+  "4800016633621": {
+    "sku": "4800016633621",
+    "name": "UCS PIATTOS NACHO PIZZA 38G  X80",
+    "item_description": "UCS PIATTOS NACHO PIZZA 38G  X80",
+    "price": 16.3,
+    "unit_price": 16.3
+  },
+  "4800016633614": {
+    "sku": "4800016633614",
+    "name": "UCS PIATTOS NACHO PIZZA 83G  X50",
+    "item_description": "UCS PIATTOS NACHO PIZZA 83G  X50",
+    "price": 33.9,
+    "unit_price": 33.9
+  },
+  "4800016629693": {
+    "sku": "4800016629693",
+    "name": "UCS POTATO CHIPS BBQ 130GX18 P/PK",
+    "item_description": "UCS POTATO CHIPS BBQ 130GX18 P/PK",
+    "price": 78.7,
+    "unit_price": 78.7
+  },
+  "4800016629686": {
+    "sku": "4800016629686",
+    "name": "UCS POTATO CHIPS PLAIN 130GX18 P/PK",
+    "item_description": "UCS POTATO CHIPS PLAIN 130GX18 P/PK",
+    "price": 78.7,
+    "unit_price": 78.7
+  },
+  "4800016115783": {
+    "sku": "4800016115783",
+    "name": "UCS PIATTOS BEEF BULGOGI 85GX50",
+    "item_description": "UCS PIATTOS BEEF BULGOGI 85GX50",
+    "price": 34.85,
+    "unit_price": 34.85
+  },
+  "4800016115769": {
+    "sku": "4800016115769",
+    "name": "UCS PIATTOS BEEF BULGOGI 40GX80",
+    "item_description": "UCS PIATTOS BEEF BULGOGI 40GX80",
+    "price": 16.7,
+    "unit_price": 16.7
+  },
+  "4800016678172": {
+    "sku": "4800016678172",
+    "name": "BK2 NOVA TINDHAN PACKX10",
+    "item_description": "BK2 NOVA TINDHAN PACKX10",
+    "price": 90.05,
+    "unit_price": 90.05
+  },
+  "4800016680540": {
+    "sku": "4800016680540",
+    "name": "HONEY BUTTER POTATO CHIPS 22GX80",
+    "item_description": "HONEY BUTTER POTATO CHIPS 22GX80",
+    "price": 18.3,
+    "unit_price": 18.3
+  },
+  "4800016680205": {
+    "sku": "4800016680205",
+    "name": "UCS JNJ CALBEE POT CHIPS WASABI 80GX12",
+    "item_description": "UCS JNJ CALBEE POT CHIPS WASABI 80GX12",
+    "price": 117.05,
+    "unit_price": 117.05
+  },
+  "4800016680182": {
+    "sku": "4800016680182",
+    "name": "UCS JNJ CALBEE POT CHIPS CLSC SLTD 170GX12",
+    "item_description": "UCS JNJ CALBEE POT CHIPS CLSC SLTD 170GX12",
+    "price": 129.9,
+    "unit_price": 129.9
+  },
+  "4800016680175": {
+    "sku": "4800016680175",
+    "name": "UCS JNJ CALBEE POT CHIPS CLSC SLTD 28GX48",
+    "item_description": "UCS JNJ CALBEE POT CHIPS CLSC SLTD 28GX48",
+    "price": 22.95,
+    "unit_price": 22.95
+  },
+  "4800016680137": {
+    "sku": "4800016680137",
+    "name": "UCS CALBEE POT CHIPS CHDR&SRCRM 28GX48",
+    "item_description": "UCS CALBEE POT CHIPS CHDR&SRCRM 28GX48",
+    "price": 22.95,
+    "unit_price": 22.95
+  },
+  "4800016678356": {
+    "sku": "4800016678356",
+    "name": "BAG O' FUN ASSTD X10",
+    "item_description": "BAG O' FUN ASSTD X10",
+    "price": 96.95,
+    "unit_price": 96.95
+  },
+  "4800016678325": {
+    "sku": "4800016678325",
+    "name": "PIATTOS SNOW CHEESE 85GX50",
+    "item_description": "PIATTOS SNOW CHEESE 85GX50",
+    "price": 34.85,
+    "unit_price": 34.85
+  },
+  "4800016678318": {
+    "sku": "4800016678318",
+    "name": "PIATTOS SNOW CHEESE 40GX80",
+    "item_description": "PIATTOS SNOW CHEESE 40GX80",
+    "price": 16.45,
+    "unit_price": 16.45
+  },
+  "4800016678301": {
+    "sku": "4800016678301",
+    "name": "MANG JUAN HUWOWOW PRMO PACKX5",
+    "item_description": "MANG JUAN HUWOWOW PRMO PACKX5",
+    "price": 89.65,
+    "unit_price": 89.65
+  },
+  "4800016110511": {
+    "sku": "4800016110511",
+    "name": "UCS CHICHARON NI MANG JUAN PAONBONG 90GX18",
+    "item_description": "UCS CHICHARON NI MANG JUAN PAONBONG 90GX18",
+    "price": 23.45,
+    "unit_price": 23.45
+  },
+  "4800016106132": {
+    "sku": "4800016106132",
+    "name": "UCS V-CUT SPICY BBQ PARTY PACK 155GX18",
+    "item_description": "UCS V-CUT SPICY BBQ PARTY PACK 155GX18",
+    "price": 91.8,
+    "unit_price": 91.8
+  },
+  "4800016105746": {
+    "sku": "4800016105746",
+    "name": "UCS CHIZ CURLS CHEESE FLAVOR 18GX100",
+    "item_description": "UCS CHIZ CURLS CHEESE FLAVOR 18GX100",
+    "price": 7.65,
+    "unit_price": 7.65
+  },
+  "4800016678141": {
+    "sku": "4800016678141",
+    "name": "UCS NOVA COUNTRY CHEDDAR PB 20GX8X10",
+    "item_description": "UCS NOVA COUNTRY CHEDDAR PB 20GX8X10",
+    "price": 62.7,
+    "unit_price": 62.7
+  },
+  "4800016678134": {
+    "sku": "4800016678134",
+    "name": "BK2 B2 NOVA COUNTRY CHDR 78G+C2FRREX8",
+    "item_description": "BK2 B2 NOVA COUNTRY CHDR 78G+C2FRREX8",
+    "price": 81.15,
+    "unit_price": 81.15
+  },
+  "4800016110528": {
+    "sku": "4800016110528",
+    "name": "UCS J N J CHCHARON NI MJUAN S/SILI 18X90G",
+    "item_description": "UCS J N J CHCHARON NI MJUAN S/SILI 18X90G",
+    "price": 23.45,
+    "unit_price": 23.45
+  },
+  "4800016115752": {
+    "sku": "4800016115752",
+    "name": "UCS PIATTOS CHEDDAR & SOUR CREAM 170GX18",
+    "item_description": "UCS PIATTOS CHEDDAR & SOUR CREAM 170GX18",
+    "price": 67.9,
+    "unit_price": 67.9
+  },
+  "4800016115745": {
+    "sku": "4800016115745",
+    "name": "UCS PIATTOS CHEDDAR & SOUR CREAM 85GX50",
+    "item_description": "UCS PIATTOS CHEDDAR & SOUR CREAM 85GX50",
+    "price": 34.85,
+    "unit_price": 34.85
+  },
+  "4800016115738": {
+    "sku": "4800016115738",
+    "name": "UCS PIATTOS TRUFFLE CREAM 40GX80",
+    "item_description": "UCS PIATTOS TRUFFLE CREAM 40GX80",
+    "price": 16.7,
+    "unit_price": 16.7
+  },
+  "4800016115721": {
+    "sku": "4800016115721",
+    "name": "UCS PIATTOS TRUFFLE CREAM 85GX50",
+    "item_description": "UCS PIATTOS TRUFFLE CREAM 85GX50",
+    "price": 34.85,
+    "unit_price": 34.85
+  },
+  "4800016115714": {
+    "sku": "4800016115714",
+    "name": "UCS GRANNY GOOSE KRRRUNCH 60GX50",
+    "item_description": "UCS GRANNY GOOSE KRRRUNCH 60GX50",
+    "price": 34.4,
+    "unit_price": 34.4
+  },
+  "4800016115704": {
+    "sku": "4800016115704",
+    "name": "UCS GRANNY GOOSE KRRRRUNCH 24GX80",
+    "item_description": "UCS GRANNY GOOSE KRRRRUNCH 24GX80",
+    "price": 14.35,
+    "unit_price": 14.35
+  },
+  "4800016115431": {
+    "sku": "4800016115431",
+    "name": "UCS MANG JUAN KLASIK CHICHARON 26GX80",
+    "item_description": "UCS MANG JUAN KLASIK CHICHARON 26GX80",
+    "price": 7.6,
+    "unit_price": 7.6
+  },
+  "4800016115424": {
+    "sku": "4800016115424",
+    "name": "UCS MANG JUAN KLASIK CHICHARON 90GX18",
+    "item_description": "UCS MANG JUAN KLASIK CHICHARON 90GX18",
+    "price": 23.45,
+    "unit_price": 23.45
+  },
+  "4800016115110": {
+    "sku": "4800016115110",
+    "name": "UCS J N J CHK N SKN MANG JUAN SUKA 17GX100",
+    "item_description": "UCS J N J CHK N SKN MANG JUAN SUKA 17GX100",
+    "price": 7.6,
+    "unit_price": 7.6
+  },
+  "4800016115011": {
+    "sku": "4800016115011",
+    "name": "UCS CHICKEN SKIN NI MANG JUAN 17GX100",
+    "item_description": "UCS CHICKEN SKIN NI MANG JUAN 17GX100",
+    "price": 7.6,
+    "unit_price": 7.6
+  },
+  "4800016110597": {
+    "sku": "4800016110597",
+    "name": "UCS CHICHARON NI MANG JUAN SPCY 90GX18",
+    "item_description": "UCS CHICHARON NI MANG JUAN SPCY 90GX18",
+    "price": 15.15,
+    "unit_price": 15.15
+  },
+  "4800016110542": {
+    "sku": "4800016110542",
+    "name": "UCS CHICHARION NI MANG JUAN S/SIL 26GX80",
+    "item_description": "UCS CHICHARION NI MANG JUAN S/SIL 26GX80",
+    "price": 7.6,
+    "unit_price": 7.6
+  },
+  "4800016110535": {
+    "sku": "4800016110535",
+    "name": "UCS CHICHARON NI MANG JUAN PAOMBONG 26GX80",
+    "item_description": "UCS CHICHARON NI MANG JUAN PAOMBONG 26GX80",
+    "price": 7.6,
+    "unit_price": 7.6
+  },
+  "4800016105098": {
+    "sku": "4800016105098",
+    "name": "BK2 CHIZ CURLS CHEESE FLAVOR  55G X50",
+    "item_description": "BK2 CHIZ CURLS CHEESE FLAVOR  55G X50",
+    "price": 20.6,
+    "unit_price": 20.6
+  },
+  "4800016635724": {
+    "sku": "4800016635724",
+    "name": "UCS PIATTOS CHEESE PARTY PK 170GX18",
+    "item_description": "UCS PIATTOS CHEESE PARTY PK 170GX18",
+    "price": 66.0,
+    "unit_price": 66.0
+  },
+  "4800016678127": {
+    "sku": "4800016678127",
+    "name": "UCS CHIPPY CORN TUBES SWT BBQ 55GX48",
+    "item_description": "UCS CHIPPY CORN TUBES SWT BBQ 55GX48",
+    "price": 18.95,
+    "unit_price": 18.95
+  },
+  "4800016677281": {
+    "sku": "4800016677281",
+    "name": "UCS NOVA GREENS NACHO CHEESE 78GX50",
+    "item_description": "UCS NOVA GREENS NACHO CHEESE 78GX50",
+    "price": 37.0,
+    "unit_price": 37.0
+  },
+  "4800016677274": {
+    "sku": "4800016677274",
+    "name": "UCSNOVA GREENS SWEET CORN 78GX50",
+    "item_description": "UCSNOVA GREENS SWEET CORN 78GX50",
+    "price": 37.0,
+    "unit_price": 37.0
+  },
+  "4800016671500": {
+    "sku": "4800016671500",
+    "name": "UCS PIATTOS SOUR CREAM 83GX50",
+    "item_description": "UCS PIATTOS SOUR CREAM 83GX50",
+    "price": 33.9,
+    "unit_price": 33.9
+  },
+  "4800016666452": {
+    "sku": "4800016666452",
+    "name": "UCS MR.CHIPS MANAMIS MAIS 110GX48",
+    "item_description": "UCS MR.CHIPS MANAMIS MAIS 110GX48",
+    "price": 19.85,
+    "unit_price": 19.85
+  },
+  "4800016666445": {
+    "sku": "4800016666445",
+    "name": "UCS MR.CHIPS MANAMIS MAIS 45GX54",
+    "item_description": "UCS MR.CHIPS MANAMIS MAIS 45GX54",
+    "price": 8.35,
+    "unit_price": 8.35
+  },
+  "4800016666421": {
+    "sku": "4800016666421",
+    "name": "UCS PIATTOS SPICY CHEESE 83GX50",
+    "item_description": "UCS PIATTOS SPICY CHEESE 83GX50",
+    "price": 33.9,
+    "unit_price": 33.9
+  },
+  "4800016652134": {
+    "sku": "4800016652134",
+    "name": "UCS TOSTILLAS NACHO CHEESE 72G   X50",
+    "item_description": "UCS TOSTILLAS NACHO CHEESE 72G   X50",
+    "price": 36.05,
+    "unit_price": 36.05
+  },
+  "4800016666414": {
+    "sku": "4800016666414",
+    "name": "UCS PIATTOS SPICY CHEESE 38GX80",
+    "item_description": "UCS PIATTOS SPICY CHEESE 38GX80",
+    "price": 16.3,
+    "unit_price": 16.3
+  },
+  "4800016666407": {
+    "sku": "4800016666407",
+    "name": "UCS NOVA COUNTRY CHEDDAR 160GX18 P/PK",
+    "item_description": "UCS NOVA COUNTRY CHEDDAR 160GX18 P/PK",
+    "price": 68.25,
+    "unit_price": 68.25
+  },
+  "4800016666261": {
+    "sku": "4800016666261",
+    "name": "UCS NOVA CLASSIC CRUNCH 38GX80",
+    "item_description": "UCS NOVA CLASSIC CRUNCH 38GX80",
+    "price": 16.5,
+    "unit_price": 16.5
+  },
+  "4800016666247": {
+    "sku": "4800016666247",
+    "name": "UCS NOVA SWEET CHILI 38GX80",
+    "item_description": "UCS NOVA SWEET CHILI 38GX80",
+    "price": 16.5,
+    "unit_price": 16.5
+  },
+  "4800016665288": {
+    "sku": "4800016665288",
+    "name": "UCS PIATTOS ROAST BEEF 83GX50",
+    "item_description": "UCS PIATTOS ROAST BEEF 83GX50",
+    "price": 33.9,
+    "unit_price": 33.9
+  },
+  "4800016678271": {
+    "sku": "4800016678271",
+    "name": "VCUT SUMMER CRAVING BNDL X8",
+    "item_description": "VCUT SUMMER CRAVING BNDL X8",
+    "price": 86.0,
+    "unit_price": 86.0
+  },
+  "4800016678226": {
+    "sku": "4800016678226",
+    "name": "UCSPIATTOS CHEDDAR SOUR CREAM40GX80",
+    "item_description": "UCSPIATTOS CHEDDAR SOUR CREAM40GX80",
+    "price": 16.45,
+    "unit_price": 16.45
+  },
+  "4800016677298": {
+    "sku": "4800016677298",
+    "name": "UCS NOVA GREENS NACHO CHEESE 40GX80",
+    "item_description": "UCS NOVA GREENS NACHO CHEESE 40GX80",
+    "price": 17.5,
+    "unit_price": 17.5
+  },
+  "4800016678110": {
+    "sku": "4800016678110",
+    "name": "UCSCHIPPY CORN TUBES SWT BBQ 22GX54",
+    "item_description": "UCSCHIPPY CORN TUBES SWT BBQ 22GX54",
+    "price": 8.05,
+    "unit_price": 8.05
+  },
+  "4800016678073": {
+    "sku": "4800016678073",
+    "name": "UCS MANG JUAN ASSRTD (11+1)X6",
+    "item_description": "UCS MANG JUAN ASSRTD (11+1)X6",
+    "price": 77.5,
+    "unit_price": 77.5
+  },
+  "4800016678059": {
+    "sku": "4800016678059",
+    "name": "BK2 B2 NOVA CNTRY CHDR 78G&C2 335ML @85 X8",
+    "item_description": "BK2 B2 NOVA CNTRY CHDR 78G&C2 335ML @85 X8",
+    "price": 81.15,
+    "unit_price": 81.15
+  },
+  "4800016678042": {
+    "sku": "4800016678042",
+    "name": "BK2 B2 PIATTOS CHS 85G&C2 335ML@85X8",
+    "item_description": "BK2 B2 PIATTOS CHS 85G&C2 335ML@85X8",
+    "price": 81.3,
+    "unit_price": 81.3
+  },
+  "4800016677977": {
+    "sku": "4800016677977",
+    "name": "UCS PIATTOS CHEESE FUN SIZE 18GX8X10",
+    "item_description": "UCS PIATTOS CHEESE FUN SIZE 18GX8X10",
+    "price": 62.7,
+    "unit_price": 62.7
+  },
+  "4800016677809": {
+    "sku": "4800016677809",
+    "name": "UCS POTATO CHIPS BBQ 22GX80",
+    "item_description": "UCS POTATO CHIPS BBQ 22GX80",
+    "price": 16.25,
+    "unit_price": 16.25
+  },
+  "4800016677342": {
+    "sku": "4800016677342",
+    "name": "UCS KROPEK NI MANG JUAN 80GX18",
+    "item_description": "UCS KROPEK NI MANG JUAN 80GX18",
+    "price": 24.55,
+    "unit_price": 24.55
+  },
+  "4800016677335": {
+    "sku": "4800016677335",
+    "name": "UCS KROPEK NI MANG JUAN 22GX72",
+    "item_description": "UCS KROPEK NI MANG JUAN 22GX72",
+    "price": 7.75,
+    "unit_price": 7.75
+  },
+  "4800016677325": {
+    "sku": "4800016677325",
+    "name": "UCSPIATTOS FOUR CHEESE 85GX50",
+    "item_description": "UCSPIATTOS FOUR CHEESE 85GX50",
+    "price": 34.4,
+    "unit_price": 34.4
+  },
+  "4800016677304": {
+    "sku": "4800016677304",
+    "name": "UCS NOVA GREENS SWEET CORN 40GX80",
+    "item_description": "UCS NOVA GREENS SWEET CORN 40GX80",
+    "price": 17.5,
+    "unit_price": 17.5
+  },
+  "4800016065996": {
+    "sku": "4800016065996",
+    "name": "MAGIC CHIPS THIN & CRISPY BBQ 28GX80",
+    "item_description": "MAGIC CHIPS THIN & CRISPY BBQ 28GX80",
+    "price": 8.0,
+    "unit_price": 8.0
+  },
+  "4800016066009": {
+    "sku": "4800016066009",
+    "name": "MAGIC CHIPS THIN&CRSPY SC^O 28GX80",
+    "item_description": "MAGIC CHIPS THIN&CRSPY SC^O 28GX80",
+    "price": 8.0,
+    "unit_price": 8.0
+  },
+  "4800016665271": {
+    "sku": "4800016665271",
+    "name": "UCS PIATTOS ROAST BEEF 38GX80",
+    "item_description": "UCS PIATTOS ROAST BEEF 38GX80",
+    "price": 16.3,
+    "unit_price": 16.3
+  },
+  "4800016661006": {
+    "sku": "4800016661006",
+    "name": "UCS ROLLER COASTER CHEDDAR 24GX100",
+    "item_description": "UCS ROLLER COASTER CHEDDAR 24GX100",
+    "price": 7.65,
+    "unit_price": 7.65
+  },
+  "4800016652127": {
+    "sku": "4800016652127",
+    "name": "UCSTOSTILLAS NACHO CHEESE 32G X80",
+    "item_description": "UCSTOSTILLAS NACHO CHEESE 32G X80",
+    "price": 16.25,
+    "unit_price": 16.25
+  },
+  "4800219111872": {
+    "sku": "4800219111872",
+    "name": "UCS GRANNY GOOSE TORTILOS CHILI 100GX50",
+    "item_description": "UCS GRANNY GOOSE TORTILOS CHILI 100GX50",
+    "price": 26.55,
+    "unit_price": 26.55
+  },
+  "4800016652035": {
+    "sku": "4800016652035",
+    "name": "UCS MR.CHIPS NACHO CHEESE 24GX100",
+    "item_description": "UCS MR.CHIPS NACHO CHEESE 24GX100",
+    "price": 6.75,
+    "unit_price": 6.75
+  },
+  "4800016644801": {
+    "sku": "4800016644801",
+    "name": "UCS PIATTOS POTATO CHEESE 45GX80 (40G)",
+    "item_description": "UCS PIATTOS POTATO CHEESE 45GX80 (40G)",
+    "price": 16.3,
+    "unit_price": 16.3
+  },
+  "4800016644504": {
+    "sku": "4800016644504",
+    "name": "UCS PIATTOS POTATO CHEESE 85GX50",
+    "item_description": "UCS PIATTOS POTATO CHEESE 85GX50",
+    "price": 33.9,
+    "unit_price": 33.9
+  },
+  "4800219111339": {
+    "sku": "4800219111339",
+    "name": "GRANNY GOOSE TORTILOS BBQ  25GX100",
+    "item_description": "GRANNY GOOSE TORTILOS BBQ  25GX100",
+    "price": 7.9,
+    "unit_price": 7.9
+  },
+  "4800219111391": {
+    "sku": "4800219111391",
+    "name": "UCS GRANNY GOOSE TORTILOS  BBQ  160GX36",
+    "item_description": "UCS GRANNY GOOSE TORTILOS  BBQ  160GX36",
+    "price": 40.05,
+    "unit_price": 40.05
+  },
+  "4800219111438": {
+    "sku": "4800219111438",
+    "name": "UCS GRANNY GOOSE TORTILOS CHEESE 25GX100",
+    "item_description": "UCS GRANNY GOOSE TORTILOS CHEESE 25GX100",
+    "price": 7.9,
+    "unit_price": 7.9
+  },
+  "4800219111476": {
+    "sku": "4800219111476",
+    "name": "UCS GRANNY GOOSE TORTILOS CHEESE100GX50",
+    "item_description": "UCS GRANNY GOOSE TORTILOS CHEESE100GX50",
+    "price": 26.55,
+    "unit_price": 26.55
+  },
+  "4800219111490": {
+    "sku": "4800219111490",
+    "name": "UCS GRANNY GOOSE TORTILOS CHEESE   160GX36",
+    "item_description": "UCS GRANNY GOOSE TORTILOS CHEESE   160GX36",
+    "price": 40.05,
+    "unit_price": 40.05
+  },
+  "4800219111896": {
+    "sku": "4800219111896",
+    "name": "UCS GRANNY GOOSE TORTILOS CHILI  160GX36",
+    "item_description": "UCS GRANNY GOOSE TORTILOS CHILI  160GX36",
+    "price": 40.05,
+    "unit_price": 40.05
+  },
+  "4800016653094": {
+    "sku": "4800016653094",
+    "name": "UCS MR.CHIPS NACHO CHEESE 98G X50",
+    "item_description": "UCS MR.CHIPS NACHO CHEESE 98G X50",
+    "price": 23.9,
+    "unit_price": 23.9
+  },
+  "4800219111377": {
+    "sku": "4800219111377",
+    "name": "GRANNY GOOSE TORTILOS BBQ100GX50",
+    "item_description": "GRANNY GOOSE TORTILOS BBQ100GX50",
+    "price": 26.55,
+    "unit_price": 26.55
+  },
+  "4800016641008": {
+    "sku": "4800016641008",
+    "name": "BK2 CHIPPY CHILI & CHEESECHIPS 25GX100",
+    "item_description": "BK2 CHIPPY CHILI & CHEESECHIPS 25GX100",
+    "price": 7.65,
+    "unit_price": 7.65
+  },
+  "4800016635946": {
+    "sku": "4800016635946",
+    "name": "UCS ROLLER COASTER BBQ 24GX100",
+    "item_description": "UCS ROLLER COASTER BBQ 24GX100",
+    "price": 7.65,
+    "unit_price": 7.65
+  },
+  "4800016642029": {
+    "sku": "4800016642029",
+    "name": "UCS CHIPPY BBQ CHIPS 25GX100",
+    "item_description": "UCS CHIPPY BBQ CHIPS 25GX100",
+    "price": 7.65,
+    "unit_price": 7.65
+  },
+  "4800016663505": {
+    "sku": "4800016663505",
+    "name": "UCS NOVA COUNTRY CHEDDAR 78G  X50",
+    "item_description": "UCS NOVA COUNTRY CHEDDAR 78G  X50",
+    "price": 34.8,
+    "unit_price": 34.8
+  },
+  "4800016661099": {
+    "sku": "4800016661099",
+    "name": "UCS ROLLER COASTER CHEDDAR 85GX50",
+    "item_description": "UCS ROLLER COASTER CHEDDAR 85GX50",
+    "price": 25.95,
+    "unit_price": 25.95
+  },
+  "4800016643095": {
+    "sku": "4800016643095",
+    "name": "UCS CHIPPY BBQ CHIPS 108GX50",
+    "item_description": "UCS CHIPPY BBQ CHIPS 108GX50",
+    "price": 25.9,
+    "unit_price": 25.9
+  },
+  "4800016635953": {
+    "sku": "4800016635953",
+    "name": "BK2 ROLLER COASTER BBQ 85GX50",
+    "item_description": "BK2 ROLLER COASTER BBQ 85GX50",
+    "price": 25.95,
+    "unit_price": 25.95
+  },
+  "4800016641503": {
+    "sku": "4800016641503",
+    "name": "BK2 CHIPPY CHILI&CHEESE CHIPS 108GX50",
+    "item_description": "BK2 CHIPPY CHILI&CHEESE CHIPS 108GX50",
+    "price": 25.9,
+    "unit_price": 25.9
+  },
+  "4806038800683": {
+    "sku": "4806038800683",
+    "name": "W.L TOKYO SAN COATED PEANUT ROASTED GARLIC FLVR 600GX12",
+    "item_description": "W.L TOKYO SAN COATED PEANUT ROASTED GARLIC FLVR 600GX12",
+    "price": 137.85,
+    "unit_price": 137.85
+  },
+  "4806038802427": {
+    "sku": "4806038802427",
+    "name": "W.L MUCHER D'PATATA CHIPS RPLE BAKED PCHIPS 65GX30",
+    "item_description": "W.L MUCHER D'PATATA CHIPS RPLE BAKED PCHIPS 65GX30",
+    "price": 34.95,
+    "unit_price": 34.95
+  },
+  "4806038802410": {
+    "sku": "4806038802410",
+    "name": "W.L MUNCHER D'PATATA CHIPS RPLE BKD POTATO CHP 30GX10'SX8",
+    "item_description": "W.L MUNCHER D'PATATA CHIPS RPLE BKD POTATO CHP 30GX10'SX8",
+    "price": 16.65,
+    "unit_price": 16.65
+  },
+  "4806038802397": {
+    "sku": "4806038802397",
+    "name": "W.L TWIN LION CRISPY PEANUT FLVRD CORN SNACK 65GX30",
+    "item_description": "W.L TWIN LION CRISPY PEANUT FLVRD CORN SNACK 65GX30",
+    "price": 14.2,
+    "unit_price": 14.2
+  },
+  "4806038800201": {
+    "sku": "4806038800201",
+    "name": "W.L TOKYO SAN ROASTED GARLIC FLVR PICNIC PACK 250GX20",
+    "item_description": "W.L TOKYO SAN ROASTED GARLIC FLVR PICNIC PACK 250GX20",
+    "price": 67.95,
+    "unit_price": 67.95
+  },
+  "4806038802403": {
+    "sku": "4806038802403",
+    "name": "W.L TWIN LION CRISPY CHOCO FLVRD CORN SNACK 65GX30",
+    "item_description": "W.L TWIN LION CRISPY CHOCO FLVRD CORN SNACK 65GX30",
+    "price": 14.55,
+    "unit_price": 14.55
+  },
+  "4806038802373": {
+    "sku": "4806038802373",
+    "name": "W.L TWIN LION CRISPY PEANUT FLVRD CORN SNACK 30GX10'SX10",
+    "item_description": "W.L TWIN LION CRISPY PEANUT FLVRD CORN SNACK 30GX10'SX10",
+    "price": 5.6,
+    "unit_price": 5.6
+  },
+  "8850157408202": {
+    "sku": "8850157408202",
+    "name": "BENTO MXD SEAFOOD SNCK CLSC FLVR 20GX36",
+    "item_description": "BENTO MXD SEAFOOD SNCK CLSC FLVR 20GX36",
+    "price": 68.5,
+    "unit_price": 68.5
+  },
+  "8850157408264": {
+    "sku": "8850157408264",
+    "name": "BENTO MXD SEAFOOD SNCK SWT&SPCY 20GX36",
+    "item_description": "BENTO MXD SEAFOOD SNCK SWT&SPCY 20GX36",
+    "price": 68.5,
+    "unit_price": 68.5
+  },
+  "8850157408233": {
+    "sku": "8850157408233",
+    "name": "BENTO MXD SEAFOOD SNCK H&S FLVR 20GX36",
+    "item_description": "BENTO MXD SEAFOOD SNCK H&S FLVR 20GX36",
+    "price": 68.5,
+    "unit_price": 68.5
+  },
+  "4891208040150": {
+    "sku": "4891208040150",
+    "name": "OISHI KIREI YUMMY FLAKES 45GX50",
+    "item_description": "OISHI KIREI YUMMY FLAKES 45GX50",
+    "price": 17.0,
+    "unit_price": 17.0
+  },
+  "4891208040174": {
+    "sku": "4891208040174",
+    "name": "OISHI BOOGYMAN CRUNCH 24GX100",
+    "item_description": "OISHI BOOGYMAN CRUNCH 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4891208040181": {
+    "sku": "4891208040181",
+    "name": "RINBEE CHEESE STICKS 24GX100",
+    "item_description": "RINBEE CHEESE STICKS 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4900194158640": {
+    "sku": "4900194158640",
+    "name": "OISHI RIBBED CRACKLING CHICKEN FLAVOR 6GX20'SX15",
+    "item_description": "OISHI RIBBED CRACKLING CHICKEN FLAVOR 6GX20'SX15",
+    "price": 0.0,
+    "unit_price": 0.0
+  },
+  "4800194110969": {
+    "sku": "4800194110969",
+    "name": "OISHI PRAWN CRACKERS SPICY 5GX20SX15",
+    "item_description": "OISHI PRAWN CRACKERS SPICY 5GX20SX15",
+    "price": 21.05,
+    "unit_price": 21.05
+  },
+  "4891208040143": {
+    "sku": "4891208040143",
+    "name": "OISHI PRAWN CRACKERS REG.24GX100",
+    "item_description": "OISHI PRAWN CRACKERS REG.24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4891208040167": {
+    "sku": "4891208040167",
+    "name": "OISHI KIREI YUMMY FLAKES 20GX100",
+    "item_description": "OISHI KIREI YUMMY FLAKES 20GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "897399001028": {
+    "sku": "897399001028",
+    "name": "OISHI RIBBED CRCKLNGS SLT&VINGR 90GX30",
+    "item_description": "OISHI RIBBED CRCKLNGS SLT&VINGR 90GX30",
+    "price": 25.15,
+    "unit_price": 25.15
+  },
+  "4800194446664": {
+    "sku": "4800194446664",
+    "name": "OISHI PINATTSU PEANUT CRACKERS GARLIC&SALT 32GX100",
+    "item_description": "OISHI PINATTSU PEANUT CRACKERS GARLIC&SALT 32GX100",
+    "price": 0.0,
+    "unit_price": 0.0
+  },
+  "4800194211048": {
+    "sku": "4800194211048",
+    "name": "MARTYS BACONETTE STRIPS 90GX30",
+    "item_description": "MARTYS BACONETTE STRIPS 90GX30",
+    "price": 27.25,
+    "unit_price": 27.25
+  },
+  "4891208040136": {
+    "sku": "4891208040136",
+    "name": "OISHI PRAWN CRACKERS REG. 60GX50",
+    "item_description": "OISHI PRAWN CRACKERS REG. 60GX50",
+    "price": 17.0,
+    "unit_price": 17.0
+  },
+  "4800194110983": {
+    "sku": "4800194110983",
+    "name": "OISHI ONION RINGS 5GX20'SX15",
+    "item_description": "OISHI ONION RINGS 5GX20'SX15",
+    "price": 21.05,
+    "unit_price": 21.05
+  },
+  "4800194117432": {
+    "sku": "4800194117432",
+    "name": "OISHI RIDGES CHEESE 22GX50",
+    "item_description": "OISHI RIDGES CHEESE 22GX50",
+    "price": 14.0,
+    "unit_price": 14.0
+  },
+  "4800194117951": {
+    "sku": "4800194117951",
+    "name": "OISHI NATURAL POTATO CHIPS FRENCH ONION 22GX50",
+    "item_description": "OISHI NATURAL POTATO CHIPS FRENCH ONION 22GX50",
+    "price": 0.0,
+    "unit_price": 0.0
+  },
+  "4800194117972": {
+    "sku": "4800194117972",
+    "name": "OHEYA MULTI-GRAIN F/ONION 40GX50",
+    "item_description": "OHEYA MULTI-GRAIN F/ONION 40GX50",
+    "price": 9.5,
+    "unit_price": 9.5
+  },
+  "4800194117989": {
+    "sku": "4800194117989",
+    "name": "OHEYA MULTI-GRAIN BBQ 40GX50",
+    "item_description": "OHEYA MULTI-GRAIN BBQ 40GX50",
+    "price": 9.5,
+    "unit_price": 9.5
+  },
+  "4800194122160": {
+    "sku": "4800194122160",
+    "name": "OISHI SPICY SEAFOOD CURLS 6GX20'SX15",
+    "item_description": "OISHI SPICY SEAFOOD CURLS 6GX20'SX15",
+    "price": 19.75,
+    "unit_price": 19.75
+  },
+  "4800194136648": {
+    "sku": "4800194136648",
+    "name": "OISHI FISHDA  FISH KROPECK 22GX100",
+    "item_description": "OISHI FISHDA  FISH KROPECK 22GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194145046": {
+    "sku": "4800194145046",
+    "name": "OISHI BREAD PAN WHITE CHEDDAR CHEESE FLAVOR 42GX60",
+    "item_description": "OISHI BREAD PAN WHITE CHEDDAR CHEESE FLAVOR 42GX60",
+    "price": 12.35,
+    "unit_price": 12.35
+  },
+  "4800194149716": {
+    "sku": "4800194149716",
+    "name": "GOURMET PICKS WASABI&NORI (130G)120GX12",
+    "item_description": "GOURMET PICKS WASABI&NORI (130G)120GX12",
+    "price": 73.1,
+    "unit_price": 73.1
+  },
+  "4800194149723": {
+    "sku": "4800194149723",
+    "name": "GOURMET PICKS KIMCHI FLAVOR (130)120GX12",
+    "item_description": "GOURMET PICKS KIMCHI FLAVOR (130)120GX12",
+    "price": 73.1,
+    "unit_price": 73.1
+  },
+  "4800194151702": {
+    "sku": "4800194151702",
+    "name": "PODS PEA SNACK 60GX50",
+    "item_description": "PODS PEA SNACK 60GX50",
+    "price": 20.85,
+    "unit_price": 20.85
+  },
+  "4800194117425": {
+    "sku": "4800194117425",
+    "name": "OISHI RIDGES ONION&GRLC 22GX50",
+    "item_description": "OISHI RIDGES ONION&GRLC 22GX50",
+    "price": 14.0,
+    "unit_price": 14.0
+  },
+  "4800194117081": {
+    "sku": "4800194117081",
+    "name": "OISHI NATURAL POTATO CHIPS SWEET&SPICY 22GX50",
+    "item_description": "OISHI NATURAL POTATO CHIPS SWEET&SPICY 22GX50",
+    "price": 9.5,
+    "unit_price": 9.5
+  },
+  "4800194117067": {
+    "sku": "4800194117067",
+    "name": "OISHI NAT POT.CHIPS PLAIN SLTD 22GX50",
+    "item_description": "OISHI NAT POT.CHIPS PLAIN SLTD 22GX50",
+    "price": 14.0,
+    "unit_price": 14.0
+  },
+  "4800194113946": {
+    "sku": "4800194113946",
+    "name": "OISHI CHRISTMAS CUCKOO BAG X8",
+    "item_description": "OISHI CHRISTMAS CUCKOO BAG X8",
+    "price": 134.6,
+    "unit_price": 134.6
+  },
+  "4800194115421": {
+    "sku": "4800194115421",
+    "name": "OISHI RIDGES ONION&GRLC 60GX30",
+    "item_description": "OISHI RIDGES ONION&GRLC 60GX30",
+    "price": 34.5,
+    "unit_price": 34.5
+  },
+  "4800194115438": {
+    "sku": "4800194115438",
+    "name": "OISHI RIDGES CHSE 60GX30",
+    "item_description": "OISHI RIDGES CHSE 60GX30",
+    "price": 34.5,
+    "unit_price": 34.5
+  },
+  "4800194115452": {
+    "sku": "4800194115452",
+    "name": "OISHI RIDGES BBQ FLVR  60GX30",
+    "item_description": "OISHI RIDGES BBQ FLVR  60GX30",
+    "price": 34.5,
+    "unit_price": 34.5
+  },
+  "4800194116084": {
+    "sku": "4800194116084",
+    "name": "OISHI RIBBED CRCKLNG SALT&VIN 26GX100",
+    "item_description": "OISHI RIBBED CRCKLNG SALT&VIN 26GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194116169": {
+    "sku": "4800194116169",
+    "name": "OISHI SPICY SEAFOOD CURLS 24gX100",
+    "item_description": "OISHI SPICY SEAFOOD CURLS 24gX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194116237": {
+    "sku": "4800194116237",
+    "name": "POTATO FRIES PLAIN SLTD 21GX100",
+    "item_description": "POTATO FRIES PLAIN SLTD 21GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194116619": {
+    "sku": "4800194116619",
+    "name": "OISHI FISH CRACKER (25G) 24GX100",
+    "item_description": "OISHI FISH CRACKER (25G) 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194116664": {
+    "sku": "4800194116664",
+    "name": "OISHI PINATTSU 32G",
+    "item_description": "OISHI PINATTSU 32G",
+    "price": 9.6,
+    "unit_price": 9.6
+  },
+  "4800194116671": {
+    "sku": "4800194116671",
+    "name": "OISHI PINATTSU PEANUT CRACKERS SEAWEED 32GX100",
+    "item_description": "OISHI PINATTSU PEANUT CRACKERS SEAWEED 32GX100",
+    "price": 9.6,
+    "unit_price": 9.6
+  },
+  "4800194152327": {
+    "sku": "4800194152327",
+    "name": "PILLOWS UBE 38GX100",
+    "item_description": "PILLOWS UBE 38GX100",
+    "price": 9.55,
+    "unit_price": 9.55
+  },
+  "4800194152594": {
+    "sku": "4800194152594",
+    "name": "OISHI GRAB NUTS ALMONDS 30GX50",
+    "item_description": "OISHI GRAB NUTS ALMONDS 30GX50",
+    "price": 36.1,
+    "unit_price": 36.1
+  },
+  "4800194152600": {
+    "sku": "4800194152600",
+    "name": "OISHI GRAB NUTS CASHEW 30GX50",
+    "item_description": "OISHI GRAB NUTS CASHEW 30GX50",
+    "price": 36.1,
+    "unit_price": 36.1
+  },
+  "4800194177099": {
+    "sku": "4800194177099",
+    "name": "OISHI KERIE YUMMY FLAKES 60GX30",
+    "item_description": "OISHI KERIE YUMMY FLAKES 60GX30",
+    "price": 25.15,
+    "unit_price": 25.15
+  },
+  "4800194177108": {
+    "sku": "4800194177108",
+    "name": "OISHI RINBEE CHEESE STICKS 85GX30",
+    "item_description": "OISHI RINBEE CHEESE STICKS 85GX30",
+    "price": 25.15,
+    "unit_price": 25.15
+  },
+  "4800194177146": {
+    "sku": "4800194177146",
+    "name": "OISHI FISH CRACKER 90GX30",
+    "item_description": "OISHI FISH CRACKER 90GX30",
+    "price": 25.15,
+    "unit_price": 25.15
+  },
+  "4800194177597": {
+    "sku": "4800194177597",
+    "name": "OISHI SHRIPON SHRIMP KROPIK 65GX15",
+    "item_description": "OISHI SHRIPON SHRIMP KROPIK 65GX15",
+    "price": 23.55,
+    "unit_price": 23.55
+  },
+  "4800194177771": {
+    "sku": "4800194177771",
+    "name": "OISHI POTAO FRIES CHEESE FLVR 90GX30",
+    "item_description": "OISHI POTAO FRIES CHEESE FLVR 90GX30",
+    "price": 25.15,
+    "unit_price": 25.15
+  },
+  "4800194179904": {
+    "sku": "4800194179904",
+    "name": "MARTYS CRACKLISALT&VINEGAR 90GX30",
+    "item_description": "MARTYS CRACKLISALT&VINEGAR 90GX30",
+    "price": 21.9,
+    "unit_price": 21.9
+  },
+  "4800194179898": {
+    "sku": "4800194179898",
+    "name": "MARTYS CRACKLING SPCY FLAVOR 90GX30",
+    "item_description": "MARTYS CRACKLING SPCY FLAVOR 90GX30",
+    "price": 21.9,
+    "unit_price": 21.9
+  },
+  "4800194179881": {
+    "sku": "4800194179881",
+    "name": "MARTYS CRACKLIN PLAIN SALTED 90GX30",
+    "item_description": "MARTYS CRACKLIN PLAIN SALTED 90GX30",
+    "price": 21.9,
+    "unit_price": 21.9
+  },
+  "4800194177962": {
+    "sku": "4800194177962",
+    "name": "OISHI PRAWN CRAC SPICY 95GX30",
+    "item_description": "OISHI PRAWN CRAC SPICY 95GX30",
+    "price": 25.15,
+    "unit_price": 25.15
+  },
+  "4800194177860": {
+    "sku": "4800194177860",
+    "name": "OISHI CRISPY PATATA BAKED POTATO FLAVOR 85GX30",
+    "item_description": "OISHI CRISPY PATATA BAKED POTATO FLAVOR 85GX30",
+    "price": 25.15,
+    "unit_price": 25.15
+  },
+  "4800194177085": {
+    "sku": "4800194177085",
+    "name": "OISHI PRAWN CRAC REG CLSSC 90GX30",
+    "item_description": "OISHI PRAWN CRAC REG CLSSC 90GX30",
+    "price": 25.15,
+    "unit_price": 25.15
+  },
+  "4800194173681": {
+    "sku": "4800194173681",
+    "name": "OISHI BREAD PAN BUTTERED TOAST 42GX60",
+    "item_description": "OISHI BREAD PAN BUTTERED TOAST 42GX60",
+    "price": 12.35,
+    "unit_price": 12.35
+  },
+  "4800194173230": {
+    "sku": "4800194173230",
+    "name": "OISHI BREAD PAN TOASTED GARLIC 42GX60",
+    "item_description": "OISHI BREAD PAN TOASTED GARLIC 42GX60",
+    "price": 12.35,
+    "unit_price": 12.35
+  },
+  "4800194152617": {
+    "sku": "4800194152617",
+    "name": "OISHI GRAB NUTS MIX NUTS 30GX50",
+    "item_description": "OISHI GRAB NUTS MIX NUTS 30GX50",
+    "price": 21.65,
+    "unit_price": 21.65
+  },
+  "4800194152679": {
+    "sku": "4800194152679",
+    "name": "SPONGE CRUNCH (35G)30GX100",
+    "item_description": "SPONGE CRUNCH (35G)30GX100",
+    "price": 9.55,
+    "unit_price": 9.55
+  },
+  "4800194152839": {
+    "sku": "4800194152839",
+    "name": "MARTYS CRACKLINCHKN INASAL 22GX100",
+    "item_description": "MARTYS CRACKLINCHKN INASAL 22GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194152884": {
+    "sku": "4800194152884",
+    "name": "MARTYS CRACKLINPLN SALTED 24G(20G)X100",
+    "item_description": "MARTYS CRACKLINPLN SALTED 24G(20G)X100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194152891": {
+    "sku": "4800194152891",
+    "name": "MARTYS CRACKLING SPCY FLAVOR 24GX100",
+    "item_description": "MARTYS CRACKLING SPCY FLAVOR 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194152907": {
+    "sku": "4800194152907",
+    "name": "MARTYS CRCKLIN SALT&VIN. 20G 24GX100",
+    "item_description": "MARTYS CRCKLIN SALT&VIN. 20G 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194153225": {
+    "sku": "4800194153225",
+    "name": "OISHI BREAD PAN CHSE&ONION 24GX100",
+    "item_description": "OISHI BREAD PAN CHSE&ONION 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194153232": {
+    "sku": "4800194153232",
+    "name": "OISHI BREAD PAN TOASTED GARLIC 24GX100",
+    "item_description": "OISHI BREAD PAN TOASTED GARLIC 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194153683": {
+    "sku": "4800194153683",
+    "name": "BREAD PAN BUTTER 24GX100",
+    "item_description": "BREAD PAN BUTTER 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194173223": {
+    "sku": "4800194173223",
+    "name": "OISHI BREAD PAN CHEESE&ONION 42GX60",
+    "item_description": "OISHI BREAD PAN CHEESE&ONION 42GX60",
+    "price": 12.35,
+    "unit_price": 12.35
+  },
+  "4800194122610": {
+    "sku": "4800194122610",
+    "name": "OISHI FISH CRACKERS 6GX20'SX15",
+    "item_description": "OISHI FISH CRACKERS 6GX20'SX15",
+    "price": 21.05,
+    "unit_price": 21.05
+  },
+  "4800194101516": {
+    "sku": "4800194101516",
+    "name": "OISHI TOMATO KETCHUP FLAVOR 18GX100",
+    "item_description": "OISHI TOMATO KETCHUP FLAVOR 18GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194104029": {
+    "sku": "4800194104029",
+    "name": "POTATO FRIES KETCHUP 21GX100",
+    "item_description": "POTATO FRIES KETCHUP 21GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194101875": {
+    "sku": "4800194101875",
+    "name": "POTATO CRISPS BACON&CHEESE 18GX100",
+    "item_description": "POTATO CRISPS BACON&CHEESE 18GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194104869": {
+    "sku": "4800194104869",
+    "name": "OISHI CRISPY PATATA 24GX100",
+    "item_description": "OISHI CRISPY PATATA 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194101134": {
+    "sku": "4800194101134",
+    "name": "OISHI CRACLING  SAL &VEN  50G X50",
+    "item_description": "OISHI CRACLING  SAL &VEN  50G X50",
+    "price": 15.4,
+    "unit_price": 15.4
+  },
+  "4800194105965": {
+    "sku": "4800194105965",
+    "name": "OISHI PRAWN CRACKERS SPICY 60G  X50",
+    "item_description": "OISHI PRAWN CRACKERS SPICY 60G  X50",
+    "price": 17.0,
+    "unit_price": 17.0
+  },
+  "4800194104777": {
+    "sku": "4800194104777",
+    "name": "OISHI POTATO FRIES CHEESE FLAVOR 21GX100",
+    "item_description": "OISHI POTATO FRIES CHEESE FLAVOR 21GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194104692": {
+    "sku": "4800194104692",
+    "name": "OISHI POTATO FRIES BBQ FLAVOR 21GX100",
+    "item_description": "OISHI POTATO FRIES BBQ FLAVOR 21GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194104678": {
+    "sku": "4800194104678",
+    "name": "CORN OS NACHO CHEESE FLAVOR 30GX100",
+    "item_description": "CORN OS NACHO CHEESE FLAVOR 30GX100",
+    "price": 4.5,
+    "unit_price": 4.5
+  },
+  "4800194104128": {
+    "sku": "4800194104128",
+    "name": "OISHI CHEEZ ON CHIPS 22GX100",
+    "item_description": "OISHI CHEEZ ON CHIPS 22GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194101912": {
+    "sku": "4800194101912",
+    "name": "OISHI OHEYA CHEESE40GX50",
+    "item_description": "OISHI OHEYA CHEESE40GX50",
+    "price": 9.5,
+    "unit_price": 9.5
+  },
+  "4800194180184": {
+    "sku": "4800194180184",
+    "name": "OISHI FISHDA FISH KROPECK 80GX15",
+    "item_description": "OISHI FISHDA FISH KROPECK 80GX15",
+    "price": 23.55,
+    "unit_price": 23.55
+  },
+  "4800194101783": {
+    "sku": "4800194101783",
+    "name": "POTATO CRISPS CHEESE 18GX100",
+    "item_description": "POTATO CRISPS CHEESE 18GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194101509": {
+    "sku": "4800194101509",
+    "name": "POTATO CRISPS BEEFNCHILI 18GX100",
+    "item_description": "POTATO CRISPS BEEFNCHILI 18GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194104951": {
+    "sku": "4800194104951",
+    "name": "OISHI PRAWN CRACKERS SWEET&EXTRA HOT 24GX100",
+    "item_description": "OISHI PRAWN CRACKERS SWEET&EXTRA HOT 24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194104968": {
+    "sku": "4800194104968",
+    "name": "OISHI PRAWN SPICY  24GX100",
+    "item_description": "OISHI PRAWN SPICY  24GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194106153": {
+    "sku": "4800194106153",
+    "name": "OISHI POTATO CRISP GARLIC    50GX50",
+    "item_description": "OISHI POTATO CRISP GARLIC    50GX50",
+    "price": 17.95,
+    "unit_price": 17.95
+  },
+  "4800194101585": {
+    "sku": "4800194101585",
+    "name": "POTATO CRISPS CREAMY GARLIC 18GX100",
+    "item_description": "POTATO CRISPS CREAMY GARLIC 18GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800194110044": {
+    "sku": "4800194110044",
+    "name": "OISHI PRAWN CRACKERS REGULAR 7GX20'SX15",
+    "item_description": "OISHI PRAWN CRACKERS REGULAR 7GX20'SX15",
+    "price": 21.05,
+    "unit_price": 21.05
+  },
+  "4800194110068": {
+    "sku": "4800194110068",
+    "name": "RINBEE CHEESE STICKS 6GX15/20",
+    "item_description": "RINBEE CHEESE STICKS 6GX15/20",
+    "price": 21.05,
+    "unit_price": 21.05
+  },
+  "4800194106030": {
+    "sku": "4800194106030",
+    "name": "OISHI POTATO FRIES KETCHUP  50G  X50",
+    "item_description": "OISHI POTATO FRIES KETCHUP  50G  X50",
+    "price": 15.4,
+    "unit_price": 15.4
+  },
+  "4800194106108": {
+    "sku": "4800194106108",
+    "name": "OISHI POTATO CRISP TOM KET 50GX50",
+    "item_description": "OISHI POTATO CRISP TOM KET 50GX50",
+    "price": 17.95,
+    "unit_price": 17.95
+  },
+  "4800194106771": {
+    "sku": "4800194106771",
+    "name": "OISHI POTATO FRIES CHEESE 50GX50",
+    "item_description": "OISHI POTATO FRIES CHEESE 50GX50",
+    "price": 15.4,
+    "unit_price": 15.4
+  },
+  "4800194106016": {
+    "sku": "4800194106016",
+    "name": "OISHI POTATO FRIES PLN SLTD 50GX50",
+    "item_description": "OISHI POTATO FRIES PLN SLTD 50GX50",
+    "price": 15.4,
+    "unit_price": 15.4
+  },
+  "4800194110099": {
+    "sku": "4800194110099",
+    "name": "OISHI RIBBED CRCKLNG SLT&VNGR 5GX20SX15",
+    "item_description": "OISHI RIBBED CRCKLNG SLT&VNGR 5GX20SX15",
+    "price": 21.05,
+    "unit_price": 21.05
+  },
+  "4800194110280": {
+    "sku": "4800194110280",
+    "name": "BOOGYMAN CRUNCH 5GX20SX15",
+    "item_description": "BOOGYMAN CRUNCH 5GX20SX15",
+    "price": 21.05,
+    "unit_price": 21.05
+  },
+  "4800194105958": {
+    "sku": "4800194105958",
+    "name": "OISHI PRAWN CRACKERS SWEET&EXTRA HOT 60GX50",
+    "item_description": "OISHI PRAWN CRACKERS SWEET&EXTRA HOT 60GX50",
+    "price": 17.0,
+    "unit_price": 17.0
+  },
+  "4800194110860": {
+    "sku": "4800194110860",
+    "name": "OISHI CRISPY PATATA BAKED POTATO FLAVOR 6GX20'SX15",
+    "item_description": "OISHI CRISPY PATATA BAKED POTATO FLAVOR 6GX20'SX15",
+    "price": 21.05,
+    "unit_price": 21.05
+  },
+  "4800194104982": {
+    "sku": "4800194104982",
+    "name": "OISHI ONION RINGS 16GX100",
+    "item_description": "OISHI ONION RINGS 16GX100",
+    "price": 7.1,
+    "unit_price": 7.1
+  },
+  "4800092555099": {
+    "sku": "4800092555099",
+    "name": "TOSTAS BBQ & CHEESE 26GX50X4",
+    "item_description": "TOSTAS BBQ & CHEESE 26GX50X4",
+    "price": 291.9,
+    "unit_price": 291.9
+  },
+  "4800092118388": {
+    "sku": "4800092118388",
+    "name": "REBISCO SUPERTHIN BAKED CHIPS CHEESY 48X28G",
+    "item_description": "REBISCO SUPERTHIN BAKED CHIPS CHEESY 48X28G",
+    "price": 7.95,
+    "unit_price": 7.95
+  },
+  "4803925480027": {
+    "sku": "4803925480027",
+    "name": "CHEETOS CHEESE 24GX72",
+    "item_description": "CHEETOS CHEESE 24GX72",
+    "price": 5.85,
+    "unit_price": 5.85
+  },
+  "4803925480034": {
+    "sku": "4803925480034",
+    "name": "CHEETOS CHEDDAR JALAPENO 24GX72",
+    "item_description": "CHEETOS CHEDDAR JALAPENO 24GX72",
+    "price": 5.85,
+    "unit_price": 5.85
+  },
+  "4803925480089": {
+    "sku": "4803925480089",
+    "name": "CHEETOS CRUNCHY EXTRA BBQ 24GX72",
+    "item_description": "CHEETOS CRUNCHY EXTRA BBQ 24GX72",
+    "price": 5.85,
+    "unit_price": 5.85
+  },
+  "4803925480010": {
+    "sku": "4803925480010",
+    "name": "CHEETOS CHEDDAR JALAPENO 66GX24",
+    "item_description": "CHEETOS CHEDDAR JALAPENO 66GX24",
+    "price": 21.9,
+    "unit_price": 21.9
+  },
+  "4803925480188": {
+    "sku": "4803925480188",
+    "name": "CHEETOS PUFFS 16GX72",
+    "item_description": "CHEETOS PUFFS 16GX72",
+    "price": 5.85,
+    "unit_price": 5.85
+  },
+  "4803925480195": {
+    "sku": "4803925480195",
+    "name": "CHEETOS PUFFS 55GX24",
+    "item_description": "CHEETOS PUFFS 55GX24",
+    "price": 21.9,
+    "unit_price": 21.9
+  },
+  "4803925480133": {
+    "sku": "4803925480133",
+    "name": "CHEETOS CRUNCHY EXTRA BBQ 140GX16",
+    "item_description": "CHEETOS CRUNCHY EXTRA BBQ 140GX16",
+    "price": 39.4,
+    "unit_price": 39.4
+  },
+  "4803925480126": {
+    "sku": "4803925480126",
+    "name": "CHEETOS CRUNCHY JALAPENO 140GX16",
+    "item_description": "CHEETOS CRUNCHY JALAPENO 140GX16",
+    "price": 39.4,
+    "unit_price": 39.4
+  },
+  "4809014226927": {
+    "sku": "4809014226927",
+    "name": "HERZNACKERS CORNY CORN 250G",
+    "item_description": "HERZNACKERS CORNY CORN 250G",
+    "price": 92.4,
+    "unit_price": 92.4
+  },
+  "074923405211": {
+    "sku": "074923405211",
+    "name": "PIKNIK S/TRING 50% LESS SALT 4 0ZX24",
+    "item_description": "PIKNIK S/TRING 50% LESS SALT 4 0ZX24",
+    "price": 102.85,
+    "unit_price": 102.85
+  },
+  "7492341303": {
+    "sku": "7492341303",
+    "name": "PIKNIK CHEDDAR CHEESE 1.5OZ.X48",
+    "item_description": "PIKNIK CHEDDAR CHEESE 1.5OZ.X48",
+    "price": 47.3,
+    "unit_price": 47.3
+  },
+  "074923405068": {
+    "sku": "074923405068",
+    "name": "PIKNIK S/TRING LESS SALT  50G1.75 0ZX48",
+    "item_description": "PIKNIK S/TRING LESS SALT  50G1.75 0ZX48",
+    "price": 47.3,
+    "unit_price": 47.3
+  },
+  "4809014127743": {
+    "sku": "4809014127743",
+    "name": "KENZO ADIZON CHEEZY BALLS 18GX50",
+    "item_description": "KENZO ADIZON CHEEZY BALLS 18GX50",
+    "price": 5.35,
+    "unit_price": 5.35
+  },
+  "4809014127736": {
+    "sku": "4809014127736",
+    "name": "KENZO ADIZON SWEET CORN 18GX50",
+    "item_description": "KENZO ADIZON SWEET CORN 18GX50",
+    "price": 5.35,
+    "unit_price": 5.35
+  },
+  "4800449556382": {
+    "sku": "4800449556382",
+    "name": "LA-LA PRAWN CRACKER HOT&SPICY 60GX48",
+    "item_description": "LA-LA PRAWN CRACKER HOT&SPICY 60GX48",
+    "price": 17.0,
+    "unit_price": 17.0
+  },
+  "4800449556443": {
+    "sku": "4800449556443",
+    "name": "LA-LA FISH CRACKER SWEET CHILI 100GX24",
+    "item_description": "LA-LA FISH CRACKER SWEET CHILI 100GX24",
+    "price": 33.8,
+    "unit_price": 33.8
+  },
+  "4800449556856": {
+    "sku": "4800449556856",
+    "name": "LALA TEMPURA SHRIMP 100GX24",
+    "item_description": "LALA TEMPURA SHRIMP 100GX24",
+    "price": 33.8,
+    "unit_price": 33.8
+  },
+  "4800449556252": {
+    "sku": "4800449556252",
+    "name": "LA-LA FISH CRACKER CLASSIC 30GX5'SX10",
+    "item_description": "LA-LA FISH CRACKER CLASSIC 30GX5'SX10",
+    "price": 8.75,
+    "unit_price": 8.75
+  },
+  "4800450112126": {
+    "sku": "4800450112126",
+    "name": "DIPSEA FISH CRACKER 8GX20SX10",
+    "item_description": "DIPSEA FISH CRACKER 8GX20SX10",
+    "price": 17.9,
+    "unit_price": 17.9
+  },
+  "4800449555514": {
+    "sku": "4800449555514",
+    "name": "LA-LA FISH CRACKERS CLASSIC 100GX24",
+    "item_description": "LA-LA FISH CRACKERS CLASSIC 100GX24",
+    "price": 33.8,
+    "unit_price": 33.8
+  },
+  "4800449555521": {
+    "sku": "4800449555521",
+    "name": "LA-LA FISH CRACKER CLASSIC 50GX48",
+    "item_description": "LA-LA FISH CRACKER CLASSIC 50GX48",
+    "price": 19.25,
+    "unit_price": 19.25
+  },
+  "4800449555941": {
+    "sku": "4800449555941",
+    "name": "LA-LA PRAWN CRACKER HOT&SPICY 30GX50",
+    "item_description": "LA-LA PRAWN CRACKER HOT&SPICY 30GX50",
+    "price": 8.75,
+    "unit_price": 8.75
+  },
+  "4800449556511": {
+    "sku": "4800449556511",
+    "name": "LA-LA FISH CRACKER SWEET CHILI 50GX48",
+    "item_description": "LA-LA FISH CRACKER SWEET CHILI 50GX48",
+    "price": 19.25,
+    "unit_price": 19.25
+  },
+  "4800449557358": {
+    "sku": "4800449557358",
+    "name": "LALA CHICKY INASAL 85GX24",
+    "item_description": "LALA CHICKY INASAL 85GX24",
+    "price": 33.8,
+    "unit_price": 33.8
+  },
+  "4800449556597": {
+    "sku": "4800449556597",
+    "name": "LALA FISH CRACKER CLASSIC 8GX20SX10",
+    "item_description": "LALA FISH CRACKER CLASSIC 8GX20SX10",
+    "price": 18.9,
+    "unit_price": 18.9
+  },
+  "4800449556504": {
+    "sku": "4800449556504",
+    "name": "LA-LA FISH CRACKER SALT&VINEGAR 50GX48",
+    "item_description": "LA-LA FISH CRACKER SALT&VINEGAR 50GX48",
+    "price": 19.25,
+    "unit_price": 19.25
+  },
+  "4800450111686": {
+    "sku": "4800450111686",
+    "name": "CHABI BBQ HOT&SPICY 100GX24",
+    "item_description": "CHABI BBQ HOT&SPICY 100GX24",
+    "price": 32.85,
+    "unit_price": 32.85
+  },
+  "4800450111600": {
+    "sku": "4800450111600",
+    "name": "CHARONI PORK CRACKER 50GX48",
+    "item_description": "CHARONI PORK CRACKER 50GX48",
+    "price": 16.6,
+    "unit_price": 16.6
+  },
+  "4800450111317": {
+    "sku": "4800450111317",
+    "name": "CHARONI PORK CRACKER SNACK 100GX24",
+    "item_description": "CHARONI PORK CRACKER SNACK 100GX24",
+    "price": 29.15,
+    "unit_price": 29.15
+  },
+  "4800449556450": {
+    "sku": "4800449556450",
+    "name": "LA-LA FISH CRACKER SALT&VINEGAR 100GX24",
+    "item_description": "LA-LA FISH CRACKER SALT&VINEGAR 100GX24",
+    "price": 33.8,
+    "unit_price": 33.8
+  },
+  "4800449556948": {
+    "sku": "4800449556948",
+    "name": "LALA TAKOYAKI FRIED OCTOPOS 85GX24",
+    "item_description": "LALA TAKOYAKI FRIED OCTOPOS 85GX24",
+    "price": 38.0,
+    "unit_price": 38.0
+  },
+  "4800449557020": {
+    "sku": "4800449557020",
+    "name": "LALA TEMPURA SHRIMP 50GX48",
+    "item_description": "LALA TEMPURA SHRIMP 50GX48",
+    "price": 19.25,
+    "unit_price": 19.25
+  },
+  "4800449557051": {
+    "sku": "4800449557051",
+    "name": "LALA TEMPURA SHRIMP 20GX50",
+    "item_description": "LALA TEMPURA SHRIMP 20GX50",
+    "price": 6.65,
+    "unit_price": 6.65
+  },
+  "4800449557075": {
+    "sku": "4800449557075",
+    "name": "LALA TEMPURA SHRIMP 8GX20SX10",
+    "item_description": "LALA TEMPURA SHRIMP 8GX20SX10",
+    "price": 18.9,
+    "unit_price": 18.9
+  },
+  "4800449557204": {
+    "sku": "4800449557204",
+    "name": "LALA FISH CRACKER-CLASSIC 20GX50",
+    "item_description": "LALA FISH CRACKER-CLASSIC 20GX50",
+    "price": 7.75,
+    "unit_price": 7.75
+  },
+  "4800449557389": {
+    "sku": "4800449557389",
+    "name": "LALA SQUIDEE 100GX24",
+    "item_description": "LALA SQUIDEE 100GX24",
+    "price": 33.8,
+    "unit_price": 33.8
+  },
+  "4800449557396": {
+    "sku": "4800449557396",
+    "name": "LALA BAKED CHEESE PUFF 60GX48",
+    "item_description": "LALA BAKED CHEESE PUFF 60GX48",
+    "price": 19.05,
+    "unit_price": 19.05
+  },
+  "4806503660538": {
+    "sku": "4806503660538",
+    "name": "TITAY'S BANANA CHIPS (NEW)",
+    "item_description": "TITAY'S BANANA CHIPS (NEW)",
+    "price": 87.75,
+    "unit_price": 87.75
+  },
+  "4809016445005": {
+    "sku": "4809016445005",
+    "name": "MARBY KRISPY KORN FLAVORED SNACK 50G",
+    "item_description": "MARBY KRISPY KORN FLAVORED SNACK 50G",
+    "price": 20.9,
+    "unit_price": 20.9
+  },
+  "4809016445012": {
+    "sku": "4809016445012",
+    "name": "MARBY CRUNCHY BUNCH SOURCREAM 50G",
+    "item_description": "MARBY CRUNCHY BUNCH SOURCREAM 50G",
+    "price": 17.05,
+    "unit_price": 17.05
+  },
+  "4809016445074": {
+    "sku": "4809016445074",
+    "name": "MARBY SPICY SEAFOOD FLAVORED SNACK 50G",
+    "item_description": "MARBY SPICY SEAFOOD FLAVORED SNACK 50G",
+    "price": 17.05,
+    "unit_price": 17.05
+  },
+  "4809016445067": {
+    "sku": "4809016445067",
+    "name": "MARBY Q SMOKY BBQ 50G",
+    "item_description": "MARBY Q SMOKY BBQ 50G",
+    "price": 17.05,
+    "unit_price": 17.05
+  },
+  "4809016445050": {
+    "sku": "4809016445050",
+    "name": "MARBY Q SWEET&SPICY BBQ 50G",
+    "item_description": "MARBY Q SWEET&SPICY BBQ 50G",
+    "price": 17.05,
+    "unit_price": 17.05
+  },
+  "4809016445029": {
+    "sku": "4809016445029",
+    "name": "MARBY SAY CHEESE FLAVORED SNACK 50G",
+    "item_description": "MARBY SAY CHEESE FLAVORED SNACK 50G",
+    "price": 20.9,
+    "unit_price": 20.9
+  },
+  "4809016445043": {
+    "sku": "4809016445043",
+    "name": "MARBY SAY CHEESE CHEESE 50G",
+    "item_description": "MARBY SAY CHEESE CHEESE 50G",
+    "price": 20.9,
+    "unit_price": 20.9
+  },
+  "4809016445036": {
+    "sku": "4809016445036",
+    "name": "MARBY SAY CHEESE NACHO CHEESE 50G",
+    "item_description": "MARBY SAY CHEESE NACHO CHEESE 50G",
+    "price": 17.05,
+    "unit_price": 17.05
+  },
+  "4800092772795": {
+    "sku": "4800092772795",
+    "name": "POP-O POPCORN TREATS CREAMY CHEESE X50",
+    "item_description": "POP-O POPCORN TREATS CREAMY CHEESE X50",
+    "price": 28.1,
+    "unit_price": 28.1
+  }
+}
