@@ -341,7 +341,7 @@ bool BarcodeScanner::finish(char* out, size_t outSize) {
   badFrames_ = 0;
   // Slow scanning down: accept at most one barcode every SCAN_GAP_MS.
   // Codes that arrive sooner (scanner still aimed at the item) are dropped.
-  static const uint32_t SCAN_GAP_MS = 500;
+  static const uint32_t SCAN_GAP_MS = 3000;
   if (lastScanMs_ && millis() - lastScanMs_ < SCAN_GAP_MS) {
     Serial.printf("[SCAN] ignored %s (less than %lu ms since last scan)\n", p,
                   (unsigned long)SCAN_GAP_MS);
