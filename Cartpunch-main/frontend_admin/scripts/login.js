@@ -120,9 +120,14 @@ auth.onAuthStateChanged(async user => {
 
 document.getElementById('login-form').addEventListener('submit', (e) => {
     e.preventDefault();
-    const email = document.getElementById('email').value.trim();
+    let email = document.getElementById('email').value.trim();
     const password = document.getElementById('password').value;
     const btn = document.getElementById('login-btn');
+
+    // If user enters a raw username (e.g., 'admin'), convert it to a valid Firebase email
+    if (!email.includes('@')) {
+        email = email + '@cartpunch.com';
+    }
 
     btn.innerHTML = '<i data-lucide="loader-2" class="w-5 h-5 animate-spin"></i><span>Signing in...</span>';
     lucide.createIcons();
