@@ -130,10 +130,10 @@
                             <div>
                                 <p class="text-sm font-bold text-slate-800">Wi-Fi Connection</p>
                                 <div class="flex items-center space-x-1.5 mt-1">
-                                    <div class="w-2 h-2 rounded-full bg-emerald-500"></div>
-                                    <p class="text-xs font-semibold text-emerald-600">Connected</p>
+                                    <div id="dash-wifi-dot" class="w-2 h-2 rounded-full bg-slate-300"></div>
+                                    <p id="dash-wifi-text" class="text-xs font-semibold text-slate-500">Waiting for carts</p>
                                 </div>
-                                <p class="text-[10px] text-slate-400 mt-0.5">Ping: 24ms (Stable)</p>
+                                <p id="dash-wifi-sub" class="text-[10px] text-slate-400 mt-0.5">No cart has reported yet</p>
                             </div>
                         </div>
 
@@ -1412,6 +1412,31 @@
             sub.textContent = `${okCount} of ${total} online cart${total === 1 ? '' : 's'} OK`;
         }
 
+        // Wi-Fi card: follows the same online/offline status as the Cart Management table.
+        function setWifiCard(carts, online) {
+            const dot = document.getElementById('dash-wifi-dot');
+            const text = document.getElementById('dash-wifi-text');
+            const sub = document.getElementById('dash-wifi-sub');
+            const offline = carts.length - online.length;
+            let color, label, detail;
+            if (!carts.length) {
+                color = 'slate'; label = 'Waiting for carts'; detail = 'No cart has reported yet';
+            } else if (offline === 0) {
+                const rssis = online.map(c => Number(c.st.wifiRssi)).filter(Number.isFinite);
+                const weakest = rssis.length ? wifiLabel(Math.min(...rssis)) : '';
+                color = 'emerald'; label = 'Connected';
+                detail = `${online.length} of ${carts.length} cart${carts.length === 1 ? '' : 's'} online${weakest ? ` · weakest: ${weakest}` : ''}`;
+            } else {
+                color = 'rose';
+                label = online.length === 0 ? 'Disconnected' : `${offline} cart${offline === 1 ? '' : 's'} offline`;
+                detail = `${online.length} of ${carts.length} cart${carts.length === 1 ? '' : 's'} online`;
+            }
+            dot.className = `w-2 h-2 rounded-full ${color === 'slate' ? 'bg-slate-300' : `bg-${color}-500`}`;
+            text.className = `text-xs font-semibold text-${color}-${color === 'slate' ? '500' : '600'}`;
+            text.textContent = label;
+            sub.textContent = detail;
+        }
+
         function renderCarts() {
             const carts = cartList();
             const online = carts.filter(c => c.online);
@@ -1426,6 +1451,7 @@
             });
             setDashCard('dash-scanner', online.length, online.filter(c => c.scannerOk).length, 'Operational', 'Needs attention');
             setDashCard('dash-display', online.length, online.filter(c => c.displayOk).length, 'Active', 'Needs attention');
+            setWifiCard(carts, online);
 
             // Main table
             const body = document.getElementById('cart-table-body');
