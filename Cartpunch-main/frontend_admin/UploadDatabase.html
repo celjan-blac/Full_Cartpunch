@@ -29,6 +29,7 @@
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
     <script src="scripts/session-timeout.js"></script>
+    <script src="scripts/otp.js"></script>
     <!-- SheetJS: reads .xls and .xlsx in the browser -->
     <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
     <style>
@@ -248,8 +249,7 @@
                 isMainAdmin = user.email === MAIN_ADMIN_EMAIL;
                 const profile = (await db.ref(`admins/${user.uid}`).once('value')).val() || {};
                 if (!isMainAdmin) {
-                    const verified = user.emailVerified ||
-                        Number.isFinite((await db.ref(`admin_otp/${user.uid}/verifiedAt`).once('value')).val());
+                    const verified = await isEmailCodeVerified(db, user);
                     if (profile.role !== 'admin' || !verified) {
                         window.location.replace('Admin.html');
                         return;
