@@ -266,6 +266,8 @@ void sendReceiptPage() {
   nextion.raw(c);
   snprintf(c, sizeof(c), "thankyou2.tqrpage.txt=\"Page %d of %d\"", qrPage + 1, qrPages);
   nextion.raw(c);
+  // thankyou2 is opened by the screen itself ("Show QR Summary"), so its
+  // Preinitialize Event hides cprev ("vis cprev,0").
 }
 
 void sendReceiptQr() {
@@ -595,13 +597,22 @@ void clampOffset(int rows) {
   listOffset = (listOffset / rows) * rows;
 }
 
-// "Page 1 of 3" (Previous / Next are drawn on the page picture and simply do
-// nothing on the first / last page).
+// Previous / Next buttons on searchman, viewcart1, view_cartnb, finalization,
+// finalizationnb and thankyou2. Next is part of the page picture, so it is
+// always shown. Previous is a Crop component "cprev" that is hidden on page 1
+// and appears once the shopper presses Next. Pressing Previous on page 1 (where
+// it is hidden) or Next on the last page simply does nothing.
+void showPrevNext(int pageIndex) {
+  nextion.setVisible("cprev", pageIndex > 0);
+}
+
+// "Page 1 of 3" and the Previous / Next buttons.
 void sendPageText(int offset, int count, int rows) {
   int pages = count == 0 ? 1 : (count + rows - 1) / rows;
   char b[24];
   snprintf(b, sizeof(b), "Page %d of %d", offset / rows + 1, pages);
   nextion.setText("tpage", b);
+  showPrevNext(offset / rows);
 }
 
 void fillPaging(int rows) { sendPageText(listOffset, cart.lineCount(), rows); }
@@ -661,7 +672,7 @@ void fillCart() {
     nextion.setVisible(md, show);
     nextion.setVisible(cr, show);
   }
-  fillPaging(ROWS_PER_PAGE);
+  if (cart.lineCount() > 0) fillPaging(ROWS_PER_PAGE);  // the empty-cart page has no Previous / Next
 }
 
 void showCart() {
@@ -1197,6 +1208,10 @@ void handleCommand(const char* cmd, bool hasNum, int32_t num) {
     return showCart();
   }
   if (!strcmp(cmd, "LOCK_CART")) {
+    if (cart.lineCount() == 0) {  // nothing scanned yet: nothing to finish
+      setMsg("Scan an item first before you Finish Up", true);
+      return;
+    }
     listOffset = 0;
     return showFinish();
   }
@@ -1206,6 +1221,11 @@ void handleCommand(const char* cmd, bool hasNum, int32_t num) {
     return showWait();
   }
   if (!strcmp(cmd, "CONFIRM_EXIT")) {
+    if (cart.lineCount() == 0) {  // every item was removed on the way: keep shopping
+      showWait();
+      setMsg("Scan an item first before you Finish Up", true);
+      return;
+    }
     if (sessionActive) sendReceiptQr();  // build it BEFORE the cart is cleared
     closeSession("completed");
     sendBudgetGlobal();
@@ -1220,9 +1240,11 @@ void handleCommand(const char* cmd, bool hasNum, int32_t num) {
     return;
   }
   if (!strcmp(cmd, "QR_NEXT") || !strcmp(cmd, "QR_PREV")) {  // thankyou2 page buttons
-    if (qrPages > 1) {
-      qrPage = cmd[3] == 'N' ? (qrPage + 1) % qrPages : (qrPage + qrPages - 1) % qrPages;
+    if (qrPages > 1) {  // stops at the first / last page (no wrap-around)
+      if (cmd[3] == 'N' && qrPage + 1 < qrPages) qrPage++;
+      else if (cmd[3] == 'P' && qrPage > 0) qrPage--;
       sendReceiptPage();
+      showPrevNext(qrPage);
     }
     return;
   }
