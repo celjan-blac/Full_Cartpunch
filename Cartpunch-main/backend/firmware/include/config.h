@@ -48,6 +48,10 @@
 // "no budget" pages (waitingnb, scannb, viewcartnb, finalnb). Set to 0 only if
 // your .tft does not have those pages yet (then the budget pages are used).
 #define UI_NO_BUDGET_PAGES 1
+// "No, skip for now" was removed from the getstart page (Dec 2026): a budget of
+// 0 is refused, so every shopping session has a budget and the no-budget pages
+// are never shown. Set to 1 to allow shopping without a budget again.
+#define ALLOW_NO_BUDGET 0
 #define MAX_BUDGET_PESOS 1000000      // reject silly inputs (P1,000,000)
 #define MAX_CART_LINES 40             // different products in one cart
 #define MAX_QTY_PER_LINE 99

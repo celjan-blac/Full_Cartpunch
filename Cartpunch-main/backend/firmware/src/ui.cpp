@@ -100,6 +100,7 @@ char resultQuery[40] = "";
 
 // No budget + the new "no budget" pages exist -> use them
 bool noBudgetPages() { return UI_NO_BUDGET_PAGES && !cart.hasBudget(); }
+bool allowNoBudget = ALLOW_NO_BUDGET;  // false: a budget of 0 is refused
 
 // ------------------------------------------------------------------ helpers -
 void showPage(const char* name, Page p) {
@@ -1032,7 +1033,7 @@ void handleName(const char* text) {
 
 void handleBudget(const char* arg) {
   int32_t budgetC = parseBudgetPesos(arg);
-  if (budgetC < 0) {
+  if (budgetC < 0 || (budgetC == 0 && !allowNoBudget)) {  // 0 = no budget (not allowed)
     nextion.setText("tinput", "");
     return;
   }

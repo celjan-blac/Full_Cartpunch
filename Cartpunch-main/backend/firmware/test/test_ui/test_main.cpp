@@ -98,6 +98,7 @@ static JsonDocument published() {
 }
 
 void setUp() {
+  allowNoBudget = true;  // most tests below still cover the no-budget pages
   sessionActive = false;
   cart.clear();
   sessionFile.clear();
@@ -226,7 +227,10 @@ static void test_search_results() {
   TEST_ASSERT_TRUE(strncasecmp(results[0].name, "corn", 4) == 0);  // starts-with first
   TEST_ASSERT_TRUE(sent("tpage.txt=Page 1 of 2"));
   TEST_ASSERT_TRUE(sent("vis crow4,1"));
+  TEST_ASSERT_TRUE(sent("vis cprev,0"));                   // page 1: only Next
+  nx.clear();
   cmd("RES_NEXT");
+  TEST_ASSERT_TRUE(sent("vis cprev,1"));                   // after Next: Previous + Next
   TEST_ASSERT_TRUE(sent("tpage.txt=Page 2 of 2"));
   TEST_ASSERT_TRUE(sent("vis rname2,0"));                  // only 2 on page 2
   TEST_ASSERT_TRUE(sent("vis crow2,0"));
@@ -475,14 +479,34 @@ static void test_receipt_qr() {
   cmd("QR_NEXT");
   snprintf(pg, sizeof(pg), "thankyou2.tqrpage.txt=\"Page 2 of %d\"", qrPages);
   TEST_ASSERT_TRUE(sent(pg));
+  TEST_ASSERT_TRUE(sent("vis cprev,1"));  // Previous appears after Next
+  nx.clear();
   cmd("QR_PREV");
-  cmd("QR_PREV");  // wraps around to the last page
-  snprintf(pg, sizeof(pg), "thankyou2.tqrpage.txt=\"Page %d of %d\"", qrPages, qrPages);
+  TEST_ASSERT_TRUE(sent("vis cprev,0"));  // back on page 1: Previous hidden again
+  nx.clear();
+  cmd("QR_PREV");                        // already on page 1: stays (no wrap-around)
+  snprintf(pg, sizeof(pg), "thankyou2.tqrpage.txt=\"Page 1 of %d\"", qrPages);
   TEST_ASSERT_TRUE(sent(pg));
   cmd("RESET_SESSION");
   TEST_ASSERT_TRUE(sent("thankyou2.q0.txt=\"\""));
   TEST_ASSERT_TRUE(sent("thankyou2.tqrpage.txt=\"\""));
   TEST_ASSERT_EQUAL(0, qrPages);
+}
+
+// Finish Up does nothing until an item is in the cart
+static void test_finish_up_needs_an_item() {
+  cmd("BUDGET:1000");
+  nx.clear();
+  cmd("LOCK_CART");
+  TEST_ASSERT_FALSE(sent("page finalization"));
+  TEST_ASSERT_TRUE(sent("tmsg.txt=Scan an item first before you Finish Up"));
+  cmd("CONFIRM_EXIT");                     // even if Confirm & Exit is reached
+  TEST_ASSERT_FALSE(sent("page thankyou"));
+  scan("111"); cmd("ADD_CONFIRM");
+  nx.clear();
+  cmd("LOCK_CART");
+  TEST_ASSERT_TRUE(sent("page finalization"));
+  TEST_ASSERT_TRUE(sent("vis cprev,0"));   // page 1: no Previous
 }
 
 static void test_finish_reminder_and_reset() {
@@ -528,6 +552,21 @@ static void test_manual_search_goes_to_scandetect3() {
   nx.clear();
   handleCommand("SEARCH_NAME:corn", false, 0);
   TEST_ASSERT_TRUE(sent("page scandetect3"));
+}
+
+// "No, skip for now" removed: a budget of 0 (typed or sent) starts nothing
+static void test_zero_budget_refused_when_no_budget_is_off() {
+  allowNoBudget = false;
+  cmd("BUDGET:0");
+  TEST_ASSERT_FALSE(sessionActive);
+  TEST_ASSERT_TRUE(sent("tinput.txt="));
+  TEST_ASSERT_FALSE(sent("page waitingnb"));
+  cmd("BUDGET:500");                    // a real budget still works
+  TEST_ASSERT_TRUE(sessionActive);
+  TEST_ASSERT_TRUE(sent("page waiting"));
+  nx.clear();
+  cmd("BUDGET:0");                      // changing the budget to 0 later is refused too
+  TEST_ASSERT_EQUAL(50000, cart.budgetC());
 }
 
 static void test_skip_starts_session_scan_before_ignored() {
@@ -647,9 +686,11 @@ int main() {
   RUN_TEST(test_empty_cart);
   RUN_TEST(test_remaining_on_item_pages);
   RUN_TEST(test_receipt_qr);
+  RUN_TEST(test_finish_up_needs_an_item);
   RUN_TEST(test_finish_reminder_and_reset);
   RUN_TEST(test_manual_search_goes_to_scandetect3);
   RUN_TEST(test_skip_starts_session_scan_before_ignored);
+  RUN_TEST(test_zero_budget_refused_when_no_budget_is_off);
   RUN_TEST(test_never_stuck_buttons);
   RUN_TEST(test_status_pushed_to_current_page);
   RUN_TEST(test_restart_restores_session);
